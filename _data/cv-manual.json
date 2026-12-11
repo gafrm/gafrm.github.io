@@ -81,5 +81,37 @@
         "2018": "W2018"
       }
     }
-  }
+  },
+  "courses": [
+    {
+      "organization": "Université Laval",
+      "departmentName": "Département de langues, linguistique et traduction",
+      "code": "ANG-1002",
+      "title": "Introduction to Linguistics",
+      "offerings": [
+        "A2019",
+        "A2022"
+      ],
+      "coTaught": true
+    },
+    {
+      "organization": "Université Laval",
+      "departmentName": "Département de langues, linguistique et traduction",
+      "code": "ANG-2002",
+      "title": "Nominal Forms",
+      "offerings": [
+        "W2017"
+      ]
+    },
+    {
+      "organization": "Université Laval",
+      "departmentName": "Département de langues, linguistique et traduction",
+      "code": "ANG-1001",
+      "title": "Verbal Forms",
+      "offerings": [
+        "A2016",
+        "A2017"
+      ]
+    }
+  ]
 }

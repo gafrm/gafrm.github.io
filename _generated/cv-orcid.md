@@ -112,8 +112,9 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 
 **Lecturer** · Université Laval · Département de langues, linguistique et traduction
 
-- **ANG-1002** — Introduction to Linguistics (A2023, A2025)
+- **ANG-1002** — Introduction to Linguistics (A2023, A2025) · Co-taught in A2019 and A2022
 - **FRN-1110** — Lexicologie (W2024, W2025)
 - **ANG-2502** — Understanding Grammar (A2024)
-- **ANG-2002** — Nominal Forms (W2018)
+- **ANG-2002** — Nominal Forms (W2017, W2018)
+- **ANG-1001** — Verbal Forms (A2016, A2017)
 

@@ -1303,6 +1303,14 @@ function renderCvTeaching(employments, courses = [], courseTerms = {}) {
 
   const lecturerCourses = new Map();
   const otherAppointments = [];
+  function lecturerCourse(organization, department, code, title) {
+    const affiliation = [organization, department].filter(Boolean).map(markdownEscape).join(" · ");
+    if (!lecturerCourses.has(affiliation)) lecturerCourses.set(affiliation, new Map());
+    const byCode = lecturerCourses.get(affiliation);
+    if (!byCode.has(code)) byCode.set(code, { title, offerings: new Map() });
+    return byCode.get(code);
+  }
+
   for (const employment of sortAffiliations(teaching)) {
     const course = employment.roleTitle.match(
       /^([A-Z]{3}-\d{4})\s*(?:\((.+)\)|[-–—]\s*(.+?)\s*[-–—])\s*Lecturer$/i
@@ -1312,34 +1320,49 @@ function renderCvTeaching(employments, courses = [], courseTerms = {}) {
       continue;
     }
 
-    const affiliation = [employment.organization, employment.departmentName]
-      .filter(Boolean).map(markdownEscape).join(" · ");
-    if (!lecturerCourses.has(affiliation)) lecturerCourses.set(affiliation, new Map());
-    const byCode = lecturerCourses.get(affiliation);
     const code = course[1].toUpperCase();
     const title = (course[2] || course[3]).trim().replace(/^Intro\.\s+/i, "Introduction ");
-    if (!byCode.has(code)) {
-      const terms = courseTerms[employment.organization]?.[code] ?? {};
-      byCode.set(code, { title, offerings: new Map(), terms });
-    }
-
-    const offerings = byCode.get(code).offerings;
+    const entry = lecturerCourse(employment.organization, employment.departmentName, code, title);
     const years = formatYearRange(employment.startDate, employment.endDate);
-    if (!offerings.get(years)) offerings.set(years, employment.url || "");
+    const term = courseTerms[employment.organization]?.[code]?.[years] ?? years;
+    if (!entry.offerings.get(term)?.url) entry.offerings.set(term, { url: employment.url });
+  }
+
+  const standaloneCourses = [];
+  for (const course of courses) {
+    if (!course.organization || !course.code || !Array.isArray(course.offerings)) {
+      standaloneCourses.push(course);
+      continue;
+    }
+    const entry = lecturerCourse(course.organization, course.departmentName, course.code, course.title);
+    for (const term of course.offerings) {
+      // A manually confirmed term refines a year-only ORCID appointment.
+      const year = term.match(/^[A-Z](\d{4})$/)?.[1];
+      const prior = entry.offerings.get(term) ?? entry.offerings.get(year);
+      if (year) entry.offerings.delete(year);
+      entry.offerings.set(term, { ...prior, coTaught: course.coTaught ?? prior?.coTaught });
+    }
   }
 
   for (const [affiliation, byCode] of lecturerCourses) {
     output.push(["**Lecturer**", affiliation].filter(Boolean).join(" · "), "");
-    for (const [code, { title, offerings, terms }] of byCode) {
-      const name = `**${code}** — ${markdownEscape(title)}`;
-      const dates = [...offerings.keys()].filter(Boolean).sort().map((years) => {
-        const url = offerings.get(years);
-        const term = markdownEscape(terms[years] ?? years);
-        return url ? `[${term}](${url})` : term;
-      });
-      const courseUrl = offerings.get("");
+    for (const [code, { title, offerings }] of byCode) {
+      const name = `**${markdownEscape(code)}** — ${markdownEscape(title)}`;
+      const courseUrl = offerings.get("")?.url;
       const label = courseUrl ? `[${name}](${courseUrl})` : name;
-      output.push(`- ${label}${dates.length ? ` (${dates.join(", ")})` : ""}`);
+      const dates = [];
+      const coTaught = [];
+      const sortKey = (term) => term.replace(/^([A-Z])(\d{4})$/, "$2$1");
+      const ordered = [...offerings].sort(([a], [b]) => sortKey(a).localeCompare(sortKey(b)));
+      for (const [term, offering] of ordered) {
+        if (!term) continue;
+        const text = markdownEscape(term);
+        const list = offering.coTaught ? coTaught : dates;
+        list.push(offering.url ? `[${text}](${offering.url})` : text);
+      }
+      const terms = dates.length ? ` (${dates.join(", ")})` : "";
+      const shared = coTaught.length ? ` · Co-taught in ${new Intl.ListFormat("en").format(coTaught)}` : "";
+      output.push(`- ${label}${terms}${shared}`);
     }
     output.push("");
   }
@@ -1357,7 +1380,7 @@ function renderCvTeaching(employments, courses = [], courseTerms = {}) {
     output.push("");
   }
 
-  for (const course of courses) {
+  for (const course of standaloneCourses) {
     const code = markdownEscape(course.code || "");
     const title = markdownEscape(course.title || "");
     const offerings = Array.isArray(course.offerings)
