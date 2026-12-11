@@ -1280,7 +1280,46 @@ function renderCvTeaching(employments, courses = []) {
 
   const output = ["## Teaching Experience", ""];
 
+  const lecturerCourses = new Map();
+  const otherAppointments = [];
   for (const employment of sortAffiliations(teaching)) {
+    const course = employment.roleTitle.match(
+      /^([A-Z]{3}-\d{4})\s*(?:\((.+)\)|[-–—]\s*(.+?)\s*[-–—])\s*Lecturer$/i
+    );
+    if (!course) {
+      otherAppointments.push(employment);
+      continue;
+    }
+
+    const affiliation = [employment.organization, employment.departmentName]
+      .filter(Boolean).map(markdownEscape).join(" · ");
+    if (!lecturerCourses.has(affiliation)) lecturerCourses.set(affiliation, new Map());
+    const byCode = lecturerCourses.get(affiliation);
+    const code = course[1].toUpperCase();
+    const title = (course[2] || course[3]).trim().replace(/^Intro\.\s+/i, "Introduction ");
+    if (!byCode.has(code)) byCode.set(code, { title, offerings: new Map() });
+
+    const offerings = byCode.get(code).offerings;
+    const years = formatYearRange(employment.startDate, employment.endDate);
+    if (!offerings.get(years)) offerings.set(years, employment.url || "");
+  }
+
+  for (const [affiliation, byCode] of lecturerCourses) {
+    output.push(["**Lecturer**", affiliation].filter(Boolean).join(" · "), "");
+    for (const [code, { title, offerings }] of byCode) {
+      const name = `**${code}** — ${markdownEscape(title)}`;
+      const dates = [...offerings.keys()].filter(Boolean).sort().map((years) => {
+        const url = offerings.get(years);
+        return url ? `[${years}](${url})` : years;
+      });
+      const courseUrl = offerings.get("");
+      const label = courseUrl ? `[${name}](${courseUrl})` : name;
+      output.push(`- ${label}${dates.length ? ` (${dates.join(", ")})` : ""}`);
+    }
+    output.push("");
+  }
+
+  for (const employment of otherAppointments) {
     const roleText = markdownEscape(employment.roleTitle);
     const role = employment.url ? `[${roleText}](${employment.url})` : roleText;
     const details = [

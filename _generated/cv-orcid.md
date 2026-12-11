@@ -109,16 +109,10 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 
 ## Teaching Experience
 
-**ANG-1002 (Intro. to Linguistics) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2025  
+**Lecturer** · Université Laval · Département de langues, linguistique et traduction
 
-**FRN-1110 (Lexicologie) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2025  
-
-**ANG-2502 - Understanding Grammar - Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2024  
-
-**FRN-1110 (Lexicologie) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2024  
-
-**ANG-1002 (Intro. to Linguistics) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2023  
-
-**ANG-2002 (Nominal Forms) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2018  
-
+- **ANG-1002** — Introduction to Linguistics (2023, 2025)
+- **FRN-1110** — Lexicologie (2024, 2025)
+- **ANG-2502** — Understanding Grammar (2024)
+- **ANG-2002** — Nominal Forms (2018)
 
