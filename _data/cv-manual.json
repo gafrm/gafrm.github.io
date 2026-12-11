@@ -21,7 +21,10 @@
       "institution": "Université Laval",
       "location": "Québec City, Canada",
       "dates": "2015–2019",
-      "supervisor": "Patrick J. Duffley"
+      "supervisor": {
+        "name": "Patrick J. Duffley",
+        "url": "https://www.ulaval.ca/la-recherche/repertoire-corps-professoral/patrick-duffley"
+      }
     }
   ],
   "publicationVersions": [

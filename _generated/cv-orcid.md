@@ -24,7 +24,7 @@ Parental leave · March 2026 – February 2027
 **MA in Linguistics**
 
 Université Laval · Québec City, Canada  
-Supervisor: Patrick J. Duffley  
+Supervisor: [Patrick J. Duffley](https://www.ulaval.ca/la-recherche/repertoire-corps-professoral/patrick-duffley)  
 :::
 ::::
 
@@ -89,12 +89,12 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 
 ## Major Grants and Awards
 
-- **SSHRC Doctoral Fellowship**. Social Sciences and Humanities Research Council · 2023–2028 · CAD 120,000.
+- **SSHRC Doctoral Fellowship**. Social Sciences and Humanities Research Council · 2023–2028 · CAD 120,000 · Grant no. 752-2023-1374.
 - **Pierre J. Durand Doctoral Admission Award**. Université Laval · 2020 · CAD 10,000.
 
 ## Competitive Travel Awards
 
-- **Canada Research Training Awards – Research Stay Supplements (CRTA-RSS)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 9,000.
+- **Canada Research Training Awards – Research Stay Supplements (CRTA-RSS)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 9,000 · Grant no. 701-2026-033.
 - **SSHRC General Fund for Graduate Studies Scholarship (2027)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 1,500.
 - **Research or Training Abroad Scholarship**. Funder: Université Laval · 2025 · CAD 1,000.
 - **SSHRC General Fund for Graduate Studies Scholarship (2025)**. Funder: Social Sciences and Humanities Research Council of Canada · 2025 · CAD 1,500.

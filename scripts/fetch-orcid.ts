@@ -869,6 +869,13 @@ async function enrichFunding(summary) {
     textValue(item?.source?.["source-name"]) ||
     textValue(summary?.source?.["source-name"]);
 
+  const grantNumbers = [...new Set(
+    [...externalIds(item), ...externalIds(summary)]
+      .filter((id) => ["grant number", "award number"].includes(normalizeName(id?.["external-id-type"])))
+      .filter((id) => !id?.["external-id-relationship"] || id["external-id-relationship"].toLowerCase() === "self")
+      .map((id) => textValue(id["external-id-value"]))
+      .filter(Boolean)
+  )];
   const amount = amountText(item?.amount ?? summary?.amount);
   const url = value(item?.url) || value(summary?.url);
   const subtype =
@@ -881,6 +888,7 @@ async function enrichFunding(summary) {
     // Retain the old property for compatibility with any local customizations.
     organization: funder,
     amount,
+    grantNumbers,
     type: String(item?.type ?? summary?.type ?? "funding").trim(),
     subtype,
     startDate,
@@ -1142,6 +1150,7 @@ function renderFundingSection(
       funderText,
       formatYearRange(funding.startDate, funding.endDate),
       funding.amount,
+      ...(funding.grantNumbers ?? []).map((number) => `Grant no. ${markdownEscape(number)}`),
     ].filter(Boolean);
 
     output.push(`- **${title}**${details.length ? `. ${details.join(" · ")}.` : "."}`);
