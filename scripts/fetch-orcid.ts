@@ -483,7 +483,7 @@ async function loadOverrides() {
 
 async function loadCvManualData() {
   if (!await fileExists(CV_MANUAL_FILE)) {
-    return { education: [], courses: [] };
+    return { education: [], courses: [], courseTerms: {}, publicationVersions: [] };
   }
 
   const raw = await Deno.readTextFile(CV_MANUAL_FILE);
@@ -492,6 +492,8 @@ async function loadCvManualData() {
   return {
     education: Array.isArray(parsed?.education) ? parsed.education : [],
     courses: Array.isArray(parsed?.courses) ? parsed.courses : [],
+    courseTerms: parsed?.courseTerms ?? {},
+    publicationVersions: Array.isArray(parsed?.publicationVersions) ? parsed.publicationVersions : [],
   };
 }
 
@@ -867,6 +869,13 @@ async function enrichFunding(summary) {
     textValue(item?.source?.["source-name"]) ||
     textValue(summary?.source?.["source-name"]);
 
+  const grantNumbers = [...new Set(
+    [...externalIds(item), ...externalIds(summary)]
+      .filter((id) => ["grant number", "award number"].includes(normalizeName(id?.["external-id-type"])))
+      .filter((id) => !id?.["external-id-relationship"] || id["external-id-relationship"].toLowerCase() === "self")
+      .map((id) => textValue(id["external-id-value"]))
+      .filter(Boolean)
+  )];
   const amount = amountText(item?.amount ?? summary?.amount);
   const url = value(item?.url) || value(summary?.url);
   const subtype =
@@ -879,6 +888,7 @@ async function enrichFunding(summary) {
     // Retain the old property for compatibility with any local customizations.
     organization: funder,
     amount,
+    grantNumbers,
     type: String(item?.type ?? summary?.type ?? "funding").trim(),
     subtype,
     startDate,
@@ -1076,11 +1086,14 @@ function renderCvWork(work) {
 ].join("\n");
 }
 
-function renderCvPublications(works) {
-  if (works.length === 0) return "";
+function renderCvPublications(works, preferredVersions = []) {
+  // A pinned citation replaces all ORCID records for those versions on the CV.
+  const versionDois = new Set(preferredVersions.flatMap((work) => [work.doi, ...work.supersedes]));
+  const cvWorks = [...works.filter((work) => !versionDois.has(work.doi)), ...preferredVersions];
+  if (cvWorks.length === 0) return "";
 
   const grouped = new Map();
-  for (const work of works) {
+  for (const work of cvWorks) {
     const section = cvSectionForWork(work);
     if (!grouped.has(section)) grouped.set(section, []);
     grouped.get(section).push(work);
@@ -1137,6 +1150,7 @@ function renderFundingSection(
       funderText,
       formatYearRange(funding.startDate, funding.endDate),
       funding.amount,
+      ...(funding.grantNumbers ?? []).map((number) => `Grant no. ${markdownEscape(number)}`),
     ].filter(Boolean);
 
     output.push(`- **${title}**${details.length ? `. ${details.join(" · ")}.` : "."}`);
@@ -1187,6 +1201,13 @@ function sortAffiliations(affiliations) {
   });
 }
 
+function formatCvSupervisor(supervisor) {
+  if (typeof supervisor === "string") return markdownEscape(supervisor);
+  const name = markdownEscape(supervisor.name);
+  const profile = supervisor.url ? `[${name}](${supervisor.url})` : name;
+  return [profile, markdownEscape(supervisor.affiliation)].filter(Boolean).join(", ");
+}
+
 function renderCvEducation(educations) {
   if (!Array.isArray(educations) || educations.length === 0) return "";
 
@@ -1218,14 +1239,18 @@ function renderCvEducation(educations) {
 
     if (education.supervisor) {
       output.push(
-        `Supervisor: ${markdownEscape(education.supervisor)}  `
+        `Supervisor: ${formatCvSupervisor(education.supervisor)}  `
       );
     }
 
     if (education.coSupervisor) {
       output.push(
-        `Co-supervisor: ${markdownEscape(education.coSupervisor)}  `
+        `Co-supervisor: ${formatCvSupervisor(education.coSupervisor)}  `
       );
+    }
+
+    if (education.parentalLeave) {
+      output.push(`Parental leave · ${markdownEscape(education.parentalLeave)}  `);
     }
 
     output.push(
@@ -1270,13 +1295,79 @@ function isTeachingEmployment(employment) {
   ].some((label) => role.includes(normalizeName(label)));
 }
 
-function renderCvTeaching(employments, courses = []) {
+function renderCvTeaching(employments, courses = [], courseTerms = {}) {
   const teaching = employments.filter(isTeachingEmployment);
   if (teaching.length === 0 && courses.length === 0) return "";
 
   const output = ["## Teaching Experience", ""];
 
+  const lecturerCourses = new Map();
+  const otherAppointments = [];
+  function lecturerCourse(organization, department, code, title) {
+    const affiliation = [organization, department].filter(Boolean).map(markdownEscape).join(" · ");
+    if (!lecturerCourses.has(affiliation)) lecturerCourses.set(affiliation, new Map());
+    const byCode = lecturerCourses.get(affiliation);
+    if (!byCode.has(code)) byCode.set(code, { title, offerings: new Map() });
+    return byCode.get(code);
+  }
+
   for (const employment of sortAffiliations(teaching)) {
+    const course = employment.roleTitle.match(
+      /^([A-Z]{3}-\d{4})\s*(?:\((.+)\)|[-–—]\s*(.+?)\s*[-–—])\s*Lecturer$/i
+    );
+    if (!course) {
+      otherAppointments.push(employment);
+      continue;
+    }
+
+    const code = course[1].toUpperCase();
+    const title = (course[2] || course[3]).trim().replace(/^Intro\.\s+/i, "Introduction ");
+    const entry = lecturerCourse(employment.organization, employment.departmentName, code, title);
+    const years = formatYearRange(employment.startDate, employment.endDate);
+    const term = courseTerms[employment.organization]?.[code]?.[years] ?? years;
+    if (!entry.offerings.get(term)?.url) entry.offerings.set(term, { url: employment.url });
+  }
+
+  const standaloneCourses = [];
+  for (const course of courses) {
+    if (!course.organization || !course.code || !Array.isArray(course.offerings)) {
+      standaloneCourses.push(course);
+      continue;
+    }
+    const entry = lecturerCourse(course.organization, course.departmentName, course.code, course.title);
+    for (const term of course.offerings) {
+      // A manually confirmed term refines a year-only ORCID appointment.
+      const year = term.match(/^[A-Z](\d{4})$/)?.[1];
+      const prior = entry.offerings.get(term) ?? entry.offerings.get(year);
+      if (year) entry.offerings.delete(year);
+      entry.offerings.set(term, { ...prior, coTaught: course.coTaught ?? prior?.coTaught });
+    }
+  }
+
+  for (const [affiliation, byCode] of lecturerCourses) {
+    output.push(["**Lecturer**", affiliation].filter(Boolean).join(" · "), "");
+    for (const [code, { title, offerings }] of byCode) {
+      const name = `**${markdownEscape(code)}** — ${markdownEscape(title)}`;
+      const courseUrl = offerings.get("")?.url;
+      const label = courseUrl ? `[${name}](${courseUrl})` : name;
+      const dates = [];
+      const coTaught = [];
+      const sortKey = (term) => term.replace(/^([A-Z])(\d{4})$/, "$2$1");
+      const ordered = [...offerings].sort(([a], [b]) => sortKey(a).localeCompare(sortKey(b)));
+      for (const [term, offering] of ordered) {
+        if (!term) continue;
+        const text = markdownEscape(term);
+        const list = offering.coTaught ? coTaught : dates;
+        list.push(offering.url ? `[${text}](${offering.url})` : text);
+      }
+      const terms = dates.length ? ` (${dates.join(", ")})` : "";
+      const shared = coTaught.length ? ` · Co-taught in ${new Intl.ListFormat("en").format(coTaught)}` : "";
+      output.push(`- ${label}${terms}${shared}`);
+    }
+    output.push("");
+  }
+
+  for (const employment of otherAppointments) {
     const roleText = markdownEscape(employment.roleTitle);
     const role = employment.url ? `[${roleText}](${employment.url})` : roleText;
     const details = [
@@ -1289,7 +1380,7 @@ function renderCvTeaching(employments, courses = []) {
     output.push("");
   }
 
-  for (const course of courses) {
+  for (const course of standaloneCourses) {
     const code = markdownEscape(course.code || "");
     const title = markdownEscape(course.title || "");
     const offerings = Array.isArray(course.offerings)
@@ -1345,13 +1436,13 @@ function renderCvPeerReviews(peerReviews) {
 function renderCvFragment(manualCv, works, fundings, peerReviews, services, employments) {
   const sections = [
     renderCvEducation(manualCv.education),
-    renderCvPublications(works),
+    renderCvPublications(works, manualCv.publicationVersions),
     renderCvFunding(fundings),
     renderCvPeerReviews(peerReviews),
     renderCvServices(services),
     // Teaching is intentionally last because it is less central than
     // publications, funding, peer review, and service for this CV.
-    renderCvTeaching(employments, manualCv.courses),
+    renderCvTeaching(employments, manualCv.courses, manualCv.courseTerms),
   ].filter(Boolean);
 
   return `${sections.join("\n")}\n`;

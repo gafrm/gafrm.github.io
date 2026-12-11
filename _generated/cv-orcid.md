@@ -9,8 +9,9 @@
 **PhD in Linguistics**
 
 Université Laval · Québec City, Canada  
-Supervisor: Bruno Courbon  
-Co-supervisor: Olivier Kraif, Université Grenoble Alpes  
+Supervisor: [Bruno Courbon](https://www.ulaval.ca/recherche/repertoire-corps-professoral/bruno-courbon)  
+Co-supervisor: [Olivier Kraif](https://lidilem.univ-grenoble-alpes.fr/olivier-kraif), Université Grenoble Alpes  
+Parental leave · March 2026 – February 2027  
 :::
 ::::
 
@@ -23,7 +24,7 @@ Co-supervisor: Olivier Kraif, Université Grenoble Alpes
 **MA in Linguistics**
 
 Université Laval · Québec City, Canada  
-Supervisor: Patrick J. Duffley  
+Supervisor: [Patrick J. Duffley](https://www.ulaval.ca/la-recherche/repertoire-corps-professoral/patrick-duffley)  
 :::
 ::::
 
@@ -32,7 +33,7 @@ Supervisor: Patrick J. Duffley
 ### Peer-Reviewed Journal Articles
 
 ::: {.cv-publication}
-**Gabriel Frazer-McKee**, Emmanuelle Paquette Raynard, Nicolas Gignac, Davie Dulude, & Bruno Courbon. (2026). [Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2026)](https://f1000research.com/articles/15-984). *F1000Research*, 15, 984, [doi:10.12688/f1000research.180485.1](https://doi.org/10.12688/f1000research.180485.1).
+**Gabriel Frazer-McKee**, Emmanuelle Paquette Raynard, Nicolas Gignac, Davie Dulude, & Bruno Courbon. (2026). [Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2027)](https://f1000research.com/articles/15-984/v2). *F1000Research*, 15, 984, [doi:10.12688/f1000research.180485.2](https://doi.org/10.12688/f1000research.180485.2).
 :::
 ::: {.cv-publication}
 **Gabriel Frazer-McKee** & Patrick J. Duffley. (2024). [The cognitive mechanisms involved in the “DEGREE ADVERB + PROPER NAME” construction](https://doi.org/10.1163/18773109-01602002). *International Review of Pragmatics*, 16(2), 188-231, [doi:10.1163/18773109-01602002](https://doi.org/10.1163/18773109-01602002).
@@ -88,12 +89,12 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 
 ## Major Grants and Awards
 
-- **SSHRC Doctoral Fellowship**. Social Sciences and Humanities Research Council · 2023–2028 · CAD 120,000.
+- **SSHRC Doctoral Fellowship**. Social Sciences and Humanities Research Council · 2023–2028 · CAD 120,000 · Grant no. 752-2023-1374.
 - **Pierre J. Durand Doctoral Admission Award**. Université Laval · 2020 · CAD 10,000.
 
 ## Competitive Travel Awards
 
-- **Canada Research Training Awards – Research Stay Supplements (CRTA-RSS)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 9,000.
+- **Canada Research Training Awards – Research Stay Supplements (CRTA-RSS)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 9,000 · Grant no. 701-2026-033.
 - **SSHRC General Fund for Graduate Studies Scholarship (2027)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 1,500.
 - **Research or Training Abroad Scholarship**. Funder: Université Laval · 2025 · CAD 1,000.
 - **SSHRC General Fund for Graduate Studies Scholarship (2025)**. Funder: Social Sciences and Humanities Research Council of Canada · 2025 · CAD 1,500.
@@ -109,16 +110,11 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 
 ## Teaching Experience
 
-**ANG-1002 (Intro. to Linguistics) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2025  
+**Lecturer** · Université Laval · Département de langues, linguistique et traduction
 
-**FRN-1110 (Lexicologie) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2025  
-
-**ANG-2502 - Understanding Grammar - Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2024  
-
-**FRN-1110 (Lexicologie) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2024  
-
-**ANG-1002 (Intro. to Linguistics) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2023  
-
-**ANG-2002 (Nominal Forms) Lecturer** · Université Laval · Département de langues, linguistique et traduction · 2018  
-
+- **ANG-1002** — Introduction to Linguistics (A2023, A2025) · Co-taught in A2019 and A2022
+- **FRN-1110** — Lexicologie (W2024, W2025)
+- **ANG-2502** — Understanding Grammar (A2024)
+- **ANG-2002** — Nominal Forms (W2017, W2018)
+- **ANG-1001** — Verbal Forms (A2016, A2017)
 

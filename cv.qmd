@@ -12,7 +12,7 @@ body-classes: "top-level-page cv-page"
 ::: {.cv-intro}
 This web CV is synchronized with my ORCID record and supplemented with manually maintained teaching and service information.
 
-[Download the PDF](files/cv.pdf){.btn .btn-primary}
+[Download the PDF](files/cv.pdf){.btn .btn-primary .rounded}
 :::
 
 {{< include _generated/cv-orcid.md >}}
