@@ -9,8 +9,9 @@
 **PhD in Linguistics**
 
 Université Laval · Québec City, Canada  
-Supervisor: Bruno Courbon  
-Co-supervisor: Olivier Kraif, Université Grenoble Alpes  
+Supervisor: [Bruno Courbon](https://www.ulaval.ca/recherche/repertoire-corps-professoral/bruno-courbon)  
+Co-supervisor: [Olivier Kraif](https://lidilem.univ-grenoble-alpes.fr/olivier-kraif), Université Grenoble Alpes  
+Parental leave · March 2026 – February 2027  
 :::
 ::::
 
@@ -111,8 +112,8 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 
 **Lecturer** · Université Laval · Département de langues, linguistique et traduction
 
-- **ANG-1002** — Introduction to Linguistics (2023, 2025)
-- **FRN-1110** — Lexicologie (2024, 2025)
-- **ANG-2502** — Understanding Grammar (2024)
-- **ANG-2002** — Nominal Forms (2018)
+- **ANG-1002** — Introduction to Linguistics (A2023, A2025)
+- **FRN-1110** — Lexicologie (W2024, W2025)
+- **ANG-2502** — Understanding Grammar (A2024)
+- **ANG-2002** — Nominal Forms (W2018)
 

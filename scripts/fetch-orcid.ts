@@ -483,7 +483,7 @@ async function loadOverrides() {
 
 async function loadCvManualData() {
   if (!await fileExists(CV_MANUAL_FILE)) {
-    return { education: [], courses: [], publicationVersions: [] };
+    return { education: [], courses: [], courseTerms: {}, publicationVersions: [] };
   }
 
   const raw = await Deno.readTextFile(CV_MANUAL_FILE);
@@ -492,6 +492,7 @@ async function loadCvManualData() {
   return {
     education: Array.isArray(parsed?.education) ? parsed.education : [],
     courses: Array.isArray(parsed?.courses) ? parsed.courses : [],
+    courseTerms: parsed?.courseTerms ?? {},
     publicationVersions: Array.isArray(parsed?.publicationVersions) ? parsed.publicationVersions : [],
   };
 }
@@ -1191,6 +1192,13 @@ function sortAffiliations(affiliations) {
   });
 }
 
+function formatCvSupervisor(supervisor) {
+  if (typeof supervisor === "string") return markdownEscape(supervisor);
+  const name = markdownEscape(supervisor.name);
+  const profile = supervisor.url ? `[${name}](${supervisor.url})` : name;
+  return [profile, markdownEscape(supervisor.affiliation)].filter(Boolean).join(", ");
+}
+
 function renderCvEducation(educations) {
   if (!Array.isArray(educations) || educations.length === 0) return "";
 
@@ -1222,14 +1230,18 @@ function renderCvEducation(educations) {
 
     if (education.supervisor) {
       output.push(
-        `Supervisor: ${markdownEscape(education.supervisor)}  `
+        `Supervisor: ${formatCvSupervisor(education.supervisor)}  `
       );
     }
 
     if (education.coSupervisor) {
       output.push(
-        `Co-supervisor: ${markdownEscape(education.coSupervisor)}  `
+        `Co-supervisor: ${formatCvSupervisor(education.coSupervisor)}  `
       );
+    }
+
+    if (education.parentalLeave) {
+      output.push(`Parental leave · ${markdownEscape(education.parentalLeave)}  `);
     }
 
     output.push(
@@ -1274,7 +1286,7 @@ function isTeachingEmployment(employment) {
   ].some((label) => role.includes(normalizeName(label)));
 }
 
-function renderCvTeaching(employments, courses = []) {
+function renderCvTeaching(employments, courses = [], courseTerms = {}) {
   const teaching = employments.filter(isTeachingEmployment);
   if (teaching.length === 0 && courses.length === 0) return "";
 
@@ -1297,7 +1309,10 @@ function renderCvTeaching(employments, courses = []) {
     const byCode = lecturerCourses.get(affiliation);
     const code = course[1].toUpperCase();
     const title = (course[2] || course[3]).trim().replace(/^Intro\.\s+/i, "Introduction ");
-    if (!byCode.has(code)) byCode.set(code, { title, offerings: new Map() });
+    if (!byCode.has(code)) {
+      const terms = courseTerms[employment.organization]?.[code] ?? {};
+      byCode.set(code, { title, offerings: new Map(), terms });
+    }
 
     const offerings = byCode.get(code).offerings;
     const years = formatYearRange(employment.startDate, employment.endDate);
@@ -1306,11 +1321,12 @@ function renderCvTeaching(employments, courses = []) {
 
   for (const [affiliation, byCode] of lecturerCourses) {
     output.push(["**Lecturer**", affiliation].filter(Boolean).join(" · "), "");
-    for (const [code, { title, offerings }] of byCode) {
+    for (const [code, { title, offerings, terms }] of byCode) {
       const name = `**${code}** — ${markdownEscape(title)}`;
       const dates = [...offerings.keys()].filter(Boolean).sort().map((years) => {
         const url = offerings.get(years);
-        return url ? `[${years}](${url})` : years;
+        const term = markdownEscape(terms[years] ?? years);
+        return url ? `[${term}](${url})` : term;
       });
       const courseUrl = offerings.get("");
       const label = courseUrl ? `[${name}](${courseUrl})` : name;
@@ -1394,7 +1410,7 @@ function renderCvFragment(manualCv, works, fundings, peerReviews, services, empl
     renderCvServices(services),
     // Teaching is intentionally last because it is less central than
     // publications, funding, peer review, and service for this CV.
-    renderCvTeaching(employments, manualCv.courses),
+    renderCvTeaching(employments, manualCv.courses, manualCv.courseTerms),
   ].filter(Boolean);
 
   return `${sections.join("\n")}\n`;

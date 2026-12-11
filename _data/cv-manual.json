@@ -5,8 +5,16 @@
       "institution": "Université Laval",
       "location": "Québec City, Canada",
       "dates": "2022–present",
-      "supervisor": "Bruno Courbon",
-      "coSupervisor": "Olivier Kraif, Université Grenoble Alpes"
+      "supervisor": {
+        "name": "Bruno Courbon",
+        "url": "https://www.ulaval.ca/recherche/repertoire-corps-professoral/bruno-courbon"
+      },
+      "coSupervisor": {
+        "name": "Olivier Kraif",
+        "url": "https://lidilem.univ-grenoble-alpes.fr/olivier-kraif",
+        "affiliation": "Université Grenoble Alpes"
+      },
+      "parentalLeave": "March 2026 – February 2027"
     },
     {
       "degree": "MA in Linguistics",
@@ -52,5 +60,23 @@
         "10.12688/f1000research.180485.1"
       ]
     }
-  ]
+  ],
+  "courseTerms": {
+    "Université Laval": {
+      "ANG-1002": {
+        "2023": "A2023",
+        "2025": "A2025"
+      },
+      "FRN-1110": {
+        "2024": "W2024",
+        "2025": "W2025"
+      },
+      "ANG-2502": {
+        "2024": "A2024"
+      },
+      "ANG-2002": {
+        "2018": "W2018"
+      }
+    }
+  }
 }
