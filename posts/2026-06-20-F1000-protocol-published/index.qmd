@@ -27,6 +27,10 @@ The next step is to complete the review itself: finishing the source collection,
 It feels good to see this first protocol published. Doctoral work often advances through long stretches of planning, reading, revising, and reorganizing before anything becomes publicly visible. This publication makes one part of that work visible, and marks a real step forward in the thesis.
 
 
+## Update — December 11, 2026 {#peer-review-update}
+
+Our scoping review protocol has now passed peer review at *F1000Research*. My thanks to Vincent Renner and Judit Freixa for their careful reading of the protocol and their constructive comments. [Read the revised protocol and the reviewers’ reports](https://f1000research.com/articles/15-984/v2).
+
 <!--Include social share buttons-->
 
 {{< include /files/includes/_socialshare.qmd >}}
