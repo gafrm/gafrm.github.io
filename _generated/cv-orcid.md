@@ -32,7 +32,7 @@ Supervisor: Patrick J. Duffley
 ### Peer-Reviewed Journal Articles
 
 ::: {.cv-publication}
-**Gabriel Frazer-McKee**, Emmanuelle Paquette Raynard, Nicolas Gignac, Davie Dulude, & Bruno Courbon. (2026). [Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2026)](https://f1000research.com/articles/15-984). *F1000Research*, 15, 984, [doi:10.12688/f1000research.180485.1](https://doi.org/10.12688/f1000research.180485.1).
+**Gabriel Frazer-McKee**, Emmanuelle Paquette Raynard, Nicolas Gignac, Davie Dulude, & Bruno Courbon. (2026). [Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2027)](https://f1000research.com/articles/15-984/v2). *F1000Research*, 15, 984, [doi:10.12688/f1000research.180485.2](https://doi.org/10.12688/f1000research.180485.2).
 :::
 ::: {.cv-publication}
 **Gabriel Frazer-McKee** & Patrick J. Duffley. (2024). [The cognitive mechanisms involved in the “DEGREE ADVERB + PROPER NAME” construction](https://doi.org/10.1163/18773109-01602002). *International Review of Pragmatics*, 16(2), 188-231, [doi:10.1163/18773109-01602002](https://doi.org/10.1163/18773109-01602002).

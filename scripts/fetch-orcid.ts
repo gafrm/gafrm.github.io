@@ -483,7 +483,7 @@ async function loadOverrides() {
 
 async function loadCvManualData() {
   if (!await fileExists(CV_MANUAL_FILE)) {
-    return { education: [], courses: [] };
+    return { education: [], courses: [], publicationVersions: [] };
   }
 
   const raw = await Deno.readTextFile(CV_MANUAL_FILE);
@@ -492,6 +492,7 @@ async function loadCvManualData() {
   return {
     education: Array.isArray(parsed?.education) ? parsed.education : [],
     courses: Array.isArray(parsed?.courses) ? parsed.courses : [],
+    publicationVersions: Array.isArray(parsed?.publicationVersions) ? parsed.publicationVersions : [],
   };
 }
 
@@ -1076,11 +1077,14 @@ function renderCvWork(work) {
 ].join("\n");
 }
 
-function renderCvPublications(works) {
-  if (works.length === 0) return "";
+function renderCvPublications(works, preferredVersions = []) {
+  // A pinned citation replaces all ORCID records for those versions on the CV.
+  const versionDois = new Set(preferredVersions.flatMap((work) => [work.doi, ...work.supersedes]));
+  const cvWorks = [...works.filter((work) => !versionDois.has(work.doi)), ...preferredVersions];
+  if (cvWorks.length === 0) return "";
 
   const grouped = new Map();
-  for (const work of works) {
+  for (const work of cvWorks) {
     const section = cvSectionForWork(work);
     if (!grouped.has(section)) grouped.set(section, []);
     grouped.get(section).push(work);
@@ -1345,7 +1349,7 @@ function renderCvPeerReviews(peerReviews) {
 function renderCvFragment(manualCv, works, fundings, peerReviews, services, employments) {
   const sections = [
     renderCvEducation(manualCv.education),
-    renderCvPublications(works),
+    renderCvPublications(works, manualCv.publicationVersions),
     renderCvFunding(fundings),
     renderCvPeerReviews(peerReviews),
     renderCvServices(services),
