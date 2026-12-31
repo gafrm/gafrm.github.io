@@ -23,3 +23,65 @@ body.home-page #listing-recent-news .listing-reading-time {
 body.home-page #listing-recent-news .listing-date {
   right: 1.25rem;
 }
+
+
+/* Language-specific decorative half-outline, behind the unchanged portrait.
+   The same mask is colored by the active theme and fades to the right. */
+body.home-page {
+  overflow-x: clip;
+}
+
+body.home-page .hero-graphic {
+  position: relative;
+  isolation: isolate;
+  --hero-outline: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20430%20640%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M%204%20125%20L%2066%20161%20Q%2074%20166%2080%20154%20L%20145%2012%20L%20210%20154%20Q%20216%20166%20225%20161%20L%20292%20125%20L%20248%20307%20Q%20245%20319%20255%20312%20L%20345%20233%20L%20350%20269%20Q%20354%20280%20366%20277%20L%20412%20265%20L%20394%20337%20Q%20391%20345%20399%20349%20L%20414%20359%20L%20288%20466%20Q%20280%20473%20284%20484%20L%20306%20543%20L%20119%20512%20L%20119%20627%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+  --hero-outline-width: min(110%, max(155px, calc(50vw - 300px)));
+  --hero-outline-opacity: 0.22;
+}
+
+html:lang(fr) body.home-page .hero-graphic {
+  --hero-outline: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20430%20640%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M%2031%20342%20C%2018%20243%2065%20111%20145%2012%20C%20219%2095%20249%20164%20238%20227%20C%20229%20287%20187%20336%20169%20401%20C%20204%20328%20269%20268%20339%20269%20C%20397%20270%20422%20304%20411%20341%20C%20402%20369%20378%20385%20357%20390%20C%20363%20358%20336%20337%20307%20347%20C%20275%20358%20252%20393%20249%20436%20L%20274%20436%20Q%20295%20436%20295%20456%20Q%20295%20476%20274%20476%20L%20244%20476%20C%20250%20510%20268%20536%20290%20548%20C%20235%20548%20193%20589%20169%20627%20C%20149%20596%20129%20570%2094%20552%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+}
+
+body.home-page.quarto-dark .hero-graphic {
+  --hero-outline-opacity: 0.34;
+}
+
+body.home-page .hero-graphic::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  top: 49%;
+  left: 43%;
+  width: var(--hero-outline-width);
+  height: min(104%, calc(var(--hero-outline-width) * 1.72), 720px);
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, transparent 0%, var(--rust) 24%, var(--rust) 36%, transparent 100%);
+  opacity: var(--hero-outline-opacity);
+  -webkit-mask-image: var(--hero-outline);
+  mask-image: var(--hero-outline);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+body.home-page .hero-graphic > p,
+body.home-page .hero-graphic > .hero-image {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 850px) {
+  body.home-page .hero-graphic {
+    --hero-outline-width: min(56%, 340px);
+  }
+
+  body.home-page .hero-graphic::before {
+    left: 43%;
+    height: min(100%, calc(var(--hero-outline-width) * 1.9));
+  }
+}
