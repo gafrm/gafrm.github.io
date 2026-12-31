@@ -36,7 +36,7 @@ listing:
 [{{< fa solid envelope >}}](mailto:gabriel.frazer.mckee@gmail.com)
 :::
 
-Je recours à la linguistique de corpus et aux méthodes informatiques pour étudier la diffusion des mots nouveaux, le fonctionnement de l’écriture scientifique et la synthèse systématique des travaux en linguistique.
+Je m’appuie sur la linguistique de corpus et sur des méthodes informatiques pour étudier la diffusion des mots nouveaux, les pratiques d’écriture scientifique et la synthèse systématique des connaissances en linguistique.
 [En savoir plus →](about.qmd){.learn-more}
 
 :::
