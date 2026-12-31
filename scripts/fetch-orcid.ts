@@ -1086,10 +1086,17 @@ function renderCvWork(work) {
 ].join("\n");
 }
 
+function selectPublicationVersions(works, preferredVersions = []) {
+  // A pinned citation replaces both superseded and duplicate current ORCID
+  // records consistently on the publications page and the CV.
+  const versionDois = new Set(preferredVersions.flatMap((work) =>
+    [work.doi, ...asArray(work.supersedes)].map(normalizeDoi).filter(Boolean)
+  ));
+  return [...works.filter((work) => !versionDois.has(normalizeDoi(work.doi))), ...preferredVersions];
+}
+
 function renderCvPublications(works, preferredVersions = []) {
-  // A pinned citation replaces all ORCID records for those versions on the CV.
-  const versionDois = new Set(preferredVersions.flatMap((work) => [work.doi, ...work.supersedes]));
-  const cvWorks = [...works.filter((work) => !versionDois.has(work.doi)), ...preferredVersions];
+  const cvWorks = selectPublicationVersions(works, preferredVersions);
   if (cvWorks.length === 0) return "";
 
   const grouped = new Map();
@@ -1553,7 +1560,7 @@ try {
 
   await writeOnlyIfChanged(
     PUBLICATIONS_OUTPUT_FILE,
-    renderPublicationList(works)
+    renderPublicationList(selectPublicationVersions(works, manualCv.publicationVersions))
   );
   await writeOnlyIfChanged(
     CV_OUTPUT_FILE,
