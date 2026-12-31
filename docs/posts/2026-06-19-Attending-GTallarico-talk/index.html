@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-0572110f70553918b0c6c9826e230055.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-9d3823a29dc856b2c2fc7357fb61fea4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/bootstrap/bootstrap-dark-fc5241ac58af0328bcda4aef0976cfc5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-0572110f70553918b0c6c9826e230055.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-9d3823a29dc856b2c2fc7357fb61fea4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,25 +86,143 @@ gtag('js', new Date());
 gtag('config', '', { 'anonymize_ip': true});
 </script>
 
+
 <!-- 
+
 Load Academicons v1: https://jpswalsh.github.io/academicons/
+
 -->
+
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+
 
 <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
 
 
+
+
+
 <!---
+
 The following code are needed to show dimension citation and altmetrics.
+
 https://api.altmetric.com/embeds.html
+
 https://badge.dimensions.ai/
+
 --->
+
+
 
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 
+
+
 <script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
 
+
+
 <script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
+
+
+
+<!-- Featured artwork: article-only masthead banner. -->
+
+<style>
+
+body.blog-post #title-block-header.has-featured-banner {
+
+  margin-bottom: 1.5rem;
+
+}
+
+body.blog-post main.content img.post-featured-banner {
+
+  display: block;
+
+  width: 100%;
+
+  height: auto;
+
+  aspect-ratio: 3 / 1;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  margin: 0 0 2.25rem;
+
+  border-radius: 14px;
+
+}
+
+@media (max-width: 700px) {
+
+  body.blog-post main.content img.post-featured-banner {
+
+    aspect-ratio: 2.5 / 1;
+
+    margin-bottom: 1.75rem;
+
+  }
+
+}
+
+</style>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  if (!document.body.classList.contains("blog-post")) return;
+
+  const header = document.querySelector("main.content #title-block-header");
+
+  const imageMeta = document.querySelector('meta[property="og:image"]');
+
+  if (!header || !imageMeta || document.querySelector(".post-featured-banner")) return;
+
+
+
+  // Quarto's image front matter supplies the OG image. Use the local file so
+
+  // the same banner works on GitHub Pages and in a local Quarto preview.
+
+  const featured = new URL(imageMeta.content, document.baseURI);
+
+  if (!featured.pathname.endsWith("/featured.png")) return;
+
+
+
+  const banner = document.createElement("img");
+
+  banner.className = "post-featured-banner";
+
+  banner.alt = document.querySelector('meta[property="og:image:alt"]')?.content || "";
+
+  banner.decoding = "async";
+
+  banner.addEventListener("error", function () {
+
+    banner.remove();
+
+    header.classList.remove("has-featured-banner");
+
+  }, { once: true });
+
+
+
+  header.classList.add("has-featured-banner");
+
+  header.after(banner);
+
+  banner.src = "featured.png";
+
+});
+
+</script>
+
 
 
 <meta property="og:title" content="Neologisms in Tourism – Gabriel Frazer-McKee">
@@ -121,54 +239,6 @@ https://badge.dimensions.ai/
 <meta name="twitter:image-width" content="1536">
 <meta name="twitter:image:alt" content="Tourists walking through a crowded historic street lined with shops">
 <meta name="twitter:card" content="summary_large_image">
-<!-- Featured artwork: article-only masthead banner. -->
-<style>
-body.blog-post #title-block-header.has-featured-banner {
-  margin-bottom: 1.5rem;
-}
-body.blog-post main.content img.post-featured-banner {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 1;
-  object-fit: cover;
-  object-position: center;
-  margin: 0 0 2.25rem;
-  border-radius: 14px;
-}
-@media (max-width: 700px) {
-  body.blog-post main.content img.post-featured-banner {
-    aspect-ratio: 2.5 / 1;
-    margin-bottom: 1.75rem;
-  }
-}
-</style>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  if (!document.body.classList.contains("blog-post")) return;
-  const header = document.querySelector("main.content #title-block-header");
-  const imageMeta = document.querySelector('meta[property="og:image"]');
-  if (!header || !imageMeta || document.querySelector(".post-featured-banner")) return;
-
-  // Quarto's image front matter supplies the OG image. Use the local file so
-  // the same banner works on GitHub Pages and in a local Quarto preview.
-  const featured = new URL(imageMeta.content, document.baseURI);
-  if (!featured.pathname.endsWith("/featured.png")) return;
-
-  const banner = document.createElement("img");
-  banner.className = "post-featured-banner";
-  banner.alt = document.querySelector('meta[property="og:image:alt"]')?.content || "";
-  banner.decoding = "async";
-  banner.addEventListener("error", function () {
-    banner.remove();
-    header.classList.remove("has-featured-banner");
-  }, { once: true });
-
-  header.classList.add("has-featured-banner");
-  header.after(banner);
-  banner.src = "featured.png";
-});
-</script>
 </head>
 
 <body class="nav-fixed blog-post fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
