@@ -1,0 +1,48 @@
+---
+title: "A year on parental leave"
+subtitle: "On fatherhood and a changing relationship with time"
+description: "On fatherhood and a changing relationship with time"
+author: "Gabriel Frazer-McKee"
+date: "2026-12-31"
+categories: [phd, parental-leave, fatherhood, academic-life]
+image: "featured.png"
+---
+*I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
+
+# A year on parental leave
+
+*On fatherhood and a changing relationship with time.*
+
+It's often been said that having a child makes you acutely aware of how quickly time passes. In August 2025, Georges, who was [born prematurely](https://www.gabriel-frazer-mckee.com/posts/2026-02-25-Parental-leave/), was still in an incubator. His entire hand was about the size of the tip of my index finger. Today, he is an almost-toddler who stands precariously on chairs.
+
+But becoming a father has not simply made me more conscious of the passage of time. It has changed my relationship with time itself: how I organize it, how I choose to spend it, and how I think about the years ahead.
+
+## Putting the doctorate on pause
+
+On February 24, 2026, I defended my doctoral prospectus and began my parental leave. I was, in effect, putting my doctorate on pause, at least insofar as I was stepping away from full-time research.
+
+We had been advised that Georges should not start daycare until he was over twelve months of corrected age. Finding a daycare place for a mid-November start, however, was hardly a realistic prospect.
+
+At the same time, my wife had an opportunity to pursue a promotion that was important to her. Of the various timelines in our lives, that of my doctorate was perhaps the easiest to adjust. Taking an extended period of parental leave was simply what made the most sense for our family.
+
+As the recipient of a SSHRC doctoral scholarship, I was eligible for up to twelve months of paid parental leave, without sacrificing any of the original duration of my scholarship. This provision allowed us to organize the timetable of my doctorate around the needs of our family, rather than the other way around. I am extraordinarily fortunate to have been able to devote so much of this past year to being Georges's father. It is an opportunity that [many fathers do not have](https://www.ilo.org/sites/default/files/2026-12/MEPPCL-2027-EN_FINAL_0.pdf), and one for which I am deeply grateful to the SSHRC.
+
+## A different relationship with time
+
+Before becoming a father, time was, to a considerable extent, elastic. If a research task took longer than anticipated, I could simply extend my working day to accommodate it. As Georges's primary caregiver, the opposite is now true: it is the work that has to fit the time available, rather than the time that has to accommodate the work.
+
+Over the past ten months, I have occasionally been able to work during his naps, in the evenings and at weekends. These relatively short and not altogether predictable periods have allowed me to advance several projects, including our [scoping review protocol, published in F1000Research](https://f1000research.com/articles/15-984/v2). Working in this way has taught me to organize my time more effectively, to establish clearer priorities, and to become more comfortable with imperfection.
+
+Perhaps more importantly, however, I have come to appreciate the limitations of time management. We often speak of *making time* for something, but time is not something that can be fabricated. Making time for one activity invariably means taking it away from another. No amount of organization can get around this: maintaining some involvement in research while caring for Georges has meant substantially reducing or eliminating other activities from my life.
+
+Becoming a parent has therefore required me not only to reconsider how I spend my time, but also to think more carefully about what is worth spending it on in the first place.
+
+## Looking ahead
+
+When I began my doctorate in 2022, I was primarily concerned with the kind of work I wanted to do for the rest of my professional life. My understanding of what constitutes a successful research career is now broadening to encompass the kind of life I want that work to allow me to lead.
+
+I look forward to returning to full-time research in March. But, for once, I find myself in no particular hurry for time to pass. I want to be there to watch Georges grow up.
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}

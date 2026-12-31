@@ -42,7 +42,7 @@ Supervisor: [Patrick J. Duffley](https://www.ulaval.ca/la-recherche/repertoire-c
 Stefano Coretta, Joseph V. Casillas, Simon Roessig, Michael Franke, Byron Ahn, …, **Gabriel Frazer-McKee**, …, & Timo B. Roettger. (2023). [Multidimensional Signals and Analytic Flexibility: Estimating Degrees of Freedom in Human-Speech Analyses](https://doi.org/10.1177/25152459231162567). *Advances in Methods and Practices in Psychological Science*, 6(3), 25152459231162567, [doi:10.1177/25152459231162567](https://doi.org/10.1177/25152459231162567).
 :::
 ::: {.cv-publication}
-**Gabriel Frazer-McKee** & Bruno Courbon. (2022). [Relationship with a semioreferential object as a predictor variable](https://revues.polen.uca.fr/index.php/Signifiances/article/view/314). *Signifying*.
+**Gabriel Frazer-McKee** & Bruno Courbon. (2022). [Relationship with a semioreferential object as a predictor variable: The case of insiders’ and outsiders’ uses of “very New York” on Twitter](https://doi.org/10.52497/signifiances.v5i1.314). *Signifiances (Signifying)*, 5(1), 128–162, [doi:10.52497/signifiances.v5i1.314](https://doi.org/10.52497/signifiances.v5i1.314).
 :::
 
 ### Editorials in Student Journals
@@ -69,7 +69,7 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 ### Working Papers
 
 ::: {.cv-publication}
-**Gabriel Frazer-McKee** & Kendall Vogh. (2022). [Graduate students would benefit from guidelines for preparing conference abstracts](https://wally.journals.yorku.ca/index.php/default/article/view/19). *Working papers in Applied Linguistics and Linguistics at York*.
+**Gabriel Frazer-McKee** & Kendall Vogh. (2022). [Graduate students would benefit from guidelines for preparing conference abstracts](https://doi.org/10.25071/2564-2855.19). *Working Papers in Applied Linguistics and Linguistics at York*, 2(1), 89–111, [doi:10.25071/2564-2855.19](https://doi.org/10.25071/2564-2855.19).
 :::
 
 ### Theses
@@ -117,4 +117,5 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 - **ANG-2502** — Understanding Grammar (A2024)
 - **ANG-2002** — Nominal Forms (W2017, W2018)
 - **ANG-1001** — Verbal Forms (A2016, A2017)
+
 
