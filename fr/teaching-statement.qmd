@@ -1,0 +1,21 @@
+---
+title: "Philosophie d’enseignement"
+title-block-banner: false
+body-classes: "teaching-page top-level-page"
+---
+
+::: {.page-heading}
+# Philosophie d’enseignement
+:::
+
+Mon enseignement part des étudiants qui se trouvent devant moi. J’adapte le contenu, les exemples, la terminologie, le rythme et les formes d’accompagnement à leur expérience antérieure et aux objectifs du cours. Je n’enseigne pas de la même manière à des étudiants spécialisés en linguistique et à des étudiants en sciences de l’éducation, dont beaucoup étudient dans une langue seconde ou additionnelle et se préparent avant tout à enseigner. Adapter mon enseignement ne signifie pas abaisser les exigences, mais choisir la voie la plus appropriée pour y répondre.
+
+Avec les étudiants en linguistique, je privilégie le raisonnement analytique et la méthodologie. Lorsque les étudiants découvrent de nouvelles procédures, je leur offre un étayage important : j’explicite le raisonnement, je décompose les tâches complexes en étapes abordables, je présente des exemples de travaux réussis et je les invite progressivement à prendre des décisions de façon autonome. Les données langagières authentiques — exemples tirés de corpus, entrées de dictionnaire, énoncés attestés et cas réels de variation — permettent aux étudiants de concevoir les catégories linguistiques comme des outils d’analyse plutôt que comme des étiquettes figées.
+
+Avec les étudiants en sciences de l’éducation, j’accorde davantage d’importance à la conscience linguistique, à l’accessibilité du métalangage et au transfert des connaissances linguistiques vers la pratique enseignante. Je ne présuppose pas que tous les étudiants partagent les mêmes intuitions linguistiques. J’ai recours à la comparaison, aux exemples contextualisés et aux explications explicites pour rendre observables les régularités grammaticales et lexicales. L’objectif n’est pas seulement de transmettre une terminologie linguistique, mais d’aider les futurs enseignants à comprendre la langue qu’ils devront expliquer, à anticiper les difficultés des apprenants et à porter un regard critique sur les descriptions pédagogiques.
+
+Dans ces différents contextes, une part importante de mon enseignement consiste à expliciter les normes implicites. On attend souvent des étudiants qu’ils sachent structurer une argumentation, résumer une source, s’appuyer sur des données probantes, formuler une question de recherche ou produire un écrit scientifique d’un genre particulier, sans leur avoir enseigné les conventions correspondantes. J’explicite ces attentes et distingue les normes disciplinaires des préférences personnelles. Des consignes claires permettent aux étudiants de se concentrer sur le fond de leur travail plutôt que de chercher à deviner ce qui est attendu d’eux.
+
+J’accorde également une grande importance à la manière dont les connaissances sont produites. Les étudiants doivent comprendre non seulement ce qu’affirment les linguistes, mais aussi en quoi leurs affirmations dépendent de la sélection, de la classification et de l’interprétation des données probantes. Lorsque c’est pertinent, je rapproche les questions linguistiques de l’informatique, de la psychologie, des neurosciences, des mathématiques, de la philosophie et des sciences de l’éducation. Ces liens aident les étudiants à concevoir le langage à la fois comme un objet d’analyse et comme un point de rencontre entre plusieurs disciplines.
+
+Mon objectif est qu’au terme de mes cours, les étudiants soient mieux à même d’observer attentivement les faits de langue, de comprendre le raisonnement qui sous-tend les descriptions linguistiques et de mobiliser les connaissances acquises face aux problèmes universitaires, professionnels ou pédagogiques qui les concernent.

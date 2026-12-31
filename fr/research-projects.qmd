@@ -1,0 +1,238 @@
+---
+title: "Projets de recherche"
+title-block-banner: false
+body-classes: "top-level-page projects-page"
+page-layout: article
+---
+::: {.page-heading}
+# Projets
+:::
+
+
+## Projets en cours
+
+:::{.project-card}
+:::{.project-kicker}
+Recherche doctorale
+:::
+
+### Diffusion néologique et concurrence terminologique
+
+**Doctorat par articles · Université Laval**
+
+Mes recherches doctorales visent à comprendre pourquoi certains néologismes se diffusent tandis que d’autres demeurent marginaux. Le projet porte sur les facteurs linguistiques et extralinguistiques associés à la diffusion néologique, en accordant une attention particulière aux formes concurrentes, aux données de corpus, à la circulation sociale des néologismes et aux contextes institutionnels d’aménagement linguistique.
+
+La thèse, rédigée sous forme d’articles, combine une revue de portée de la littérature et des études empiriques sur la concurrence et la diffusion terminologiques à partir de différents types de données.
+
+:::{.project-tags}
+:::{.project-tag}
+néologie
+:::
+
+:::{.project-tag}
+diffusion
+:::
+
+:::{.project-tag}
+linguistique de corpus
+:::
+
+:::{.project-tag}
+aménagement linguistique
+:::
+
+:::{.project-tag}
+thèse par articles
+:::
+:::
+
+:::{.project-outputs}
+
+**Publications associées**
+
+:::{.output-grid}
+:::{.output-item tabindex="0"}
+:::{.output-label}
+Protocole publié dans F1000Research
+:::
+
+:::{.output-card}
+**Frazer-McKee, G., Paquette Raynard, E., Gignac, N., Dulude, D., & Courbon, B. (2026).**
+
+Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2027).
+
+*F1000Research*, *15*, 984.
+
+[DOI](https://doi.org/10.12688/f1000research.180485.2)
+:::
+:::
+:::
+:::
+:::
+
+
+:::{.project-card}
+:::{.project-kicker}
+Dans le prolongement du mémoire de maîtrise
+:::
+
+### Adverbes de degré et noms propres
+
+**La construction « adverbe de degré + nom propre »**
+
+Ce projet, issu de mon mémoire de maîtrise, porte sur des constructions telles que *very Kurt Cobain*, *so Montréal* ou *très Paris*. Il vise à comprendre comment les noms propres peuvent être employés à des fins prédicatives et comment les adverbes de degré interagissent avec les mécanismes sémantiques et cognitifs qui permettent aux noms d’évoquer des ensembles de propriétés saillantes.
+
+Ce projet se situe à la croisée de la grammaire de constructions, de la sémantique, de la linguistique cognitive et de l’analyse de corpus.
+
+:::{.project-tags}
+:::{.project-tag}
+noms propres
+:::
+
+:::{.project-tag}
+adverbes de degré
+:::
+
+:::{.project-tag}
+sémantique
+:::
+
+:::{.project-tag}
+grammaire de constructions
+:::
+
+:::{.project-tag}
+mémoire de maîtrise
+:::
+:::
+
+:::{.project-outputs}
+
+**Publications associées**
+
+:::{.output-grid}
+:::{.output-item tabindex="0"}
+:::{.output-label}
+Article dans IRP
+:::
+
+:::{.output-card}
+**Frazer-McKee, G., & Duffley, P. J. (2024).**
+
+The cognitive mechanisms involved in the “DEGREE ADVERB + PROPER NAME” construction: Evaluating proposals from Construction Grammar and Formal Semantics.
+
+*International Review of Pragmatics*, *16*(2), 188–231.
+
+[DOI](https://doi.org/10.1163/18773109-01602002)
+:::
+:::
+
+:::{.output-item tabindex="0"}
+:::{.output-label}
+Chapitre d’ouvrage
+:::
+
+:::{.output-card}
+**Courbon, B., & Frazer-McKee, G. (à paraître).**
+
+Représentations associées à trois métropoles occidentales : étude sémantique des constructions très + {Montréal, New York, Paris} et very + {Montreal, New York, Paris}.
+
+Dans *Représentations de l’espace dans le lexique*.
+:::
+:::
+:::
+:::
+:::
+
+
+:::{.project-card}
+:::{.project-kicker}
+Outils pour les colloques
+:::
+
+### Outils pour les Journées de linguistique
+
+**Évaluation, rédaction de résumés scientifiques et gestion de projets éditoriaux**
+
+Ce projet rassemble des outils élaborés dans le cadre de mon engagement auprès des *Journées de linguistique* : une grille d’évaluation des propositions de communication, des recommandations pour la rédaction de résumés scientifiques informatifs et des processus de travail pour la gestion de projets éditoriaux étudiants.
+
+L’objectif est d’expliciter les processus d’évaluation et de publication scientifiques, de les rendre plus transparents et d’en faire des outils utiles pour les étudiants et les chercheurs en début de carrière.
+
+:::{.project-tags}
+:::{.project-tag}
+JDL
+:::
+
+:::{.project-tag}
+grille d’évaluation
+:::
+
+:::{.project-tag}
+rédaction de résumés
+:::
+
+:::{.project-tag}
+travail éditorial
+:::
+
+:::{.project-tag}
+gestion de projets
+:::
+:::
+
+:::{.project-outputs}
+
+**Publications associées**
+
+:::{.output-grid}
+:::{.output-item tabindex="0"}
+:::{.output-label}
+Recommandations pour la rédaction de résumés
+:::
+
+:::{.output-card}
+**Frazer-McKee, G., & Vogh, K. (2022).**
+
+Graduate students would benefit from guidelines for preparing conference abstracts: A rhetorical moves analysis of French-language conference abstracts in language-related fields.
+
+*WALLY: Working Papers in Applied Linguistics and Linguistics at York*, *2*(1), 89–111.
+
+[DOI](https://doi.org/10.25071/2564-2855.19)
+:::
+:::
+
+:::{.output-item tabindex="0"}
+:::{.output-label}
+Guide de publication d’actes
+:::
+
+:::{.output-card}
+**Frazer-McKee, G., Gignac, N., & Wong, L. (2025).**
+
+Publier ses actes de colloque en ≈ 12 mois : guide à l’intention des éditeur·trice·s étudiant·e·s.
+
+*Actes des Journées de linguistique*, *1*, vi–xxv.
+
+[DOI](https://doi.org/10.70637/m5z63833)
+:::
+:::
+
+:::{.output-item tabindex="0"}
+:::{.output-label}
+Article sur la rédaction de résumés
+:::
+
+:::{.output-card}
+**Frazer-McKee, G. (2026).**
+
+Préparer un résumé scientifique informatif et bien structuré : un facteur clé pour être accepté·e en colloque.
+
+*Actes des Journées de linguistique*, *2*, 1–8.
+
+[DOI](https://doi.org/10.70637/xkt9v194)
+:::
+:::
+:::
+
+:::
+:::

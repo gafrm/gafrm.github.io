@@ -1,0 +1,67 @@
+---
+title: "Contact"
+page-layout: full
+title-block-banner: false
+---
+
+:::{.contact-page}
+
+:::{.contact-intro}
+
+## Me joindre
+
+Pour toute question concernant mes recherches, mes publications, mon enseignement ou une éventuelle collaboration, le meilleur moyen de me joindre est par courriel.
+
+Je suis doctorant en linguistique à l’Université Laval. Mes recherches portent principalement sur la néologie, la linguistique de corpus, la diffusion lexicale et la méthodologie de la recherche.
+
+:::{.contact-links}
+
+[{{< fa envelope >}} M’écrire](mailto:gabriel-frazer-mckee.1@ulaval.ca){.contact-button}
+
+[{{< fa brands orcid >}} ORCID](https://orcid.org/0000-0002-0860-6192){.contact-button .contact-button-secondary}
+
+:::
+
+:::
+
+:::{.contact-card}
+
+### Gabriel Frazer-McKee
+
+**Doctorant en linguistique**  
+Université Laval
+
+:::{.contact-detail}
+{{< fa building-columns >}}
+
+**Affiliation**  
+Département de langues, linguistique et traduction  
+Université Laval
+:::
+
+:::{.contact-detail}
+{{< fa location-dot >}}
+
+**Bureau**  
+Laboratoire langues et cultures  
+Pavillon Charles-De Koninck, DKN-5152  
+Québec, Canada
+:::
+
+:::{.contact-detail}
+{{< fa envelope >}}
+
+**Courriel**  
+[Gabriel.Frazer-McKee.1@ulaval.ca](mailto:gabriel-frazer-mckee.1@ulaval.ca)
+:::
+
+:::{.contact-detail}
+{{< fa language >}}
+
+**Langues**  
+Français et anglais
+:::
+
+:::
+
+:::

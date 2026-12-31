@@ -68,3 +68,6 @@ If you achieve this milestone, congratulations! You are now ready to start updat
 ## 📚 More Examples & Tips
 
 - [Quarto Academic Site Examples and Tips](https://drganghe.github.io/quarto-academic-site-examples.html)
+## English and French pages
+
+The existing English pages remain at the site root; their French counterparts are in `fr/`, using the same filenames and shared styles. Edit both source files when updating an academic page. The blog remains in English, and both homepages list the same latest posts. The `scripts/localize-fragments.ts` pre-render script generates French publication and CV fragments from the English ORCID cache (bibliographic and official course titles are kept in their original language; extend the label dictionary for new awards/roles as needed). `scripts/localize-site.ts` runs after Quarto renders and supplies localized navigation, page-specific EN/FR links and reciprocal hreflang metadata. Run `quarto render` at the root before publishing; the output remains in `docs/`.

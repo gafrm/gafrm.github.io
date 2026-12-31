@@ -1,0 +1,137 @@
+---
+title: "Enseignement"
+title-block-banner: false
+body-classes: "teaching-page top-level-page"
+---
+
+::: {.page-heading}
+# Enseignement
+:::
+
+<style>
+/* Enseignement page-local fixes */
+
+#title-block-header .title,
+.quarto-title h1.title {
+  color: var(--navy) !important;
+  font-family: "Libre Baskerville", Georgia, serif !important;
+  font-size: clamp(4rem, 8vw, 5.5rem) !important;
+  line-height: 0.95 !important;
+  letter-spacing: -0.045em !important;
+  margin-bottom: 2.25rem !important;
+}
+
+/* Keep section heading smaller than page title */
+.teaching-page-wrap h2 {
+  color: var(--navy) !important;
+  font-family: "Libre Baskerville", Georgia, serif !important;
+  font-size: clamp(2.1rem, 4vw, 2.7rem) !important;
+  line-height: 1.15 !important;
+  margin-top: 3rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+/* Give tag pills vertical breathing room */
+.course-tags {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  column-gap: 0.55rem !important;
+  row-gap: 1.2rem !important;
+  margin-top: 1.75rem !important;
+  align-items: flex-start !important;
+}
+
+.course-tags span {
+  margin: 0 !important;
+  min-height: unset !important;
+  line-height: 1.2 !important;
+}
+</style>
+::: {.teaching-page-wrap}
+
+
+::: {.teaching-stats}
+
+::: {.teaching-stat}
+<span class="stat-number">10+</span>
+<span class="stat-label">années d’enseignement</span>
+:::
+
+::: {.teaching-stat}
+<span class="stat-number">3</span>
+<span class="stat-label">cours récents</span>
+:::
+
+::: {.teaching-stat}
+<span class="stat-number">FR / EN</span>
+<span class="stat-label">langues d’enseignement</span>
+:::
+
+:::
+
+## Cours enseignés récemment
+
+::: {.teaching-course-list}
+
+::: {.teaching-course-card}
+<div class="course-code">ANG-1002</div>
+
+### Introduction to Linguistics
+
+<div class="course-meta">Université Laval · automne 2025, automne 2023, automne 2022</div>
+
+<div class="course-role">Chargé de cours</div>
+
+Cours d’introduction aux principaux domaines de l’analyse linguistique : les sons, les mots, les phrases, le sens, la variation linguistique et la structure du langage humain.
+
+<div class="course-tags">
+<span>phonétique</span>
+<span>syntaxe</span>
+<span>sémantique</span>
+<span>variation</span>
+</div>
+:::
+
+::: {.teaching-course-card}
+<div class="course-code">FRN-1110</div>
+
+### Lexicologie
+
+<div class="course-meta">Université Laval · hiver 2025, hiver 2024</div>
+
+<div class="course-role">Chargé de cours</div>
+
+Cours consacré à l’étude du lexique : formation des mots, sens et relations lexicales, néologie, dictionnaires et méthodes usuelles d’étude de ces objets.
+
+<div class="course-tags">
+<span>lexique</span>
+<span>néologie</span>
+<span>dictionnaires</span>
+<span>formation des mots</span>
+</div>
+:::
+
+::: {.teaching-course-card}
+<div class="course-code">ANG-2502</div>
+
+### Understanding Grammar
+
+<div class="course-meta">Université Laval · automne 2024</div>
+
+<div class="course-role">Chargé de cours</div>
+
+Cours consacré à l’analyse grammaticale et aux outils de description de la structure de la langue, avec une attention particulière au fonctionnement de la grammaire dans les usages langagiers réels.
+
+[Archive du cours](https://web.archive.org/web/20240731222708/https://www.ulaval.ca/etudes/cours/ang-2502-understanding-grammar){.course-link}
+
+<div class="course-tags">
+<span>grammaire</span>
+<span>analyse</span>
+<span>usage</span>
+<span>structure</span>
+</div>
+:::
+
+:::
+
+:::

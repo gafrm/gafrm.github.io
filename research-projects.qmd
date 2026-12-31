@@ -59,11 +59,11 @@ F1000Research protocol
 :::{.output-card}
 **Frazer-McKee, G., Paquette Raynard, E., Gignac, N., Dulude, D., & Courbon, B. (2026).**
 
-Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2026).
+Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2027).
 
 *F1000Research*, *15*, 984.
 
-[DOI](https://doi.org/10.12688/f1000research.180485.1)
+[DOI](https://doi.org/10.12688/f1000research.180485.2)
 :::
 :::
 :::

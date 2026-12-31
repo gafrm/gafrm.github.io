@@ -1,0 +1,60 @@
+---
+title: Gabriel Frazer-McKee
+description-meta: "Site universitaire de Gabriel Frazer-McKee, doctorant en linguistique à l’Université Laval."
+format: 
+  html: 
+    body-classes: home-page
+    css: ../home-cards.css
+page-layout: full
+toc: false
+listing:
+  - id: recent-news
+    contents: ../posts
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    categories: false
+    fields: [image, title, description, reading-time, date]
+---
+
+::: {.landing-page}
+
+::: {.hero-grid}
+
+::: {.hero-text}
+
+# Gabriel Frazer-McKee
+
+## Doctorant en linguistique à l’Université Laval
+
+::: {.social-row}
+[{{< fa brands github >}}](https://github.com/gafrm)
+[{{< fa brands orcid >}}](https://orcid.org/0000-0002-0860-6192)
+[{{< fa brands researchgate >}}](https://www.researchgate.net/profile/Gabriel-Frazer-Mckee)
+[{{< fa brands linkedin-in >}}](https://www.linkedin.com/in/gabriel-frazer-mckee-401586220/)
+[{{< fa solid graduation-cap >}}](https://scholar.google.com/citations?hl=en&user=MWAQth4AAAAJ)
+[{{< fa solid envelope >}}](mailto:gabriel.frazer.mckee@gmail.com)
+:::
+
+Je recours à la linguistique de corpus et aux méthodes informatiques pour étudier la diffusion des mots nouveaux, le fonctionnement de l’écriture scientifique et la synthèse systématique des travaux en linguistique.
+[En savoir plus →](about.qmd){.learn-more}
+
+:::
+
+::: {.hero-graphic}
+![](../files/images/Hero.png){.hero-image}
+:::
+
+:::
+
+:::
+
+::: {.news-bottom}
+
+## Actualités récentes (billets en anglais)
+
+::: {#recent-news}
+:::
+
+:::
+

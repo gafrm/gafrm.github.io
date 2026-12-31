@@ -1,0 +1,20 @@
+---
+title: "Programme de recherche"
+subtitle: "Néologie, diffusion lexicale et étude du changement linguistique"
+description: "Présentation de mon programme de recherche en néologie, en linguistique de corpus, en diffusion lexicale et en innovation méthodologique."
+page-layout: article
+body-classes: "top-level-page projects-page"
+---
+
+::: {.page-heading}
+# Programme de recherche
+:::
+
+Mon programme de recherche s’articule actuellement autour de quatre axes :
+
+1. **Concurrence terminologique et diffusion lexicale**, notamment les facteurs qui influencent l’implantation ou la marginalité des termes émergents.
+2. **Phénomènes linguistiques rares et émergents**, dont les constructions peu fréquentes, difficiles à repérer et à étudier à l’aide des méthodes classiques.
+3. **Intelligence artificielle en recherche linguistique**, notamment l’évaluation et l’utilisation responsable des grands modèles de langue pour l’analyse de corpus, l’extraction de données probantes et les processus de recherche.
+4. **Écriture scientifique et communication savante**, avec une attention particulière à l’explicitation des attentes disciplinaires et des conventions de genre pour les étudiants et les chercheurs.
+
+Pour en savoir plus sur les études et les collaborations en cours, consultez mes [projets de recherche](research-projects.qmd). Les travaux publiés et à paraître sont répertoriés dans la section [publications](research-publications.qmd).

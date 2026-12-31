@@ -3,7 +3,9 @@ project:
   output-dir: docs
   pre-render:  # This can be deleted if you are using the manually curated list of publications in publications.qmd
     - scripts/fetch-orcid.ts  # Automatically generate publications.yml from ORCID publications
-    #- scripts/fetch-cv.ts
+    - scripts/localize-fragments.ts  # Build French CV/publications from the same ORCID cache
+  post-render:
+    - scripts/localize-site.ts  # Bilingual navigation and alternate-language metadata
   resources:
     - CNAME
 # Meta

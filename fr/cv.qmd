@@ -1,0 +1,19 @@
+---
+title: "Curriculum vitae"
+description: "Version Web de mon curriculum vitæ universitaire, synchronisée automatiquement avec mon dossier ORCID."
+toc: false
+page-layout: full
+body-classes: "top-level-page cv-page"
+---
+
+::: {.page-heading}
+# Curriculum vitae
+:::
+
+::: {.cv-intro}
+Ce CV en ligne est synchronisé avec mon dossier ORCID et complété par des renseignements sur mon enseignement et mes activités de service à la communauté universitaire.
+
+[Télécharger le PDF (en anglais)](../files/cv.pdf){.btn .btn-primary .rounded}
+:::
+
+{{< include ../_generated/cv-orcid-fr.md >}}

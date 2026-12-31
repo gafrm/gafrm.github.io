@@ -1,0 +1,35 @@
+---
+title: "À propos"
+description: "À propos de Gabriel Frazer-McKee"
+page-navigation: false
+body-classes: top-level-page
+title-block-banner: false
+toc: false
+---
+::: {.page-heading}
+# À propos
+:::
+
+Je suis doctorant en linguistique à l’Université Laval, au Département de langues, linguistique et traduction. Mes recherches doctorales portent sur la néologie, notamment sur les facteurs linguistiques et extralinguistiques qui permettent d’expliquer pourquoi certains mots et termes nouveaux circulent, se stabilisent ou, au contraire, ne se diffusent pas.
+
+Mes travaux s’inscrivent dans les domaines de la linguistique de corpus, de la lexicologie et de la terminologie, et mobilisent des méthodes informatiques. Je m’intéresse tout particulièrement à l’étude de l’innovation lexicale dans les discours institutionnels, médiatiques et les usages langagiers quotidiens. Je m’intéresse également au développement et à l’évaluation d’applications des grands modèles de langue (LLM) en recherche linguistique, notamment pour l’annotation de corpus et l’extraction de données probantes.
+
+Ma thèse est dirigée par Bruno Courbon (Université Laval) et codirigée par Olivier Kraif (Université Grenoble Alpes). Elle est rédigée sous forme de thèse par articles et porte sur la diffusion néologique, l’implantation terminologique et les approches méthodologiques de l’étude du changement lexical.
+
+Parallèlement à mes recherches doctorales, je donne des cours de linguistique et de langue française depuis 2015. Je participe également à la diffusion de la recherche étudiante, notamment par mon travail éditorial aux *Actes des Journées de linguistique*.
+
+En dehors de mes activités de recherche et d’enseignement, je vis à Lévis, au Québec, avec ma femme et notre fils.
+
+## Intérêts de recherche
+
+* Néologie et innovation lexicale
+* Diffusion et non-diffusion néologiques
+* Linguistique de corpus
+* Lexicologie et terminologie
+* Applications et évaluation des grands modèles de langue (LLM) en recherche linguistique
+* Méthodes numériques en recherche linguistique
+* Données lexicales du français et de l’anglais
+
+## Contact
+
+Vous pouvez me joindre à partir de la [page de contact](contact.qmd) ou consulter mes profils universitaires à l’aide des liens sur le site.

@@ -1,0 +1,14 @@
+---
+title: "Publications"
+description: "Publications scientifiques et autres travaux de recherche."
+body-classes: "publications-page top-level-page"
+css: ../publications.css
+title-block-banner: false
+toc: false
+---
+
+::: {.page-heading}
+# Publications
+:::
+
+{{< include ../_generated/publications-fr.md >}}

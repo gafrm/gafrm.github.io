@@ -18,7 +18,7 @@ I am a doctoral researcher in linguistics at Université Laval, working primaril
 
 [{{< fa envelope >}} Email me](mailto:gabriel-frazer-mckee.1@ulaval.ca){.contact-button}
 
-[{{< fa brands orcid >}} ORCID](https://orcid.org/YOUR-ORCID){.contact-button .contact-button-secondary}
+[{{< fa brands orcid >}} ORCID](https://orcid.org/0000-0002-0860-6192){.contact-button .contact-button-secondary}
 
 :::
 
