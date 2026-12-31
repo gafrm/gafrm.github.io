@@ -6,17 +6,9 @@ author: "Gabriel Frazer-McKee"
 date: "2024-07-24"
 categories: [publication]
 image: "featured.png"
+aliases:
+  - "/posts/2024-07-24-Paper-accepted-International-Review-Pragmatics/index.html"
 ---
-
----
-
-title: "The cognitive mechanisms involved in the “DEGREE ADVERB + PROPER NAME” construction"
-description: "A publication stemming from my MA thesis."
-author: "Gabriel Frazer-McKee"
-date: "2024-07-24"
-categories: [publication, pragmatics, corpus-linguistics, ma]
-image: "featured.png"
----------------------
 
 My first peer-reviewed journal article, co-authored with my MA supervisor, Patrick J. Duffley, has been published in the *International Review of Pragmatics*.
 
