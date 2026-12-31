@@ -35,8 +35,11 @@ listing:
 [{{< fa solid envelope >}}](mailto:gabriel.frazer.mckee@gmail.com)
 :::
 
-I use corpus-based and computational methods to study how new words spread, how academic writing works, and how linguistic research can be synthesized systematically.
-[Learn more about me →](about.qmd){.learn-more}
+<p class="hero-intro">I study how lexical innovations spread and why some become established while others do not. My doctoral research combines large-scale corpus analysis, computational methods and systematic evidence synthesis to investigate lexical diffusion, with a particular focus on Québec and France.</p>
+<div class="hero-actions">
+<a href="./research-programme.html" class="hero-primary">Explore my research →</a>
+<a href="./about.html" class="hero-secondary">About me</a>
+</div>
 
 :::
 
@@ -48,9 +51,33 @@ I use corpus-based and computational methods to study how new words spread, how 
 
 :::
 
+<section id="current-research" class="research-home" aria-labelledby="current-research-heading">
+<h2 id="current-research-heading">Current research</h2>
+<div class="research-home-grid">
+<article class="research-home-card">
+<div class="research-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></div>
+<h3>Research synthesis</h3>
+<p>Mapping 75 years of English- and French-language scholarship on factors associated with neological diffusion.</p>
+<p><a href="https://doi.org/10.12688/f1000research.180485.2">Read the published protocol →</a></p>
+</article>
+<article class="research-home-card">
+<div class="research-icon" aria-hidden="true"><i class="fa-solid fa-newspaper"></i></div>
+<h3>Newspaper corpora</h3>
+<p>Investigating lexical competition and diffusion in the Québec and French press.</p>
+<p><a href="./research-projects.html">Doctoral project →</a></p>
+</article>
+<article class="research-home-card">
+<div class="research-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></div>
+<h3>Social media corpora</h3>
+<p>Examining lexical competition and diffusion through large-scale Twitter data.</p>
+<p><a href="./research-projects.html">Doctoral project →</a></p>
+</article>
+</div>
+</section>
+
 ::: {.news-bottom}
 
-## Recent news
+## Recent posts {#recent-news}
 
 ::: {#recent-news}
 :::

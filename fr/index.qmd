@@ -36,8 +36,11 @@ listing:
 [{{< fa solid envelope >}}](mailto:gabriel.frazer.mckee@gmail.com)
 :::
 
-Je m’appuie sur la linguistique de corpus et sur des méthodes informatiques pour étudier la diffusion des mots nouveaux, les pratiques d’écriture scientifique et la synthèse systématique des connaissances en linguistique.
-[En savoir plus →](about.qmd){.learn-more}
+<p class="hero-intro">Je m’intéresse à la diffusion des innovations lexicales et aux facteurs qui favorisent ou freinent leur implantation dans l’usage. Mes recherches doctorales combinent l’analyse de corpus de grande taille, des méthodes computationnelles et la synthèse systématique des connaissances, en portant une attention particulière au Québec et à la France.</p>
+<div class="hero-actions">
+<a href="./research-programme.html" class="hero-primary">Découvrir mes recherches →</a>
+<a href="./about.html" class="hero-secondary">À propos</a>
+</div>
 
 :::
 
@@ -49,9 +52,33 @@ Je m’appuie sur la linguistique de corpus et sur des méthodes informatiques p
 
 :::
 
+<section id="current-research" class="research-home" aria-labelledby="current-research-heading">
+<h2 id="current-research-heading">Recherches en cours</h2>
+<div class="research-home-grid">
+<article class="research-home-card">
+<div class="research-icon" aria-hidden="true"><i class="fa-solid fa-book-open"></i></div>
+<h3>Synthèse des connaissances</h3>
+<p>Recenser les facteurs associés à la diffusion néologique dans 75 ans de travaux scientifiques en anglais et en français.</p>
+<p><a href="https://doi.org/10.12688/f1000research.180485.2">Lire le protocole publié →</a></p>
+</article>
+<article class="research-home-card">
+<div class="research-icon" aria-hidden="true"><i class="fa-solid fa-newspaper"></i></div>
+<h3>Corpus de presse</h3>
+<p>Étudier la concurrence lexicale et la diffusion des innovations lexicales dans la presse québécoise et française.</p>
+<p><a href="./research-projects.html">Recherche doctorale →</a></p>
+</article>
+<article class="research-home-card">
+<div class="research-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></div>
+<h3>Corpus de médias sociaux</h3>
+<p>Examiner la concurrence et la diffusion lexicales à partir de données Twitter à grande échelle.</p>
+<p><a href="./research-projects.html">Recherche doctorale →</a></p>
+</article>
+</div>
+</section>
+
 ::: {.news-bottom}
 
-## Actualités récentes (billets en anglais)
+## Billets récents (en anglais) {#recent-news}
 
 ::: {#recent-news}
 :::

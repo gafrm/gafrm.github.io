@@ -85,3 +85,107 @@ body.home-page .hero-graphic > .hero-image {
     height: min(100%, calc(var(--hero-outline-width) * 1.9));
   }
 }
+
+/* Homepage research programme — shared by EN and FR. */
+body.home-page .hero-grid {
+  margin-top: 3.2rem;
+  margin-bottom: 2.8rem;
+}
+body.home-page .landing-page {
+  min-height: auto;
+}
+body.home-page .hero-text .hero-intro {
+  margin: 1.5rem auto 1.5rem;
+  max-width: 36rem;
+}
+.home-page .hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin: 0 auto;
+}
+.home-page .hero-actions p { display: contents; }
+.home-page .hero-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border: 1px solid var(--rust);
+  padding: .68rem 1.1rem;
+  border-radius: .55rem;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: background 160ms, border-color 160ms, color 160ms, transform 160ms;
+}
+.home-page .hero-actions a:hover { transform: translateY(-2px); }
+.home-page .hero-actions .hero-primary { background: var(--rust); color: var(--cream); }
+.home-page .hero-actions .hero-primary:hover { background: var(--rust-dark); border-color: var(--rust-dark); }
+.home-page .hero-actions .hero-secondary { color: var(--rust); background: transparent; }
+.home-page .hero-actions .hero-secondary:hover { background: var(--card); }
+body.home-page .research-home {
+  width: min(1050px, 92vw);
+  margin: 0 auto 0;
+  padding-top: 1.4rem;
+}
+body.home-page .research-home h2 {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 2rem;
+  text-align: center;
+  color: var(--navy);
+  border: 0;
+  margin: 0 0 1.6rem;
+}
+.home-page .research-home-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 1rem;
+}
+.home-page .research-home-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  padding: 1.45rem 1.4rem 1.35rem;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: 0 8px 24px rgba(7,48,74,.06);
+}
+.home-page .research-home-card .research-icon {
+  color: var(--rust);
+  font-size: 1.5rem;
+  line-height: 1;
+  margin: 0 0 .85rem;
+}
+.home-page .research-home-card h3 {
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 0 0 .6rem;
+  color: var(--navy);
+  border: 0;
+}
+.home-page .research-home-card p {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.52;
+  margin: 0 0 1rem;
+}
+.home-page .research-home-card > p:last-child { margin: auto 0 0; }
+.home-page .research-home-card a { font-weight: 700; text-decoration: none; color: var(--rust); }
+.home-page .research-home-card a:hover { text-decoration: underline; }
+body.home-page.quarto-dark .research-home-card { box-shadow: 0 8px 24px rgba(0,0,0,.28); }
+body.home-page .news-bottom { margin-top: 1.7rem; }
+@media (max-width: 850px) {
+  body.home-page .hero-grid { margin: 2rem auto 0; gap: .65rem; }
+  body.home-page .hero-graphic > p { max-width: 350px; margin: 0 auto; }
+  body.home-page .research-home { padding-top: 2rem; }
+}
+@media (max-width: 680px) {
+  .home-page .research-home-grid { grid-template-columns: 1fr; }
+  body.home-page .research-home-card { padding: 1.1rem 1.25rem; }
+}
