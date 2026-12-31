@@ -89,7 +89,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description','listing-reading-time','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       page: 18,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
       searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
@@ -179,6 +179,7 @@ window.Quarto = {
 <meta name="twitter:image-height" content="941">
 <meta name="twitter:image-width" content="1672">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="home-cards.css">
 </head>
 
 <body class="nav-fixed home-page quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -473,6 +474,7 @@ window.Quarto = {
 <h5 class="no-anchor card-title listing-title">
 A year on parental leave
 </h5>
+<div class="listing-reading-time card-text text-muted">4 min</div>
 <div class="card-text listing-description delink">
 <p>On fatherhood and a changing relationship with time</p>
 </div>
@@ -494,6 +496,7 @@ Dec 31, 2026
 <h5 class="no-anchor card-title listing-title">
 What does it actually take to win a SSHRC postdoc?
 </h5>
+<div class="listing-reading-time card-text text-muted">16 min</div>
 <div class="card-text listing-description delink">
 <p>Looking at the research profiles of successful language-oriented applicants</p>
 </div>
@@ -515,6 +518,7 @@ Aug 13, 2026
 <h5 class="no-anchor card-title listing-title">
 My 2027 Grenoble trip is now funded
 </h5>
+<div class="listing-reading-time card-text text-muted">3 min</div>
 <div class="card-text listing-description delink">
 <p>An SSHRC travel fellowship will support the international research component of my doctoral project.</p>
 </div>

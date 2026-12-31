@@ -1,0 +1,25 @@
+/* Recent-news cards use the same metadata layout as the blog listing. */
+body.home-page #listing-recent-news .card-body {
+  position: relative;
+  padding-bottom: 3.4rem;
+}
+
+body.home-page #listing-recent-news .listing-reading-time,
+body.home-page #listing-recent-news .listing-date {
+  position: absolute;
+  bottom: 1.25rem;
+  margin: 0;
+  color: var(--muted) !important;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+body.home-page #listing-recent-news .listing-reading-time {
+  left: 1.25rem;
+}
+
+body.home-page #listing-recent-news .listing-date {
+  right: 1.25rem;
+}

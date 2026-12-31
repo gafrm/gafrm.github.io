@@ -3,6 +3,7 @@ title: Gabriel Frazer-McKee
 format: 
   html: 
     body-classes: home-page
+    css: home-cards.css
 page-layout: full
 toc: false
 listing:
@@ -12,7 +13,7 @@ listing:
     type: grid
     max-items: 3
     categories: false
-    fields: [image, date, title, description]
+    fields: [image, title, description, reading-time, date]
 ---
 
 ::: {.landing-page}
