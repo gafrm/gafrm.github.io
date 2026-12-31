@@ -1147,9 +1147,15 @@ body.projects-page main.content h2 {
   }
 
   .output-card {
+    display: none;
     position: static;
     width: 100%;
     margin-top: 0.55rem;
+  }
+
+  .output-item:hover .output-card,
+  .output-item:focus-within .output-card {
+    display: block;
   }
 }
 
