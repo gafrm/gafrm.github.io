@@ -119,6 +119,54 @@ https://badge.dimensions.ai/
 <meta name="twitter:image-height" content="1536">
 <meta name="twitter:image-width" content="1024">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Featured artwork: article-only masthead banner. -->
+<style>
+body.blog-post #title-block-header.has-featured-banner {
+  margin-bottom: 1.5rem;
+}
+body.blog-post main.content img.post-featured-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 0 2.25rem;
+  border-radius: 14px;
+}
+@media (max-width: 700px) {
+  body.blog-post main.content img.post-featured-banner {
+    aspect-ratio: 2.5 / 1;
+    margin-bottom: 1.75rem;
+  }
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (!document.body.classList.contains("blog-post")) return;
+  const header = document.querySelector("main.content #title-block-header");
+  const imageMeta = document.querySelector('meta[property="og:image"]');
+  if (!header || !imageMeta || document.querySelector(".post-featured-banner")) return;
+
+  // Quarto's image front matter supplies the OG image. Use the local file so
+  // the same banner works on GitHub Pages and in a local Quarto preview.
+  const featured = new URL(imageMeta.content, document.baseURI);
+  if (!featured.pathname.endsWith("/featured.png")) return;
+
+  const banner = document.createElement("img");
+  banner.className = "post-featured-banner";
+  banner.alt = document.querySelector('meta[property="og:image:alt"]')?.content || "";
+  banner.decoding = "async";
+  banner.addEventListener("error", function () {
+    banner.remove();
+    header.classList.remove("has-featured-banner");
+  }, { once: true });
+
+  header.classList.add("has-featured-banner");
+  header.after(banner);
+  banner.src = "featured.png";
+});
+</script>
 </head>
 
 <body class="nav-fixed blog-post fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
