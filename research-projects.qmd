@@ -1,238 +1,95 @@
 ---
 title: "Research projects"
-title-block-banner: false
-body-classes: "top-level-page projects-page"
-page-layout: article
+description: "My ongoing and previous research in lexicology, corpus linguistics and research methodology."
+description-meta: "My ongoing and previous research in lexicology, corpus linguistics and research methodology."
+page-layout: full
+body-classes: "top-level-page research-projects-page"
+format:
+  html:
+    css: research-projects.css
 ---
-::: {.page-heading}
-# Projects
-:::
 
-
-## Current projects
-
-:::{.project-card}
-:::{.project-kicker}
-Doctoral research
-:::
-
-### Neological diffusion and term competition
-
-**PhD by articles · Université Laval**
-
-My doctoral research examines why some neologisms spread while others remain marginal. The project focuses on linguistic and extralinguistic factors associated with neological diffusion, with attention to competing forms, corpus evidence, social circulation, and institutional language-planning contexts.
-
-The thesis is being developed by articles, combining a scoping review with empirical studies of term competition and diffusion across different types of data.
-
-:::{.project-tags}
-:::{.project-tag}
-neology
-:::
-
-:::{.project-tag}
-diffusion
-:::
-
-:::{.project-tag}
-corpus linguistics
-:::
-
-:::{.project-tag}
-language planning
-:::
-
-:::{.project-tag}
-thesis by articles
-:::
-:::
-
-:::{.project-outputs}
-
-**Related outputs**
-
-:::{.output-grid}
-:::{.output-item tabindex="0"}
-:::{.output-label}
-F1000Research protocol
-:::
-
-:::{.output-card}
-**Frazer-McKee, G., Paquette Raynard, E., Gignac, N., Dulude, D., & Courbon, B. (2026).**
-
-Linguistic and extralinguistic factors associated with neological (non-)diffusion: A protocol for a scoping review of the English- and French-language literatures (1952–2027).
-
-*F1000Research*, *15*, 984.
-
-[DOI](https://doi.org/10.12688/f1000research.180485.2)
-:::
-:::
-:::
-:::
-:::
-
-
-:::{.project-card}
-:::{.project-kicker}
-Post-MA thesis
-:::
-
-### Degree adverbs and proper names
-
-**The “degree adverb + proper name” construction**
-
-This project stems from my MA thesis and examines constructions such as *very Kurt Cobain*, *so Montréal*, or *très Paris*. It investigates how proper names can be used predicatively and how degree adverbs interact with the semantic and cognitive mechanisms that allow names to evoke bundles of salient properties.
-
-The project connects construction grammar, semantics, cognitive linguistics, and corpus-based analysis.
-
-:::{.project-tags}
-:::{.project-tag}
-proper names
-:::
-
-:::{.project-tag}
-degree adverbs
-:::
-
-:::{.project-tag}
-semantics
-:::
-
-:::{.project-tag}
-construction grammar
-:::
-
-:::{.project-tag}
-MA thesis
-:::
-:::
-
-:::{.project-outputs}
-
-**Related outputs**
-
-:::{.output-grid}
-:::{.output-item tabindex="0"}
-:::{.output-label}
-IRP journal article
-:::
-
-:::{.output-card}
-**Frazer-McKee, G., & Duffley, P. J. (2024).**
-
-The cognitive mechanisms involved in the “DEGREE ADVERB + PROPER NAME” construction: Evaluating proposals from Construction Grammar and Formal Semantics.
-
-*International Review of Pragmatics*, *16*(2), 188–231.
-
-[DOI](https://doi.org/10.1163/18773109-01602002)
-:::
-:::
-
-:::{.output-item tabindex="0"}
-:::{.output-label}
-Book chapter
-:::
-
-:::{.output-card}
-**Courbon, B., & Frazer-McKee, G. (forthcoming).**
-
-Représentations associées à trois métropoles occidentales : étude sémantique des constructions très + {Montréal, New York, Paris} et very + {Montreal, New York, Paris}.
-
-In *Représentations de l’espace dans le lexique*.
-:::
-:::
-:::
-:::
-:::
-
-
-:::{.project-card}
-:::{.project-kicker}
-Conference tools
-:::
-
-### Tools for the Journées de linguistique
-
-**Evaluation, abstract writing, and editorial project management**
-
-This project brings together tools developed through my work with the *Journées de linguistique*: an evaluation rubric for submissions, guidance on writing informative conference abstracts, and workflows for managing student-led editorial projects.
-
-The goal is to make academic evaluation and publication processes more explicit, transparent, and useful for students and early-career researchers.
-
-:::{.project-tags}
-:::{.project-tag}
-JDL
-:::
-
-:::{.project-tag}
-evaluation rubric
-:::
-
-:::{.project-tag}
-abstract writing
-:::
-
-:::{.project-tag}
-editorial work
-:::
-
-:::{.project-tag}
-project management
-:::
-:::
-
-:::{.project-outputs}
-
-**Related outputs**
-
-:::{.output-grid}
-:::{.output-item tabindex="0"}
-:::{.output-label}
-Conference abstract guidelines
-:::
-
-:::{.output-card}
-**Frazer-McKee, G., & Vogh, K. (2022).**
-
-Graduate students would benefit from guidelines for preparing conference abstracts: A rhetorical moves analysis of French-language conference abstracts in language-related fields.
-
-*WALLY: Working Papers in Applied Linguistics and Linguistics at York*, *2*(1), 89–111.
-
-[DOI](https://doi.org/10.25071/2564-2855.19)
-:::
-:::
-
-:::{.output-item tabindex="0"}
-:::{.output-label}
-Proceedings guide
-:::
-
-:::{.output-card}
-**Frazer-McKee, G., Gignac, N., & Wong, L. (2025).**
-
-Publier ses actes de colloque en ≈ 12 mois : guide à l’intention des éditeur·trice·s étudiant·e·s.
-
-*Actes des Journées de linguistique*, *1*, vi–xxv.
-
-[DOI](https://doi.org/10.70637/m5z63833)
-:::
-:::
-
-:::{.output-item tabindex="0"}
-:::{.output-label}
-Abstract-writing article
-:::
-
-:::{.output-card}
-**Frazer-McKee, G. (2026).**
-
-Préparer un résumé scientifique informatif et bien structuré : un facteur clé pour être accepté·e en colloque.
-
-*Actes des Journées de linguistique*, *2*, 1–8.
-
-[DOI](https://doi.org/10.70637/xkt9v194)
-:::
-:::
-:::
-
-:::
-:::
+```{=html}
+<div class="pj-article">
+    <h1 id="projects">Research projects</h1>
+    <p class="pj-intro">My ongoing and previous research in lexicology, corpus linguistics and research methodology.</p>
+    <section class="pj-doctoral" id="current-projects">
+      <div class="pj-doctoral-header" id="neological-diffusion-and-term-competition">
+        <div class="pj-kicker">Doctoral research</div>
+        <h2>Lexical innovation and diffusion</h2>
+        <p class="pj-facts">PhD by articles · Université Laval · 2022–present</p>
+        <p>My doctoral research investigates the linguistic and extralinguistic factors associated with the diffusion of lexical innovations, with a particular focus on lexical competition in Québec and France. It combines systematic evidence synthesis with empirical studies of language use across different communicative contexts.</p>
+        <p class="pj-supervision"><strong>Supervision:</strong> Bruno Courbon and Olivier Kraif<br><strong>Funding:</strong> Social Sciences and Humanities Research Council of Canada (SSHRC)</p>
+      </div>
+      <div class="pj-study-list">
+        <article class="pj-study" id="research-synthesis">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-book"></i></span>
+          <div>
+            <div class="pj-study-top"><h3>Factors associated with neological diffusion</h3><span class="pj-status pj-published">Protocol published</span></div>
+            <p class="pj-meta">Systematic evidence synthesis · 1952–2027</p>
+            <p>A scoping review mapping 75 years of English- and French-language scholarship on the factors associated with the diffusion and non-diffusion of lexical innovations. The review is in progress.</p>
+            <div class="pj-links"><a href="https://doi.org/10.12688/f1000research.180485.2" target="_blank" rel="noopener">Published protocol →</a><a href="https://doi.org/10.5683/SP4/8VWKVL" target="_blank" rel="noopener">Research dataset →</a></div>
+          </div>
+        </article>
+        <article class="pj-study" id="newspaper-corpora">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-newspaper"></i></span>
+          <div>
+            <div class="pj-study-top"><h3>Lexical competition in the press</h3><span class="pj-status">In progress</span></div>
+            <p class="pj-meta">Corpus-based study · 2008–2023</p>
+            <p>An investigation of the diffusion of competing lexical innovations in newspaper corpora from Québec and France, including the relationship between institutional language planning and observed language use.</p>
+          </div>
+        </article>
+        <article class="pj-study" id="social-media-corpora">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-chat-dots"></i></span>
+          <div>
+            <div class="pj-study-top"><h3>Lexical competition on social media</h3><span class="pj-status">In progress</span></div>
+            <p class="pj-meta">Large-scale Twitter corpus · 2008–2026</p>
+            <p>An investigation of lexical diffusion and competition in social media discourse, examining variation across linguistic communities and between institutional and non-institutional language users.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="pj-section" id="other-research">
+      <h2>Other ongoing research</h2>
+      <div class="pj-other-grid">
+        <article class="pj-other" id="llm-evidence-extraction">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-cpu"></i></span>
+          <h3>Large language models for evidence extraction</h3>
+          <p class="pj-meta">Research methodology · Computational methods</p>
+          <p>Evaluating the reliability of large language models for extracting structured information from scientific publications in the context of systematic evidence synthesis.</p>
+        </article>
+        <article class="pj-other" id="temperature-expressions">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-thermometer-half"></i></span>
+          <h3>Lexical variation in expressions of temperature</h3>
+          <p class="pj-meta">Lexical variation · Corpus linguistics</p>
+          <p>A comparative corpus-based investigation of how French speakers in Québec and France describe perceived temperature, combining social media data with meteorological observations.</p>
+        </article>
+        <article class="pj-other" id="degree-adverbs-and-proper-names">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-quote"></i></span>
+          <h3>Degree adverbs and proper names</h3>
+          <p class="pj-meta">Lexical semantics · Cognitive linguistics</p>
+          <p>An investigation of the semantic and cognitive mechanisms underlying constructions such as <em>very Kurt Cobain</em>, <em>so Montréal</em> and <em>très Paris</em>, extending research initiated during my MA.</p>
+          <p class="pj-note"><strong>Forthcoming:</strong> Book chapter with Bruno Courbon on representations associated with Montréal, New York and Paris.</p>
+          <div class="pj-links"><a href="https://doi.org/10.1163/18773109-01602002" target="_blank" rel="noopener">Published article →</a></div>
+        </article>
+        <article class="pj-other" id="rhetorical-organisation">
+          <span class="pj-icon"><i aria-hidden="true" class="bi bi-file-earmark-text"></i></span>
+          <h3>Rhetorical organisation of scientific abstracts</h3>
+          <p class="pj-meta">Academic discourse · Genre analysis</p>
+          <p>Corpus-based research on the rhetorical structure of conference abstracts and the conventions governing scholarly communication.</p>
+          <div class="pj-links"><a href="https://doi.org/10.25071/2564-2855.19" target="_blank" rel="noopener">Previous study →</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="pj-section" id="tools-for-the-journées-de-linguistique">
+      <h2>Research-informed tools and resources</h2>
+      <p class="pj-resource-lead">Resources developed through my work with the <em>Journées de linguistique</em> to make academic evaluation, writing and publication processes more transparent and accessible.</p>
+      <div class="pj-resources">
+        <article class="pj-resource" id="conference-evaluation-rubric"><span class="pj-resource-icon"><i aria-hidden="true" class="bi bi-list-check"></i></span><div><h3>Conference submission evaluation rubric</h3><p>Guidance for the systematic evaluation of conference abstracts.</p></div></article>
+        <article class="pj-resource" id="abstract-writing"><span class="pj-resource-icon"><i aria-hidden="true" class="bi bi-pencil"></i></span><div><h3>Writing informative scientific abstracts</h3><p>Research-informed recommendations for prospective conference presenters.</p><div class="pj-links"><a href="https://doi.org/10.70637/xkt9v194" target="_blank" rel="noopener">Read the article →</a></div></div></article>
+        <article class="pj-resource" id="conference-proceedings"><span class="pj-resource-icon"><i aria-hidden="true" class="bi bi-journal-text"></i></span><div><h3>Managing student-led conference proceedings</h3><p>A practical guide to editorial workflows and publication management.</p><div class="pj-links"><a href="https://doi.org/10.70637/m5z63833" target="_blank" rel="noopener">Read the guide →</a></div></div></article>
+      </div>
+    </section>
+    <div class="pj-bottom-links"><a href="./research-programme.html">Research programme →</a><a href="./research-publications.html">Publications →</a></div>
+  </div>
+```
