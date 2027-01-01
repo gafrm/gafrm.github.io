@@ -189,6 +189,8 @@ body.home-page .news-bottom { margin-top: 1.7rem; }
 @media (max-width: 850px) {
   body.home-page .hero-grid { margin: 2rem auto 0; gap: 3.25rem; }
   html:lang(fr) body.home-page .hero-grid { gap: 4rem; }
+  body.home-page .hero-text h1 .hero-surname { display: block; white-space: nowrap; }
+  body.home-page .hero-text h1 { font-size: min(clamp(2.4rem, 5vw, 4.25rem), 10vw); }
   body.home-page .hero-graphic > p { max-width: 350px; margin: 0 auto; }
   body.home-page .research-home { padding-top: 2rem; }
 }

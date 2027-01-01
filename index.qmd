@@ -22,7 +22,7 @@ listing:
 
 ::: {.hero-text}
 
-# Gabriel Frazer-McKee
+# Gabriel [Frazer-McKee]{.hero-surname}
 
 ## PhD candidate in linguistics at Université Laval
 

@@ -23,7 +23,7 @@ listing:
 
 ::: {.hero-text}
 
-# Gabriel Frazer-McKee
+# Gabriel [Frazer-McKee]{.hero-surname}
 
 ## Doctorant en linguistique à l’Université Laval
 
