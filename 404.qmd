@@ -1,5 +1,16 @@
 ---
+description-meta: &seo-description "The requested page could not be found on Gabriel Frazer-McKee’s academic website."
 title: Page Unplugged
+header-includes:
+  - '<meta name="robots" content="noindex, follow">'
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 The page you requested cannot be found (perhaps it was unplugged).

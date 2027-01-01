@@ -1,13 +1,21 @@
 ---
+description-meta: &seo-description "Le programme de recherche de Gabriel Frazer-McKee sur la diffusion néologique au Québec et en France allie linguistique de corpus, méthodes computationnelles et synthèse des connaissances."
 title: "Programme de recherche"
 subtitle: "Néologie, diffusion lexicale et étude du changement linguistique"
-description: "Présentation de mon programme de recherche en néologie, en linguistique de corpus, en diffusion lexicale et en innovation méthodologique."
-description-meta: "Présentation de mon programme de recherche en néologie, en linguistique de corpus, en diffusion lexicale et en innovation méthodologique."
 page-layout: full
 body-classes: "top-level-page research-programme-page"
 format:
   html:
     css: ../research-programme.css
+description: "Présentation de mon programme de recherche en néologie, en linguistique de corpus, en diffusion lexicale et en innovation méthodologique."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ```{=html}

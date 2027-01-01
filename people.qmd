@@ -1,5 +1,10 @@
 ---
+description-meta: &seo-description "Unused example team listing retained from the original website template."
 title: "People"
+# Unused demonstration page retained from the template; exclude from discovery.
+header-includes:
+  - '<meta name="robots" content="noindex, follow">'
+search: false
 subtitle: "Who we are"
 #image: files/group.jpeg
 page-layout: full
@@ -53,6 +58,14 @@ toc: false
 format:
   html:
     link-external-newwindow: true
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 

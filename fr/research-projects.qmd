@@ -1,12 +1,20 @@
 ---
+description-meta: &seo-description "Projets sur la diffusion néologique : synthèse des connaissances, corpus de presse québécoise et française, données Twitter et méthodes d’étude du changement lexical."
 title: "Projets de recherche"
-description: "Mes travaux passés et en cours en lexicologie, en linguistique de corpus et en méthodologie de la recherche."
-description-meta: "Mes travaux passés et en cours en lexicologie, en linguistique de corpus et en méthodologie de la recherche."
 page-layout: full
 body-classes: "top-level-page research-projects-page"
 format:
   html:
     css: ../research-projects.css
+description: "Mes travaux passés et en cours en lexicologie, en linguistique de corpus et en méthodologie de la recherche."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ```{=html}

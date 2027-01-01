@@ -1,10 +1,18 @@
 ---
+description-meta: &seo-description "About Gabriel Frazer-McKee, a PhD candidate in linguistics at Université Laval researching neology, lexical diffusion and computational corpus methods."
 title: "About"
-description-meta: "About Gabriel Frazer-McKee"
 page-navigation: false
 body-classes: top-level-page
 title-block-banner: false
 toc: false
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 ::: {.page-heading}
 # About

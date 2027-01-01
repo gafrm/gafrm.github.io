@@ -1,9 +1,18 @@
 ---
+description-meta: &seo-description "Curriculum vitæ universitaire de Gabriel Frazer-McKee : formation, publications, enseignement et engagement dans la communauté scientifique en linguistique."
 title: "Curriculum vitae"
-description: "Version Web de mon curriculum vitæ universitaire, synchronisée automatiquement avec mon dossier ORCID."
 toc: false
 page-layout: full
 body-classes: "top-level-page cv-page"
+description: "Version Web de mon curriculum vitæ universitaire, synchronisée automatiquement avec mon dossier ORCID."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ::: {.page-heading}

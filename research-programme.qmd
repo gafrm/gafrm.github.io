@@ -1,13 +1,21 @@
 ---
+description-meta: &seo-description "Gabriel Frazer-McKee’s research on lexical innovation and diffusion in Québec and France combines corpus linguistics, computational methods and evidence synthesis."
 title: "Research programme"
 subtitle: "Neology, lexical diffusion, and the study of language change"
-description: "An overview of my research programme in neology, corpus linguistics, lexical diffusion, and methodological innovation."
-description-meta: "An overview of my research programme in neology, corpus linguistics, lexical diffusion, and methodological innovation."
 page-layout: full
 body-classes: "top-level-page research-programme-page"
 format:
   html:
     css: research-programme.css
+description: "An overview of my research programme in neology, corpus linguistics, lexical diffusion, and methodological innovation."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ```{=html}

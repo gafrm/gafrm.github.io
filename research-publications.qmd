@@ -1,10 +1,19 @@
 ---
+description-meta: &seo-description "Research publications by Gabriel Frazer-McKee in linguistics, including work on lexical innovation, corpus analysis and academic discourse."
 title: "Publications"
-description: "Research publications and scholarly outputs."
 body-classes: "publications-page top-level-page"
 css: publications.css
 title-block-banner: false
 toc: false
+description: "Research publications and scholarly outputs."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ::: {.page-heading}

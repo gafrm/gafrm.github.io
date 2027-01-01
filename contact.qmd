@@ -1,7 +1,16 @@
 ---
+description-meta: &seo-description "Contact Gabriel Frazer-McKee at Université Laval about research in neology and lexical diffusion, publications, teaching or potential collaborations."
 title: "Contact"
 page-layout: full
 title-block-banner: false
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 :::{.contact-page}

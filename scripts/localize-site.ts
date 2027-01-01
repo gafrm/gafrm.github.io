@@ -7,7 +7,7 @@ const host = "https://www.gabriel-frazer-mckee.com";
 function publicPath(name, french) {
   return (french ? "/fr/" : "/") + (name === "index" ? "" : name + ".html");
 }
-function localizePage(html, path) {
+export function localizePage(html, path) {
   const french = path.startsWith("fr/");
   const name = path.replace(/^fr\//,"").replace(/\.html$/,"");
   const paired = translated.has(name);
@@ -44,27 +44,88 @@ function localizePage(html, path) {
   // Add the switch alongside Quarto's theme control (also visible on mobile).
   const label = french ? "EN" : "FR";
   const title = french ? "English" : "Français";
-  html = html.replace(/<a\b[^>]*\bdata-language-switch="true"[^>]*>[\s\S]*?<\/a>\s*/g,"");
+  html = html.replace(/\s*<a\b[^>]*\bdata-language-switch="true"[^>]*>[\s\S]*?<\/a>/g,"");
   html = html.replace(/(<div class="quarto-navbar-tools">)/, '$1\n  <a class="quarto-navigation-tool px-1 site-language-switch" data-language-switch="true" href="'+target+'" hreflang="'+(french?"en":"fr")+'" lang="'+(french?"en":"fr")+'" aria-label="'+title+'" title="'+title+'" style="font-size:0.85rem;font-weight:700;text-decoration:none;white-space:nowrap">'+label+'</a>');
-  if (paired && name !== "404") {
-    const en = host + publicPath(name,false), fr = host + publicPath(name,true);
-    html = html.replace(/^[ \t]*<link rel="(?:canonical"|alternate" hreflang="(?:en|fr|x-default)")[^>]*>\r?\n/gm,"");
-    html = html.replace("</head>", '<link rel="canonical" href="'+(french?fr:en)+'">\n<link rel="alternate" hreflang="en" href="'+en+'">\n<link rel="alternate" hreflang="fr" href="'+fr+'">\n<link rel="alternate" hreflang="x-default" href="'+en+'">\n</head>');
-  }
+  // Update the head only: body markup, navigation and page styling stay intact.
+  html = html.replace(/<head\b[^>]*>[\s\S]*?<\/head>/i, head => {
+    const canonical = canonicalUrl(path);
+    const indexable = isIndexable(html, path);
+    head = head.replace(/^[ \t]*<link\b[^>]*>\r?\n?/gmi, tag => {
+      const rel = attribute(tag, "rel");
+      return rel === "canonical" || (rel === "alternate" && attribute(tag, "hreflang")) ? "" : tag;
+    });
+    head = head.replace(/^[ \t]*<meta\b[^>]*>\r?\n?/gmi, tag =>
+      ["og:url", "og:type", "og:locale", "og:locale:alternate"].includes(attribute(tag, "property")) ? "" : tag);
+    const tags = [];
+    if (indexable) tags.push('<link rel="canonical" href="'+canonical+'">');
+    tags.push('<meta property="og:url" content="'+canonical+'">');
+    tags.push('<meta property="og:type" content="'+(path.startsWith("posts/") ? "article" : "website")+'">');
+    tags.push('<meta property="og:locale" content="'+(french ? "fr_CA" : "en_CA")+'">');
+    if (indexable && paired) {
+      const en = host + publicPath(name,false), fr = host + publicPath(name,true);
+      tags.push('<link rel="alternate" hreflang="en" href="'+en+'">');
+      tags.push('<link rel="alternate" hreflang="fr" href="'+fr+'">');
+      tags.push('<link rel="alternate" hreflang="x-default" href="'+en+'">');
+      tags.push('<meta property="og:locale:alternate" content="'+(french ? "en_CA" : "fr_CA")+'">');
+    }
+    return head.replace("</head>", tags.join("\n")+"\n</head>");
+  });
   return html;
 }
 
+// Only inspect generated tags; no dependency on a browser DOM or remote package.
+function attribute(tag, name) {
+  return tag.match(new RegExp('\\b'+name+'\\s*=\\s*["\']([^"\']*)["\']', "i"))?.[1] || "";
+}
+
+export function canonicalUrl(path) {
+  // Use the same directory form for every index page, including both homepages.
+  return host + "/" + path.replace(/(^|\/)index\.html$/, "$1");
+}
+
+export function isIndexable(html, path) {
+  if (!html.includes('id="quarto-header"') || /(^|\/)404\.html$/.test(path)) return false;
+  const meta = html.match(/<meta\b[^>]*>/gi) || [];
+  return !meta.some(tag =>
+    (attribute(tag, "name").toLowerCase() === "robots" && /\b(noindex|none)\b/i.test(attribute(tag, "content"))) ||
+    attribute(tag, "http-equiv").toLowerCase() === "refresh");
+}
+
+export function sitemapXml(urls) {
+  const escape = value => value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
+  // lastmod is optional. Do not carry forward stale dates or use render time as
+  // a proxy for when the page's content actually changed.
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    [...new Set(urls)].sort().map(url => '  <url><loc>'+escape(url)+'</loc></url>').join("\n") +
+    '\n</urlset>\n';
+}
+
 // Quarto runs project scripts from the project root. Walk generated pages only.
-async function walk(directory) {
-  for await (const entry of Deno.readDir(directory)) {
-    if (entry.isDirectory) {
-      if (!["site_libs","files"].includes(entry.name)) await walk(directory+"/"+entry.name);
-    } else if (entry.name.endsWith(".html")) {
-      const file=directory+"/"+entry.name;
-      const before=await Deno.readTextFile(file);
-      const after=localizePage(before,file.replace(/^docs\//,""));
-      if (after!==before) await Deno.writeTextFile(file,after);
+export async function localizeSite(outputDir) {
+  const urls = [];
+  async function walk(directory, prefix = "") {
+    for await (const entry of Deno.readDir(directory)) {
+      const path = prefix + entry.name;
+      const file = directory + "/" + entry.name;
+      if (entry.isDirectory) {
+        if (!["site_libs", "files"].includes(entry.name)) await walk(file, path + "/");
+      } else if (entry.name.endsWith(".html")) {
+        const before = await Deno.readTextFile(file);
+        const after = localizePage(before, path);
+        if (after !== before) await Deno.writeTextFile(file, after);
+        if (isIndexable(after, path)) urls.push(canonicalUrl(path));
+      }
     }
   }
+  await walk(outputDir);
+  const sitemap = sitemapXml(urls);
+  const file = outputDir + "/sitemap.xml";
+  let previous = "";
+  try { previous = await Deno.readTextFile(file); }
+  catch (error) { if (!(error instanceof Deno.errors.NotFound)) throw error; }
+  if (sitemap !== previous) await Deno.writeTextFile(file, sitemap);
 }
-await walk("docs");
+
+if (import.meta.main) {
+  await localizeSite(Deno.env.get("QUARTO_PROJECT_OUTPUT_DIR") || "docs");
+}

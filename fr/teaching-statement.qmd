@@ -1,7 +1,16 @@
 ---
+description-meta: &seo-description "La philosophie d’enseignement de Gabriel Frazer-McKee : raisonnement analytique, données langagières authentiques, attentes explicites et autonomie des étudiants."
 title: "Philosophie d’enseignement"
 title-block-banner: false
 body-classes: "teaching-page top-level-page"
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ::: {.page-heading}

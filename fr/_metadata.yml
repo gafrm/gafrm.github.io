@@ -1,2 +1,4 @@
 lang: fr-CA
 page-navigation: false
+open-graph:
+  locale: fr_CA

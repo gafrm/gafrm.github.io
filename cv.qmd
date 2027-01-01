@@ -1,8 +1,17 @@
 ---
-description: "A web version of my academic curriculum vitae, automatically synchronized with my ORCID record."
+description-meta: &seo-description "Academic CV of Gabriel Frazer-McKee: education, research publications, teaching experience and academic service in linguistics."
 toc: false
 page-layout: full
 body-classes: "top-level-page cv-page"
+description: "A web version of my academic curriculum vitae, automatically synchronized with my ORCID record."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ::: {.page-heading}

@@ -1,12 +1,20 @@
 ---
+description-meta: &seo-description "Research projects on neological diffusion: evidence synthesis, Québec and French newspaper corpora, Twitter data and methods for studying lexical change."
 title: "Research projects"
-description: "My ongoing and previous research in lexicology, corpus linguistics and research methodology."
-description-meta: "My ongoing and previous research in lexicology, corpus linguistics and research methodology."
 page-layout: full
 body-classes: "top-level-page research-projects-page"
 format:
   html:
     css: research-projects.css
+description: "My ongoing and previous research in lexicology, corpus linguistics and research methodology."
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ```{=html}

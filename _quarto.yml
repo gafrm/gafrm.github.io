@@ -9,12 +9,13 @@ project:
   resources:
     - CNAME
 # Meta
-description-meta: "Quarto Academic Website Template adapted from a template by Dr. Gang He"
 author-meta: "Gabriel Frazer-McKee"
 
 website:
   title: "Gabriel Frazer-McKee"
-  description: "Academic website of Gabriel Frazer-McKee"
+  description: "Gabriel Frazer-McKee, PhD candidate in linguistics at Université Laval, studies neology and lexical diffusion in Québec and France."
+  image: /files/images/Hero.png
+  image-alt: "Portrait of Gabriel Frazer-McKee"
   site-url: "https://www.gabriel-frazer-mckee.com"
  
   navbar:
@@ -64,7 +65,7 @@ website:
 
   draft-mode: unlinked
   
-  repo-url: https://github.com/drganghe/quarto-academic-website-template
+  repo-url: https://github.com/gafrm/gafrm.github.io
 #  repo-actions: [edit, issue, source]
   
   open-graph: true

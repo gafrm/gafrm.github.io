@@ -1,4 +1,5 @@
 ---
+description-meta: &seo-description "Gabriel Frazer-McKee, PhD candidate in linguistics at Université Laval, studies neology and lexical diffusion in Québec and France."
 title: Gabriel Frazer-McKee
 format: 
   html: 
@@ -14,6 +15,17 @@ listing:
     max-items: 3
     categories: false
     fields: [image, title, description, reading-time, date]
+pagetitle: "Neology and lexical diffusion"
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  title: "Neology and lexical diffusion – Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  title: "Neology and lexical diffusion – Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ::: {.landing-page}

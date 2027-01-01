@@ -1,7 +1,12 @@
 ---
+description-meta: &seo-description "Gabriel Frazer-McKee’s reflections on doctoral research, neology, academic life, conferences, funding and research methods."
 title: "Blog"
 subtitle: "Notes on doctoral research, neology, academic life, conferences, funding, and more"
-description-meta: "Posts about papers, events, news, and more"
+image: /files/images/Hero.png
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
+  card-style: summary
 body-classes: "top-level-page blog-page"
 listing: 
   sort: "date desc"
@@ -19,6 +24,9 @@ page-layout: full
 draft-mode: unlinked
 page-navigation: false
 title-block-banner: false
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait of Gabriel Frazer-McKee"
 ---
 
 ::: {.page-heading}

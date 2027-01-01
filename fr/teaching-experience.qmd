@@ -1,7 +1,16 @@
 ---
+description-meta: &seo-description "L’expérience d’enseignement de Gabriel Frazer-McKee à l’Université Laval en introduction à la linguistique, en lexicologie et en grammaire anglaise."
 title: "Enseignement"
 title-block-banner: false
 body-classes: "teaching-page top-level-page"
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 ::: {.page-heading}

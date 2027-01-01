@@ -1,5 +1,16 @@
 ---
+description-meta: &seo-description "La page demandée est introuvable sur le site universitaire de Gabriel Frazer-McKee."
 title: Page introuvable
+header-includes:
+  - '<meta name="robots" content="noindex, follow">'
+image: /files/images/Hero.png
+open-graph:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+twitter-card:
+  description: *seo-description
+  image-alt: "Portrait de Gabriel Frazer-McKee"
+  card-style: summary
 ---
 
 La page demandée est introuvable.
