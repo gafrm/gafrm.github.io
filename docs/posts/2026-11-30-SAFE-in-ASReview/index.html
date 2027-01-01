@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-11-30-SAFE-in-ASReview/480-75fc901bcb94.webp 480w, ../../files/image-variants/2026-11-30-SAFE-in-ASReview/960-75fc901bcb94.webp 960w, ../../files/image-variants/2026-11-30-SAFE-in-ASReview/1440-75fc901bcb94.webp 1440w";
+  banner.width = 1440;
+  banner.height = 480;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-03-03-LLM-assisted-data-extraction/480-e910cb3d088d.webp 480w, ../../files/image-variants/2026-03-03-LLM-assisted-data-extraction/960-e910cb3d088d.webp 960w, ../../files/image-variants/2026-03-03-LLM-assisted-data-extraction/1440-e910cb3d088d.webp 1440w";
+  banner.width = 1440;
+  banner.height = 810;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

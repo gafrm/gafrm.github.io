@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2025-06-15-Neology-training-school-Lisbon/480-b350b69fba1a.webp 480w, ../../files/image-variants/2025-06-15-Neology-training-school-Lisbon/960-b350b69fba1a.webp 960w, ../../files/image-variants/2025-06-15-Neology-training-school-Lisbon/1440-b350b69fba1a.webp 1440w";
+  banner.width = 1484;
+  banner.height = 1060;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

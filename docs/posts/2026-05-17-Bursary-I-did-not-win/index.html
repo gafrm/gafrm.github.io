@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-05-17-Bursary-I-did-not-win/480-0cb4b315ff88.webp 480w, ../../files/image-variants/2026-05-17-Bursary-I-did-not-win/960-0cb4b315ff88.webp 960w, ../../files/image-variants/2026-05-17-Bursary-I-did-not-win/1440-0cb4b315ff88.webp 1440w";
+  banner.width = 1536;
+  banner.height = 1024;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

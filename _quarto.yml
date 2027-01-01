@@ -4,10 +4,12 @@ project:
   pre-render:  # This can be deleted if you are using the manually curated list of publications in publications.qmd
     - scripts/fetch-orcid.ts  # Automatically generate publications.yml from ORCID publications
     - scripts/localize-fragments.ts  # Build French CV/publications from the same ORCID cache
+    - scripts/optimize-images.ts  # Refresh responsive WebP copies when ImageMagick is available
   post-render:
     - scripts/localize-site.ts  # Bilingual navigation and alternate-language metadata
   resources:
     - CNAME
+    - "files/image-variants/**"
 # Meta
 author-meta: "Gabriel Frazer-McKee"
 

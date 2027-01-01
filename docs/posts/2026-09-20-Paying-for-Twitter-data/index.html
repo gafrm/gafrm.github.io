@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-09-20-Paying-for-Twitter-data/480-381a02a2e0fb.webp 480w, ../../files/image-variants/2026-09-20-Paying-for-Twitter-data/960-381a02a2e0fb.webp 960w, ../../files/image-variants/2026-09-20-Paying-for-Twitter-data/1440-381a02a2e0fb.webp 1440w";
+  banner.width = 1440;
+  banner.height = 810;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

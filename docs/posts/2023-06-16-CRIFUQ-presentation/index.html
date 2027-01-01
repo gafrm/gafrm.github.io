@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2023-06-16-CRIFUQ-presentation/480-680f4c618d61.webp 480w, ../../files/image-variants/2023-06-16-CRIFUQ-presentation/960-680f4c618d61.webp 960w, ../../files/image-variants/2023-06-16-CRIFUQ-presentation/1440-680f4c618d61.webp 1440w";
+  banner.width = 1535;
+  banner.height = 1024;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

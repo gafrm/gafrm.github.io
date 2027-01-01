@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-08-10-Travel-fellowship-SSHRC/480-eeef6704535c.webp 480w, ../../files/image-variants/2026-08-10-Travel-fellowship-SSHRC/960-eeef6704535c.webp 960w, ../../files/image-variants/2026-08-10-Travel-fellowship-SSHRC/1440-eeef6704535c.webp 1440w";
+  banner.width = 1672;
+  banner.height = 941;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

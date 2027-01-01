@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-02-25-Parental-leave/480-b07da029a966.webp 480w, ../../files/image-variants/2026-02-25-Parental-leave/960-b07da029a966.webp 960w, ../../files/image-variants/2026-02-25-Parental-leave/1440-b07da029a966.webp 1440w";
+  banner.width = 1448;
+  banner.height = 1086;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

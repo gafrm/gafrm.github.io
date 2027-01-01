@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2025-02-11-Doctoral-Exam-1/480-14e07c147e9b.webp 480w, ../../files/image-variants/2025-02-11-Doctoral-Exam-1/960-14e07c147e9b.webp 960w, ../../files/image-variants/2025-02-11-Doctoral-Exam-1/1440-14e07c147e9b.webp 1440w";
+  banner.width = 1672;
+  banner.height = 941;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

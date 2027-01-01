@@ -1,3 +1,5 @@
+import { loadImageVariants, optimizePageImages } from "./image-variants.ts";
+
 // Localize Quarto's site-wide navbar after rendering, without maintaining two themes.
 // Existing English URLs remain unchanged; only translated pages receive hreflang.
 const translated = new Set(["index","about","research-programme","research-projects","research-publications","teaching-statement","teaching-experience","contact","cv","404"]);
@@ -216,6 +218,7 @@ function structuredDataScript(head, path) {
 // Quarto runs project scripts from the project root. Walk generated pages only.
 export async function localizeSite(outputDir) {
   const urls = [];
+  const images = await loadImageVariants(outputDir);
   async function walk(directory, prefix = "") {
     for await (const entry of Deno.readDir(directory)) {
       const path = prefix + entry.name;
@@ -224,7 +227,7 @@ export async function localizeSite(outputDir) {
         if (!["site_libs", "files"].includes(entry.name)) await walk(file, path + "/");
       } else if (entry.name.endsWith(".html")) {
         const before = await Deno.readTextFile(file);
-        const after = localizePage(before, path);
+        const after = optimizePageImages(localizePage(before, path), path, images);
         if (after !== before) await Deno.writeTextFile(file, after);
         if (isIndexable(after, path)) urls.push(canonicalUrl(path));
       }

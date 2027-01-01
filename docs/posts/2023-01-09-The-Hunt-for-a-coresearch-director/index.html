@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2023-01-09-The-Hunt-for-a-coresearch-director/480-95a83ea0eb27.webp 480w, ../../files/image-variants/2023-01-09-The-Hunt-for-a-coresearch-director/960-95a83ea0eb27.webp 960w, ../../files/image-variants/2023-01-09-The-Hunt-for-a-coresearch-director/1024-95a83ea0eb27.webp 1024w";
+  banner.width = 1024;
+  banner.height = 1536;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2024-05-28-Conference-presentation-Pilsen/480-7d5f230de338.webp 480w, ../../files/image-variants/2024-05-28-Conference-presentation-Pilsen/960-7d5f230de338.webp 960w, ../../files/image-variants/2024-05-28-Conference-presentation-Pilsen/1440-7d5f230de338.webp 1440w";
+  banner.width = 1448;
+  banner.height = 1086;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

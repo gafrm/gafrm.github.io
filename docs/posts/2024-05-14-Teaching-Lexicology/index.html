@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2024-05-14-Teaching-Lexicology/480-fbe25f3a3f4f.webp 480w, ../../files/image-variants/2024-05-14-Teaching-Lexicology/960-fbe25f3a3f4f.webp 960w, ../../files/image-variants/2024-05-14-Teaching-Lexicology/1440-fbe25f3a3f4f.webp 1440w";
+  banner.width = 1447;
+  banner.height = 1087;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

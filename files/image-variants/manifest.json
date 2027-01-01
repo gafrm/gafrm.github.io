@@ -1,0 +1,1055 @@
+{
+  "version": 1,
+  "images": {
+    "files/images/Hero.png": {
+      "sha256": "74d67db0cda78a697ae89e3e57bcbce4b0cfa211657ec89551edba1b8e347b27",
+      "width": 1650,
+      "height": 2475,
+      "variants": [
+        {
+          "path": "files/image-variants/hero/480-74d67db0cda7.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 85056
+        },
+        {
+          "path": "files/image-variants/hero/960-74d67db0cda7.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 308338
+        },
+        {
+          "path": "files/image-variants/hero/1440-74d67db0cda7.webp",
+          "width": 1440,
+          "height": 2160,
+          "bytes": 605784
+        }
+      ]
+    },
+    "posts/2022-09-02-Why-a-blog/featured.png": {
+      "sha256": "11f80ba75ff7919d628832938918d5b2c095bf5a97c8c5d8ab3bce7b50b23f1c",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2022-09-02-Why-a-blog/480-11f80ba75ff7.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 44944
+        },
+        {
+          "path": "files/image-variants/2022-09-02-Why-a-blog/960-11f80ba75ff7.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 181486
+        },
+        {
+          "path": "files/image-variants/2022-09-02-Why-a-blog/1440-11f80ba75ff7.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 402988
+        }
+      ]
+    },
+    "posts/2022-09-05-Starting-PhD/featured.png": {
+      "sha256": "cf3c5e9bbc28d3cdcab3b0c218db91505e3a9e0c0c0eb6a0668d054bc1c27ba8",
+      "width": 1671,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2022-09-05-Starting-PhD/480-cf3c5e9bbc28.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 75682
+        },
+        {
+          "path": "files/image-variants/2022-09-05-Starting-PhD/960-cf3c5e9bbc28.webp",
+          "width": 960,
+          "height": 541,
+          "bytes": 309594
+        },
+        {
+          "path": "files/image-variants/2022-09-05-Starting-PhD/1440-cf3c5e9bbc28.webp",
+          "width": 1440,
+          "height": 811,
+          "bytes": 667464
+        }
+      ]
+    },
+    "posts/2022-11-02-Publication-Abstract-rhetorical-moves/featured.png": {
+      "sha256": "e563233358845a5079e19e7c13c3169cec12acac4668c747fba34d2d20f7d9ff",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2022-11-02-Publication-Abstract-rhetorical-moves/480-e56323335884.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 42432
+        },
+        {
+          "path": "files/image-variants/2022-11-02-Publication-Abstract-rhetorical-moves/960-e56323335884.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 173862
+        },
+        {
+          "path": "files/image-variants/2022-11-02-Publication-Abstract-rhetorical-moves/1440-e56323335884.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 383062
+        }
+      ]
+    },
+    "posts/2023-01-09-The-Hunt-for-a-coresearch-director/featured.png": {
+      "sha256": "95a83ea0eb270a4fe3a1e54e58b7d0e04f2531fc7fc1dc79906a611a1276dfea",
+      "width": 1024,
+      "height": 1536,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-01-09-The-Hunt-for-a-coresearch-director/480-95a83ea0eb27.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 116956
+        },
+        {
+          "path": "files/image-variants/2023-01-09-The-Hunt-for-a-coresearch-director/960-95a83ea0eb27.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 504214
+        },
+        {
+          "path": "files/image-variants/2023-01-09-The-Hunt-for-a-coresearch-director/1024-95a83ea0eb27.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 584264
+        }
+      ]
+    },
+    "posts/2023-05-01-SSHRC-funding/featured.png": {
+      "sha256": "37d88dd4f9f626d6b89fb744f39dc9101b2f9049ec3e6b2c3b93817ec8ac4f70",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-05-01-SSHRC-funding/480-37d88dd4f9f6.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 36238
+        },
+        {
+          "path": "files/image-variants/2023-05-01-SSHRC-funding/960-37d88dd4f9f6.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 147268
+        },
+        {
+          "path": "files/image-variants/2023-05-01-SSHRC-funding/1440-37d88dd4f9f6.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 317070
+        }
+      ]
+    },
+    "posts/2023-05-05-Olivier-accepts-to-cosupervise/featured.png": {
+      "sha256": "d954c6b5326c1d11707d2f2cb62f58b592c5540d9456f34b292293800addf2f3",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-05-05-Olivier-accepts-to-cosupervise/480-d954c6b5326c.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 65346
+        },
+        {
+          "path": "files/image-variants/2023-05-05-Olivier-accepts-to-cosupervise/960-d954c6b5326c.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 277002
+        },
+        {
+          "path": "files/image-variants/2023-05-05-Olivier-accepts-to-cosupervise/1440-d954c6b5326c.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 605804
+        }
+      ]
+    },
+    "posts/2023-05-12-ENEOLI-funded/featured.png": {
+      "sha256": "b191ae3a4f44a4c5f563c634de76f0128ea759158457265282bfbfc8974e2bc4",
+      "width": 1535,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-05-12-ENEOLI-funded/480-b191ae3a4f44.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 62626
+        },
+        {
+          "path": "files/image-variants/2023-05-12-ENEOLI-funded/960-b191ae3a4f44.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 255186
+        },
+        {
+          "path": "files/image-variants/2023-05-12-ENEOLI-funded/1440-b191ae3a4f44.webp",
+          "width": 1440,
+          "height": 961,
+          "bytes": 513146
+        }
+      ]
+    },
+    "posts/2023-06-16-CRIFUQ-presentation/featured.png": {
+      "sha256": "680f4c618d61dd6b57b077c019abe92ac7608b5c9ad708542a47d00263f730bf",
+      "width": 1535,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-06-16-CRIFUQ-presentation/480-680f4c618d61.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 48258
+        },
+        {
+          "path": "files/image-variants/2023-06-16-CRIFUQ-presentation/960-680f4c618d61.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 184334
+        },
+        {
+          "path": "files/image-variants/2023-06-16-CRIFUQ-presentation/1440-680f4c618d61.webp",
+          "width": 1440,
+          "height": 961,
+          "bytes": 377280
+        }
+      ]
+    },
+    "posts/2023-06-27-Death-of-academic-Twitter-API/featured.png": {
+      "sha256": "1f4007ef29f44360560db433cb9c0e470ca18129b889acc739aa1c977aa70c0e",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-06-27-Death-of-academic-Twitter-API/480-1f4007ef29f4.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 51316
+        },
+        {
+          "path": "files/image-variants/2023-06-27-Death-of-academic-Twitter-API/960-1f4007ef29f4.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 229928
+        },
+        {
+          "path": "files/image-variants/2023-06-27-Death-of-academic-Twitter-API/1440-1f4007ef29f4.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 500748
+        }
+      ]
+    },
+    "posts/2023-12-22-Finished-coursework/featured.png": {
+      "sha256": "8962c6b1ea7dfc70ecd0f799a77e59d0fb4712f6cad94a04eccdbccca3ad7f65",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2023-12-22-Finished-coursework/480-8962c6b1ea7d.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 43198
+        },
+        {
+          "path": "files/image-variants/2023-12-22-Finished-coursework/960-8962c6b1ea7d.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 198544
+        },
+        {
+          "path": "files/image-variants/2023-12-22-Finished-coursework/1440-8962c6b1ea7d.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 447688
+        }
+      ]
+    },
+    "posts/2024-05-14-Teaching-Lexicology/featured.png": {
+      "sha256": "fbe25f3a3f4fb1114deac9bb49e7ad86a0a8aead96f940edd956796b6307a663",
+      "width": 1447,
+      "height": 1087,
+      "variants": [
+        {
+          "path": "files/image-variants/2024-05-14-Teaching-Lexicology/480-fbe25f3a3f4f.webp",
+          "width": 480,
+          "height": 361,
+          "bytes": 57360
+        },
+        {
+          "path": "files/image-variants/2024-05-14-Teaching-Lexicology/960-fbe25f3a3f4f.webp",
+          "width": 960,
+          "height": 721,
+          "bytes": 229070
+        },
+        {
+          "path": "files/image-variants/2024-05-14-Teaching-Lexicology/1440-fbe25f3a3f4f.webp",
+          "width": 1440,
+          "height": 1082,
+          "bytes": 459154
+        }
+      ]
+    },
+    "posts/2024-05-28-Conference-presentation-Pilsen/featured.png": {
+      "sha256": "7d5f230de3382e62b99afd0b308ca74ff59c138b2a34011ba62aa2a39660f605",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2024-05-28-Conference-presentation-Pilsen/480-7d5f230de338.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 79940
+        },
+        {
+          "path": "files/image-variants/2024-05-28-Conference-presentation-Pilsen/960-7d5f230de338.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 338606
+        },
+        {
+          "path": "files/image-variants/2024-05-28-Conference-presentation-Pilsen/1440-7d5f230de338.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 681096
+        }
+      ]
+    },
+    "posts/2024-05-31-Fellowship-increased-by-40k/featured.png": {
+      "sha256": "6b488bf4a4e2f2ddd5b70d7512c464afb0974fbb38d1e5d3d282eb7de7f13f58",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2024-05-31-Fellowship-increased-by-40k/480-6b488bf4a4e2.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 65612
+        },
+        {
+          "path": "files/image-variants/2024-05-31-Fellowship-increased-by-40k/960-6b488bf4a4e2.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 292712
+        },
+        {
+          "path": "files/image-variants/2024-05-31-Fellowship-increased-by-40k/1440-6b488bf4a4e2.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 611852
+        }
+      ]
+    },
+    "posts/2024-07-24-degree-adverb-proper-name/featured.png": {
+      "sha256": "68d49d65c579045e3cbe40a4c5563d15c5dd9fdd0f8076324a83670fd34f1ada",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2024-07-24-degree-adverb-proper-name/480-68d49d65c579.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 24616
+        },
+        {
+          "path": "files/image-variants/2024-07-24-degree-adverb-proper-name/960-68d49d65c579.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 70474
+        },
+        {
+          "path": "files/image-variants/2024-07-24-degree-adverb-proper-name/1440-68d49d65c579.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 125832
+        }
+      ]
+    },
+    "posts/2025-02-11-Doctoral-Exam-1/featured.png": {
+      "sha256": "14e07c147e9b315cb68f4a64b8c2fd01a0669740cf595899d7ef554534114077",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/480-14e07c147e9b.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 46028
+        },
+        {
+          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/960-14e07c147e9b.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 208192
+        },
+        {
+          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/1440-14e07c147e9b.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 460516
+        }
+      ]
+    },
+    "posts/2025-02-12-Cutting-down-teaching-load/featured.png": {
+      "sha256": "6d6e16b737ca1a599fd6324a2633fd472596f2b099becec28c100c14e0d71697",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-02-12-Cutting-down-teaching-load/480-6d6e16b737ca.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 55862
+        },
+        {
+          "path": "files/image-variants/2025-02-12-Cutting-down-teaching-load/960-6d6e16b737ca.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 254748
+        },
+        {
+          "path": "files/image-variants/2025-02-12-Cutting-down-teaching-load/1440-6d6e16b737ca.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 542680
+        }
+      ]
+    },
+    "posts/2025-05-15-Filming-JDL-2025/featured.png": {
+      "sha256": "6c920d495d4965f07f9e33ab0afe9863371b57b9fbc453e982efc9af7938587b",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-05-15-Filming-JDL-2025/480-6c920d495d49.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 62954
+        },
+        {
+          "path": "files/image-variants/2025-05-15-Filming-JDL-2025/960-6c920d495d49.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 268812
+        },
+        {
+          "path": "files/image-variants/2025-05-15-Filming-JDL-2025/1440-6c920d495d49.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 579314
+        }
+      ]
+    },
+    "posts/2025-06-15-Neology-training-school-Lisbon/featured.png": {
+      "sha256": "b350b69fba1a56bcb77a5bbb5046588ca9d4de83cdf149bb29a2ea0e416b63ab",
+      "width": 1484,
+      "height": 1060,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-06-15-Neology-training-school-Lisbon/480-b350b69fba1a.webp",
+          "width": 480,
+          "height": 343,
+          "bytes": 73464
+        },
+        {
+          "path": "files/image-variants/2025-06-15-Neology-training-school-Lisbon/960-b350b69fba1a.webp",
+          "width": 960,
+          "height": 686,
+          "bytes": 298128
+        },
+        {
+          "path": "files/image-variants/2025-06-15-Neology-training-school-Lisbon/1440-b350b69fba1a.webp",
+          "width": 1440,
+          "height": 1029,
+          "bytes": 591842
+        }
+      ]
+    },
+    "posts/2025-06-29-Research-stay-Grenoble/featured.png": {
+      "sha256": "15fba101e3e7c60b06c01179d907f892dcc76429b7ba9739d05895eabfe17f26",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-06-29-Research-stay-Grenoble/480-15fba101e3e7.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 76530
+        },
+        {
+          "path": "files/image-variants/2025-06-29-Research-stay-Grenoble/960-15fba101e3e7.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 331728
+        },
+        {
+          "path": "files/image-variants/2025-06-29-Research-stay-Grenoble/1440-15fba101e3e7.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 719842
+        }
+      ]
+    },
+    "posts/2025-07-12-Letter-thanks-donor/featured.png": {
+      "sha256": "aadf27afe314a5b268dc223ece7cdccc5141778a9dad6a09973924ac63ae968b",
+      "width": 1086,
+      "height": 1448,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-07-12-Letter-thanks-donor/480-aadf27afe314.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 127182
+        },
+        {
+          "path": "files/image-variants/2025-07-12-Letter-thanks-donor/960-aadf27afe314.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 497978
+        },
+        {
+          "path": "files/image-variants/2025-07-12-Letter-thanks-donor/1086-aadf27afe314.webp",
+          "width": 1086,
+          "height": 1448,
+          "bytes": 627766
+        }
+      ]
+    },
+    "posts/2025-08-30-JDL-2024-proceedings-published/featured.png": {
+      "sha256": "ecf95a7c5af5179f9664b073cfd67ddafe014e5019152ce8592d0d35716a0781",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-08-30-JDL-2024-proceedings-published/480-ecf95a7c5af5.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 66664
+        },
+        {
+          "path": "files/image-variants/2025-08-30-JDL-2024-proceedings-published/960-ecf95a7c5af5.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 291104
+        },
+        {
+          "path": "files/image-variants/2025-08-30-JDL-2024-proceedings-published/1440-ecf95a7c5af5.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 627566
+        }
+      ]
+    },
+    "posts/2025-09-12-Research-stay-France-postponed/featured.png": {
+      "sha256": "697cb5f840898e89773ac85932182e49ab550a0c94ee96ed78797f23d0c8814e",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2025-09-12-Research-stay-France-postponed/480-697cb5f84089.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 62380
+        },
+        {
+          "path": "files/image-variants/2025-09-12-Research-stay-France-postponed/960-697cb5f84089.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 288698
+        },
+        {
+          "path": "files/image-variants/2025-09-12-Research-stay-France-postponed/1440-697cb5f84089.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 598926
+        }
+      ]
+    },
+    "posts/2026-02-24-Doctoral-Exam-2/featured.png": {
+      "sha256": "18763d5e97d8830edfc43e4514a1934bbae3f978c88436602b802715c32ccc02",
+      "width": 1668,
+      "height": 943,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-02-24-Doctoral-Exam-2/480-18763d5e97d8.webp",
+          "width": 480,
+          "height": 271,
+          "bytes": 25636
+        },
+        {
+          "path": "files/image-variants/2026-02-24-Doctoral-Exam-2/960-18763d5e97d8.webp",
+          "width": 960,
+          "height": 543,
+          "bytes": 122776
+        },
+        {
+          "path": "files/image-variants/2026-02-24-Doctoral-Exam-2/1440-18763d5e97d8.webp",
+          "width": 1440,
+          "height": 814,
+          "bytes": 251996
+        }
+      ]
+    },
+    "posts/2026-02-25-Parental-leave/featured.png": {
+      "sha256": "b07da029a966e6c57643c6111c57cfcca186b02ca9cc4687012a90e892154039",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-02-25-Parental-leave/480-b07da029a966.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 56190
+        },
+        {
+          "path": "files/image-variants/2026-02-25-Parental-leave/960-b07da029a966.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 267176
+        },
+        {
+          "path": "files/image-variants/2026-02-25-Parental-leave/1440-b07da029a966.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 580586
+        }
+      ]
+    },
+    "posts/2026-03-03-LLM-assisted-data-extraction/featured.png": {
+      "sha256": "e910cb3d088de4fbaa679e56dfcdf622ff2d400a8f32d8cde152283a74c4690b",
+      "width": 1440,
+      "height": 810,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-03-03-LLM-assisted-data-extraction/480-e910cb3d088d.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 40686
+        },
+        {
+          "path": "files/image-variants/2026-03-03-LLM-assisted-data-extraction/960-e910cb3d088d.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 207696
+        },
+        {
+          "path": "files/image-variants/2026-03-03-LLM-assisted-data-extraction/1440-e910cb3d088d.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 543822
+        }
+      ]
+    },
+    "posts/2026-03-04-Leaving-JDL/featured.png": {
+      "sha256": "661915da5797dc6c039d9b5cb6df83a9de2fedc207bb8625c3dcb468eeeba27a",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-03-04-Leaving-JDL/480-661915da5797.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 50166
+        },
+        {
+          "path": "files/image-variants/2026-03-04-Leaving-JDL/960-661915da5797.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 195844
+        },
+        {
+          "path": "files/image-variants/2026-03-04-Leaving-JDL/1440-661915da5797.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 381088
+        }
+      ]
+    },
+    "posts/2026-05-17-Bursary-I-did-not-win/featured.png": {
+      "sha256": "0cb4b315ff888ca33c2aa8f423ac71955d0ad7b8e01cfc8751b72337d518d709",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-05-17-Bursary-I-did-not-win/480-0cb4b315ff88.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 58340
+        },
+        {
+          "path": "files/image-variants/2026-05-17-Bursary-I-did-not-win/960-0cb4b315ff88.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 255422
+        },
+        {
+          "path": "files/image-variants/2026-05-17-Bursary-I-did-not-win/1440-0cb4b315ff88.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 581482
+        }
+      ]
+    },
+    "posts/2026-06-11-First-peer-review-experience/featured.png": {
+      "sha256": "a05885c6aa2c99259ae942d28bf41fc8ed463535deb4435689d5ba859c11a29f",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-06-11-First-peer-review-experience/480-a05885c6aa2c.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 54868
+        },
+        {
+          "path": "files/image-variants/2026-06-11-First-peer-review-experience/960-a05885c6aa2c.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 230038
+        },
+        {
+          "path": "files/image-variants/2026-06-11-First-peer-review-experience/1440-a05885c6aa2c.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 494354
+        }
+      ]
+    },
+    "posts/2026-06-16-First-invited-presentation/featured.png": {
+      "sha256": "db9be2e16fdf50b170919bc40f1dad4ceb49427a674b0a67465fd911903cd8b5",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-06-16-First-invited-presentation/480-db9be2e16fdf.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 75988
+        },
+        {
+          "path": "files/image-variants/2026-06-16-First-invited-presentation/960-db9be2e16fdf.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 315850
+        },
+        {
+          "path": "files/image-variants/2026-06-16-First-invited-presentation/1440-db9be2e16fdf.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 636384
+        }
+      ]
+    },
+    "posts/2026-06-17-JDL-2025-published/featured.png": {
+      "sha256": "cd41e9c9e8000cacaf913ba8b14204852b015f96c596b4d6071b931403e545c5",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-06-17-JDL-2025-published/480-cd41e9c9e800.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 70400
+        },
+        {
+          "path": "files/image-variants/2026-06-17-JDL-2025-published/960-cd41e9c9e800.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 291486
+        },
+        {
+          "path": "files/image-variants/2026-06-17-JDL-2025-published/1440-cd41e9c9e800.webp",
+          "width": 1440,
+          "height": 1080,
+          "bytes": 632322
+        }
+      ]
+    },
+    "posts/2026-06-19-Attending-GTallarico-talk/featured.png": {
+      "sha256": "2233797e3bd896ed9146dc816d87beb62c8770c4ae965937280750f6a0e98846",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/480-2233797e3bd8.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 82342
+        },
+        {
+          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/960-2233797e3bd8.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 339676
+        },
+        {
+          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/1440-2233797e3bd8.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 715192
+        }
+      ]
+    },
+    "posts/2026-06-20-F1000-protocol-published/featured.png": {
+      "sha256": "5c4536939457b8a27be16d8a8745c9320b8788aa5757eda523f8e0348b97b058",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-06-20-F1000-protocol-published/480-5c4536939457.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 56114
+        },
+        {
+          "path": "files/image-variants/2026-06-20-F1000-protocol-published/960-5c4536939457.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 219748
+        },
+        {
+          "path": "files/image-variants/2026-06-20-F1000-protocol-published/1440-5c4536939457.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 472046
+        }
+      ]
+    },
+    "posts/2026-08-05-Postdoc-preparation/featured.png": {
+      "sha256": "439e24a8004df6f5323b79c457e0eb295eee258ed194c3621740b2d5065e2b1f",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-08-05-Postdoc-preparation/480-439e24a8004d.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 60316
+        },
+        {
+          "path": "files/image-variants/2026-08-05-Postdoc-preparation/960-439e24a8004d.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 265916
+        },
+        {
+          "path": "files/image-variants/2026-08-05-Postdoc-preparation/1440-439e24a8004d.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 598074
+        }
+      ]
+    },
+    "posts/2026-08-06-Pipx-is-glorious/featured.png": {
+      "sha256": "d1fda1d12abcf5f0a2b99803460844b4224dcce81b459a14f71050d53583a8f9",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-08-06-Pipx-is-glorious/480-d1fda1d12abc.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 73514
+        },
+        {
+          "path": "files/image-variants/2026-08-06-Pipx-is-glorious/960-d1fda1d12abc.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 311550
+        },
+        {
+          "path": "files/image-variants/2026-08-06-Pipx-is-glorious/1440-d1fda1d12abc.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 657168
+        }
+      ]
+    },
+    "posts/2026-08-07-TDM-in-Canada/featured.png": {
+      "sha256": "ab82bec3bc5e2575219d078bcd2f52c03d1d1422e921d2b00514a71a7c7c3289",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-08-07-TDM-in-Canada/480-ab82bec3bc5e.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 75680
+        },
+        {
+          "path": "files/image-variants/2026-08-07-TDM-in-Canada/960-ab82bec3bc5e.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 325340
+        },
+        {
+          "path": "files/image-variants/2026-08-07-TDM-in-Canada/1440-ab82bec3bc5e.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 719728
+        }
+      ]
+    },
+    "posts/2026-08-10-Travel-fellowship-SSHRC/featured.png": {
+      "sha256": "eeef6704535c9984df12083ba1c93023f50bc3e70523bb6a2af0bc6dfbe0b011",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-08-10-Travel-fellowship-SSHRC/480-eeef6704535c.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 53456
+        },
+        {
+          "path": "files/image-variants/2026-08-10-Travel-fellowship-SSHRC/960-eeef6704535c.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 230876
+        },
+        {
+          "path": "files/image-variants/2026-08-10-Travel-fellowship-SSHRC/1440-eeef6704535c.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 515838
+        }
+      ]
+    },
+    "posts/2026-08-13-SSHRC-Postdoc-winner-profiles/featured.png": {
+      "sha256": "cd76154049df4429ba2534a665c26fdac1529e7f12022a113fa67072edab2a05",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-08-13-SSHRC-Postdoc-winner-profiles/480-cd76154049df.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 42024
+        },
+        {
+          "path": "files/image-variants/2026-08-13-SSHRC-Postdoc-winner-profiles/960-cd76154049df.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 190490
+        },
+        {
+          "path": "files/image-variants/2026-08-13-SSHRC-Postdoc-winner-profiles/1440-cd76154049df.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 431036
+        }
+      ]
+    },
+    "posts/2026-09-20-Paying-for-Twitter-data/featured.png": {
+      "sha256": "381a02a2e0fb602983825e5bbeea6161ce1add1ef536ee1c8c89696a73ed0cbe",
+      "width": 1440,
+      "height": 810,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/480-381a02a2e0fb.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 53520
+        },
+        {
+          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/960-381a02a2e0fb.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 221448
+        },
+        {
+          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/1440-381a02a2e0fb.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 518974
+        }
+      ]
+    },
+    "posts/2026-11-30-SAFE-in-ASReview/featured.png": {
+      "sha256": "75fc901bcb94e5a730541ac245d2232f0675f708463f6977a24d3b3ee5b77ae0",
+      "width": 1440,
+      "height": 480,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-11-30-SAFE-in-ASReview/480-75fc901bcb94.webp",
+          "width": 480,
+          "height": 160,
+          "bytes": 16586
+        },
+        {
+          "path": "files/image-variants/2026-11-30-SAFE-in-ASReview/960-75fc901bcb94.webp",
+          "width": 960,
+          "height": 320,
+          "bytes": 71652
+        },
+        {
+          "path": "files/image-variants/2026-11-30-SAFE-in-ASReview/1440-75fc901bcb94.webp",
+          "width": 1440,
+          "height": 480,
+          "bytes": 195330
+        }
+      ]
+    },
+    "posts/2026-12-31A-Year-On-Parental-Leave/featured.png": {
+      "sha256": "26880d4ecfcd3f5b4e221b78942d8c80fc5d124d60ef02d837ce8ce2159773e5",
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "path": "files/image-variants/2026-12-31A-Year-On-Parental-Leave/480-26880d4ecfcd.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 23248
+        },
+        {
+          "path": "files/image-variants/2026-12-31A-Year-On-Parental-Leave/960-26880d4ecfcd.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 133292
+        },
+        {
+          "path": "files/image-variants/2026-12-31A-Year-On-Parental-Leave/1440-26880d4ecfcd.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 300320
+        }
+      ]
+    },
+    "posts/2027-01-01-Research-access-Bill-C34/featured.png": {
+      "sha256": "338c8c42668cb9a661855053eeef1019fbe27aa7c7bbae9d1cd678c4cba8665a",
+      "width": 1440,
+      "height": 810,
+      "variants": [
+        {
+          "path": "files/image-variants/2027-01-01-Research-access-Bill-C34/480-338c8c42668c.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 40960
+        },
+        {
+          "path": "files/image-variants/2027-01-01-Research-access-Bill-C34/960-338c8c42668c.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 161096
+        },
+        {
+          "path": "files/image-variants/2027-01-01-Research-access-Bill-C34/1440-338c8c42668c.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 385500
+        }
+      ]
+    }
+  }
+}

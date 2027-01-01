@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2022-11-02-Publication-Abstract-rhetorical-moves/480-e56323335884.webp 480w, ../../files/image-variants/2022-11-02-Publication-Abstract-rhetorical-moves/960-e56323335884.webp 960w, ../../files/image-variants/2022-11-02-Publication-Abstract-rhetorical-moves/1440-e56323335884.webp 1440w";
+  banner.width = 1672;
+  banner.height = 941;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

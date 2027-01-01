@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2023-05-12-ENEOLI-funded/480-b191ae3a4f44.webp 480w, ../../files/image-variants/2023-05-12-ENEOLI-funded/960-b191ae3a4f44.webp 960w, ../../files/image-variants/2023-05-12-ENEOLI-funded/1440-b191ae3a4f44.webp 1440w";
+  banner.width = 1535;
+  banner.height = 1024;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

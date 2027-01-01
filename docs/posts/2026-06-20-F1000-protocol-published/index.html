@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-06-20-F1000-protocol-published/480-5c4536939457.webp 480w, ../../files/image-variants/2026-06-20-F1000-protocol-published/960-5c4536939457.webp 960w, ../../files/image-variants/2026-06-20-F1000-protocol-published/1440-5c4536939457.webp 1440w";
+  banner.width = 1672;
+  banner.height = 941;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

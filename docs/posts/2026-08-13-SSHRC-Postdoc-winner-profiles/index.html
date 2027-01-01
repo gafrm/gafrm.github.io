@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-08-13-SSHRC-Postdoc-winner-profiles/480-cd76154049df.webp 480w, ../../files/image-variants/2026-08-13-SSHRC-Postdoc-winner-profiles/960-cd76154049df.webp 960w, ../../files/image-variants/2026-08-13-SSHRC-Postdoc-winner-profiles/1440-cd76154049df.webp 1440w";
+  banner.width = 1536;
+  banner.height = 1024;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

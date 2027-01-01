@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-06-19-Attending-GTallarico-talk/480-2233797e3bd8.webp 480w, ../../files/image-variants/2026-06-19-Attending-GTallarico-talk/960-2233797e3bd8.webp 960w, ../../files/image-variants/2026-06-19-Attending-GTallarico-talk/1440-2233797e3bd8.webp 1440w";
+  banner.width = 1536;
+  banner.height = 1024;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });

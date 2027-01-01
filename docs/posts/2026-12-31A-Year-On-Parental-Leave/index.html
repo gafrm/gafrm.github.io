@@ -216,6 +216,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   header.after(banner);
 
+  // site-responsive-image-start
+  banner.sizes = "(max-width: 700px) calc(100vw - 40px), 900px";
+  banner.srcset = "../../files/image-variants/2026-12-31A-Year-On-Parental-Leave/480-26880d4ecfcd.webp 480w, ../../files/image-variants/2026-12-31A-Year-On-Parental-Leave/960-26880d4ecfcd.webp 960w, ../../files/image-variants/2026-12-31A-Year-On-Parental-Leave/1440-26880d4ecfcd.webp 1440w";
+  banner.width = 1672;
+  banner.height = 941;
+  banner.fetchPriority = "high";
+  // site-responsive-image-end
   banner.src = "featured.png";
 
 });
