@@ -19,7 +19,7 @@ This is not a decision I am particularly happy about.
 
 ## A considerably smaller study
 
-The withdrawal of academic research access in 2023 fundamentally altered the scope of my doctoral project. The study I am now preparing is considerably smaller than the one I originally envisioned in 2022.
+The [withdrawal of academic research access in 2023](https://www.gabriel-frazer-mckee.com/posts/2023-06-27-Death-of-academic-Twitter-API/) fundamentally altered the scope of my doctoral project. The study I am now preparing is considerably smaller than the one I originally envisioned in 2022.
 
 I have had to make difficult decisions about which lexical innovations to investigate, how much data to collect, and which analyses remain feasible. These decisions are no longer dictated solely by theoretical or methodological considerations. They are also dictated by the cost of obtaining the data.
 
@@ -29,7 +29,7 @@ Twitter remains an exceptionally rich source of linguistic data. For someone int
 
 ## The inequalities created by commercial access
 
-I am fortunate to be in a financial position that allows me to purchase access to these data. Many doctoral students and researchers are not.
+I am fortunate to be in a [financial position](https://www.gabriel-frazer-mckee.com/posts/2023-05-01-SSHRC-funding/) that allows me to purchase access to these data. Many doctoral students and researchers are not.
 
 Of course, inequalities in research funding are nothing new. But the commercialization of access to large collections of publicly available discourse introduces a new barrier in disciplines where research has traditionally required relatively little financial investment.
 
