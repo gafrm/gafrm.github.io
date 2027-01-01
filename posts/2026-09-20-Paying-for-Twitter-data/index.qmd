@@ -11,7 +11,7 @@ image-alt: "Editorial illustration of one researcher passing a coin-operated gat
 
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
 
-When I began my PhD in September 2022, Twitter offered free academic research access to its historical archive. A substantial part of my doctoral project was designed around that access.
+When I began my PhD in September 2022, Twitter's Academic Research product track offered eligible researchers free access to its historical archive, with a monthly allowance of [up to 10 million tweets](https://github.com/xdevplatform/getting-started-with-the-twitter-api-v2-for-academic-research/blob/main/modules/2-choosing-the-right-product-track.md). A substantial part of my doctoral project was designed around that access.
 
 Four years later, I have found myself paying for access to Twitter (now X) data.
 
@@ -33,6 +33,8 @@ I am fortunate to be in a financial position that allows me to purchase access t
 
 Two researchers investigating the same phenomenon, with equally sound research designs and comparable methodological expertise, may now find themselves conducting studies of very different scope simply because one has access to greater financial resources.
 
+This is likely to have a disproportionate impact on early-career researchers, who often have limited access to research funding and little flexibility to absorb unexpected costs or delays.
+
 Of course, inequalities in research funding are nothing new. But the commercialization of access to large collections of publicly available discourse introduces another barrier, including in disciplines where research has traditionally required relatively little financial investment.
 
 It risks making certain research questions accessible only to researchers with sufficient funding. It also makes replicating and extending existing studies more difficult.
@@ -45,7 +47,7 @@ So why did I pay?
 
 The answer is largely pragmatic.
 
-During my parental leave, the team at TweetBinder reached out to me with a particularly generous, time-limited offer. I took the opportunity to purchase access and begin collecting data. I am very grateful to them for making the continuation of this study financially feasible.
+In August, the team at TweetBinder reached out to me with a particularly generous, time-limited offer. I took the opportunity to purchase access and begin collecting data. I am very grateful to them for making the continuation of this study financially feasible.
 
 My criticism is therefore not directed at TweetBinder, but at the broader conditions under which researchers now have to obtain access to social media data.
 
