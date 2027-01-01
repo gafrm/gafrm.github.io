@@ -7,9 +7,12 @@ project:
     - scripts/optimize-images.ts  # Refresh responsive WebP copies when ImageMagick is available
   post-render:
     - scripts/localize-site.ts  # Bilingual navigation and alternate-language metadata
+    - python scripts/generate-cv-pdfs.py  # Refresh both designed PDF CVs from rendered pages
   resources:
     - CNAME
     - "files/image-variants/**"
+    - files/cv.pdf
+    - files/cv-fr.pdf
 # Meta
 author-meta: "Gabriel Frazer-McKee"
 
@@ -96,4 +99,5 @@ format:
     link-external-newwindow: true
     email-obfuscation: none
     include-in-header: "files/includes/_academic.qmd"
+
 

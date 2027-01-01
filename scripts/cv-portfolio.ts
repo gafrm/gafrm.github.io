@@ -218,7 +218,7 @@ export function renderCvPortfolio(html: string, path: string) {
   const heading = body.match(/<section\b[^>]*class="level1 page-heading"[^>]*>[\s\S]*?<\/section>/);
   const intro = body.match(/<div class="cv-intro">([\s\S]*?)<\/div>/);
   if (!heading || !intro) return html;
-  const download = intro[1].match(/<p>\s*<a\b[^>]*href="[^"]*files\/cv\.pdf"[^>]*>[\s\S]*?<\/a>\s*<\/p>/);
+  const download = intro[1].match(/<p>\s*<a\b[^>]*href="[^"]*files\/cv(?:-fr)?\.pdf"[^>]*>[\s\S]*?<\/a>\s*<\/p>/);
   if (!download) return html;
   const sync = intro[1].replace(download[0],"").trim().replace(/\bORCID\b/,'<strong>ORCID</strong>');
   const start = body.indexOf(intro[0])+intro[0].length;

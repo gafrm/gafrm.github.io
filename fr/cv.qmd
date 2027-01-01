@@ -22,7 +22,7 @@ twitter-card:
 ::: {.cv-intro}
 Ce CV en ligne est synchronisé avec mon dossier ORCID et complété par des renseignements sur mon enseignement et mes activités de service à la communauté universitaire.
 
-[Télécharger le PDF (en anglais)](../files/cv.pdf){.btn .btn-primary .rounded}
+[Télécharger le PDF](../files/cv-fr.pdf){.btn .btn-primary .rounded}
 :::
 
 {{< include ../_generated/cv-orcid-fr.md >}}
