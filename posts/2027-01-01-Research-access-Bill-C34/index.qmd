@@ -1,0 +1,80 @@
+---
+title: "Research access—but for which research?"
+subtitle: "What Europe's Digital Services Act gets right, and why Canada's Bill C-34 does not go far enough"
+description: "Why scientific access to social media data should extend beyond research into systemic risks and online harms."
+author: "Gabriel Frazer-McKee"
+date: "2027-01-01"
+categories: [Twitter, research data, research ethics, public policy, open science]
+image: "featured.png"
+image-alt: "A blue-ink illustration of a researcher amid many speech bubbles, with a narrow golden spotlight illuminating only bubbles marked with warning symbols"
+---
+
+*I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
+
+In a [previous post](https://www.gabriel-frazer-mckee.com/posts/2026-09-20-Paying-for-Twitter-data/), I discussed my decision to purchase access to Twitter data and my discomfort with the commercialization of access to research material.
+
+There have, however, been some encouraging legislative developments, particularly in Europe.
+
+## A step in the right direction
+
+Article 40 of the European Union's [Digital Services Act](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng) establishes obligations for very large online platforms and search engines to provide eligible researchers with access to data.
+
+These obligations are not merely theoretical. In July 2026, following enforcement proceedings against X, the European Commission [accepted an action plan](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-xs-action-plan-comply-digital-services-act) under which the company committed to providing eligible researchers with free access to public data.
+
+This is a welcome development. It recognizes that access to data for scientific research cannot depend entirely on the voluntary cooperation or commercial interests of technology companies.
+
+But there is an important limitation.
+
+The provisions are intended to facilitate research into systemic risks associated with online platforms. Researchers studying disinformation, electoral interference or online discrimination may therefore benefit from them. A linguist investigating the diffusion of lexical innovations, however, would probably struggle to demonstrate that their research falls within the same framework.
+
+## What about Canada?
+
+In June 2026, the Canadian government introduced [Bill C-34](https://www.parl.ca/DocumentViewer/en/45-1/bill/C-34/first-reading), the *Safe Social Media Act*, which is currently being [considered in committee](https://www.parl.ca/legisinfo/en/bill/45-1/c-34).
+
+Sections 60 and 61 of the proposed Digital Safety Act establish a mechanism through which accredited organizations could request access to certain data held by regulated online services.
+
+Again, this is a step in the right direction. However, there are two important limitations.
+
+First, section 61(2) restricts requests to research projects related to the purposes of the legislation. As in Europe, general scientific research is not the objective.
+
+Second, section 42(1)(p) specifically excludes from the required social media data inventories:
+
+> content that was communicated by users of the service
+
+This is a significant omission for anyone interested in the actual content of online discourse. User-generated content constitutes an invaluable source of data for research on social attitudes, prejudice and discrimination, hate speech, political expression, cultural practices and language change.
+
+Some of this research directly concerns the online harms that the proposed legislation seeks to address. Much of it, however, aims to understand broader social phenomena, independently of whether they constitute a systemic risk associated with a particular platform.
+
+The proposed legislation does not prohibit researchers from collecting such material through other means. It simply does not establish a mechanism guaranteeing access to it.
+
+This limitation has also been identified by the Samuelson-Glushko Canadian Internet Policy and Public Interest Clinic (CIPPIC). In its [November 2026 submission to the Standing Committee on Canadian Heritage](https://www.cippic.ca/_files/ugd/391d3a_fcbd7f38a12443cabf74f7155c16fd27.pdf), CIPPIC recommends amending section 61 to permit supervised researcher access to data beyond the prescribed inventories, drawing on the European model.
+
+I agree with this recommendation, but I would go further. Expanding the range of data available to researchers would address one limitation of the proposed legislation. It would not, in itself, address the restriction on the kinds of research for which these data can be requested.
+
+## Studying society, not just social media
+
+There is a distinction that I think deserves greater consideration in these discussions.
+
+Some researchers study social media platforms themselves: their algorithms, their moderation practices, their influence on public discourse and the risks associated with their operation.
+
+Other researchers use social media as a source of data to study phenomena that are not inherently technological.
+
+My own research falls largely into the second category. I am interested in how new words circulate within linguistic communities. Twitter provides an exceptionally rich source of naturally occurring language use through which to investigate this phenomenon.
+
+The scientific value of such research does not depend on its contribution to the identification of online harms.
+
+## An opportunity to go further
+
+I would like to see Canada establish a broader framework for non-commercial scientific access to publicly available online data.
+
+Such a framework could include reasonable safeguards concerning privacy, data security and research ethics, while requiring platforms to provide meaningful access at no or minimal cost to eligible researchers.
+
+This would complement the kind of [text and data mining copyright exception](https://www.gabriel-frazer-mckee.com/posts/2026-08-07-TDM-in-Canada/) that I have previously argued Canada needs. Permission to analyse data and the practical ability to obtain those data are two distinct but equally important issues.
+
+The European Union has demonstrated that legislators can impose meaningful research-access obligations on commercial platforms. Canada has an opportunity to build on that precedent.
+
+I hope we do not limit ourselves to replicating its restrictions.
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
