@@ -1,5 +1,5 @@
 ---
-title: "I bought access to Twitter data. I wish I hadn't had to."
+title: "I bought tweets. I'm not proud of it."
 subtitle: "The cost of completing a doctoral project when research data becomes a commercial product"
 description: "On the commercialization of research data, inequalities between researchers, and the pragmatic decision to pay for access."
 author: "Gabriel Frazer-McKee"
@@ -44,6 +44,12 @@ The consequences extend well beyond individual doctoral projects.
 So why did I pay?
 
 The answer is largely pragmatic.
+
+While I was on parental leave, the team at TweetBinder reached out to me with a particularly generous, time-limited offer. I am very grateful to them for making the continuation of this study financially feasible.
+
+The time-sensitive nature of the offer also explains why I made the purchase and began collecting data while still on parental leave. Waiting until I formally resumed my doctoral studies would have meant foregoing the opportunity.
+
+My criticism is therefore not directed at TweetBinder, but at the broader conditions under which researchers now have to obtain access to social media data.
 
 Developing an entirely new empirical study, identifying suitable alternative data sources, securing access to those data, and adapting my methodology could easily cost me another year.
 
