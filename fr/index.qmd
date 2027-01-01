@@ -1,6 +1,6 @@
 ---
 title: Gabriel Frazer-McKee
-description-meta: "Site universitaire de Gabriel Frazer-McKee, doctorant en linguistique à l’Université Laval."
+description-meta: "Site universitaire de Gabriel Frazer-McKee, candidat au doctorat en linguistique à l’Université Laval."
 format: 
   html: 
     body-classes: home-page
@@ -25,7 +25,7 @@ listing:
 
 # Gabriel [Frazer-McKee]{.hero-surname}
 
-## Doctorant en linguistique à l’Université Laval
+## Candidat au doctorat en linguistique à l’Université Laval
 
 ::: {.social-row}
 [{{< fa brands github >}}](https://github.com/gafrm)

@@ -10,6 +10,8 @@ image: "featured.png"
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
 
+*Edit (1 January 2027): The profiles have been further anonymized to reduce the risk of identifying individual researchers. The conclusions remain unchanged.*
+
 I have about a year left before I expect to submit an application for a postdoctoral fellowship.
 
 That is enough time to improve a CV, but only if I have some idea of what “competitive” actually means.
