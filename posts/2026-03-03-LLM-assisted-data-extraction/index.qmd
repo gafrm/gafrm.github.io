@@ -1,0 +1,36 @@
+---
+title: "Can large language models assist with systematic reviews in linguistics?"
+subtitle: "Preliminary results from a study conducted with Nicolas Gignac"
+description: "Evaluating LLM-assisted data extraction from French-language linguistics articles."
+author: "Gabriel Frazer-McKee"
+date: "2026-03-03"
+categories: [artificial intelligence, scoping reviews, research methods, conferences]
+image: "featured.png"
+image-alt: "Blue-ink editorial illustration of Nicolas Gignac presenting from his office"
+---
+
+*I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
+
+Shortly before beginning my parental leave in February 2026, I recorded a presentation for the Journées de linguistique on an exploratory methodological study conducted with my colleague Nicolas Gignac.
+
+Our objective was to determine whether large language models could assist with structured data extraction from French-language linguistics articles in the context of systematic evidence syntheses.
+
+Much of the existing research on this application of LLMs has focused on English-language biomedical literature. Linguistics presents a somewhat different challenge: publication conventions are less standardized, theoretical traditions are diverse, and research teams often have considerably fewer resources.
+
+Drawing on articles identified for my doctoral scoping review on neological diffusion, we evaluated Microsoft's Copilot against a manually established reference dataset, using a structured extraction grid comprising 30 variables.
+
+Our preliminary results, based on three articles published between 1975 and 2024, were encouraging. Performance was strongest for explicitly reported information and more uneven for conceptual information requiring interpretation. Interestingly, the model also helped us identify factual errors in our own manual extractions.
+
+These findings are obviously too preliminary to support broad conclusions. They do, however, warrant further investigation into how LLMs might assist small research teams without compromising methodological rigour.
+
+We intend to pursue this line of research in 2027.
+
+The presentation, recorded in French, is available below.
+
+{{< video https://www.youtube.com/watch?v=voRvOLNkGqE >}}
+
+My thanks to the organizers for accommodating my parental leave by allowing me to submit a prerecorded presentation.
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}

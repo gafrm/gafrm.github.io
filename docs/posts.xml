@@ -1022,6 +1022,33 @@ https://quarto.org/docs/authoring/includes.html
   <media:content url="https://www.gabriel-frazer-mckee.com/posts/2026-03-04-Leaving-JDL/featured.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
+  <title>Can large language models assist with systematic reviews in linguistics?</title>
+  <dc:creator>Gabriel Frazer-McKee</dc:creator>
+  <link>https://www.gabriel-frazer-mckee.com/posts/2026-03-03-LLM-assisted-data-extraction/</link>
+  <description><![CDATA[ 
+
+<p><em>I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.</em></p>
+<p>Shortly before beginning my parental leave in February 2026, I recorded a presentation for the Journées de linguistique on an exploratory methodological study conducted with my colleague Nicolas Gignac.</p>
+<p>Our objective was to determine whether large language models could assist with structured data extraction from French-language linguistics articles in the context of systematic evidence syntheses.</p>
+<p>Much of the existing research on this application of LLMs has focused on English-language biomedical literature. Linguistics presents a somewhat different challenge: publication conventions are less standardized, theoretical traditions are diverse, and research teams often have considerably fewer resources.</p>
+<p>Drawing on articles identified for my doctoral scoping review on neological diffusion, we evaluated Microsoft's Copilot against a manually established reference dataset, using a structured extraction grid comprising 30 variables.</p>
+<p>Our preliminary results, based on three articles published between 1975 and 2024, were encouraging. Performance was strongest for explicitly reported information and more uneven for conceptual information requiring interpretation. Interestingly, the model also helped us identify factual errors in our own manual extractions.</p>
+<p>These findings are obviously too preliminary to support broad conclusions. They do, however, warrant further investigation into how LLMs might assist small research teams without compromising methodological rigour.</p>
+<p>We intend to pursue this line of research in 2027.</p>
+<p>The presentation, recorded in French, is available below.</p>
+<p><a href="https://www.youtube.com/watch?v=voRvOLNkGqE">Watch the presentation on YouTube</a>.</p>
+<p>My thanks to the organizers for accommodating my parental leave by allowing me to submit a prerecorded presentation.</p>
+
+ ]]></description>
+  <category>artificial intelligence</category>
+  <category>scoping reviews</category>
+  <category>research methods</category>
+  <category>conferences</category>
+  <guid>https://www.gabriel-frazer-mckee.com/posts/2026-03-03-LLM-assisted-data-extraction/</guid>
+  <pubDate>Tue, 03 Mar 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://www.gabriel-frazer-mckee.com/posts/2026-03-03-LLM-assisted-data-extraction/featured.png" medium="image" type="image/png" height="81" width="144"/>
+</item>
+<item>
   <title>Going on paid parental leave during a PhD</title>
   <dc:creator>Gabriel Frazer-McKee</dc:creator>
   <link>https://www.gabriel-frazer-mckee.com/posts/2026-02-25-Parental-leave/</link>
