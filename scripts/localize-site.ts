@@ -1,3 +1,4 @@
+import { renderCvPortfolio } from "./cv-portfolio.ts";
 import { loadImageVariants, optimizePageImages } from "./image-variants.ts";
 
 // Localize Quarto's site-wide navbar after rendering, without maintaining two themes.
@@ -75,7 +76,7 @@ export function localizePage(html, path) {
     if (indexable) tags.push(structuredDataScript(head, path));
     return head.replace("</head>", tags.join("\n")+"\n</head>");
   });
-  return html;
+  return renderCvPortfolio(html, path);
 }
 
 // Only inspect generated tags; no dependency on a browser DOM or remote package.
@@ -245,3 +246,4 @@ export async function localizeSite(outputDir) {
 if (import.meta.main) {
   await localizeSite(Deno.env.get("QUARTO_PROJECT_OUTPUT_DIR") || "docs");
 }
+
