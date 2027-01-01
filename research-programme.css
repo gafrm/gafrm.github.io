@@ -1,0 +1,189 @@
+/* Research programme — shared by the English and French pages.
+   Palette is inherited from the site's existing Quarto light/dark themes. */
+body.research-programme-page {
+  --rp-shadow: rgba(7, 48, 74, .065);
+}
+body.research-programme-page.quarto-dark {
+  --rp-shadow: rgba(0, 0, 0, .28);
+}
+body.research-programme-page.top-level-page main.content {
+  width: 100%;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 2.4rem 2.8rem 3.75rem;
+  min-width: 0;
+}
+.research-programme-page .rp-article {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  color: var(--navy);
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  min-width: 0;
+}
+.research-programme-page .rp-article h1,
+.research-programme-page .rp-article h2 {
+  font-family: "Libre Baskerville", Georgia, serif;
+  color: var(--navy);
+  font-weight: 700;
+  border: 0;
+  padding: 0;
+}
+.research-programme-page .rp-article h1 {
+  font-size: clamp(1.875rem, 4.6vw, 2.94rem);
+  line-height: 1.18;
+  letter-spacing: -.035em;
+  margin: 0 0 1.75rem;
+}
+.research-programme-page .rp-article p {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.62;
+  margin: 0;
+}
+.research-programme-page .rp-article .rp-opening {
+  border-left: 3px solid var(--rust);
+  padding: 0 0 0 1.375rem;
+  margin: 0 0 1.44rem;
+  font: 400 clamp(1.19rem, 2.55vw, 1.56rem)/1.62 "Libre Baskerville", Georgia, serif;
+  letter-spacing: -.012em;
+  color: var(--navy);
+}
+.research-programme-page .rp-article .rp-lead {
+  font-size: clamp(1rem, 1.75vw, 1.125rem);
+  line-height: 1.65;
+  margin: 0 0 2.125rem;
+}
+.research-programme-page .rp-article h2 {
+  font-size: clamp(1.31rem, 2.55vw, 1.625rem);
+  line-height: 1.32;
+  letter-spacing: -.025em;
+  margin: 0 0 .94rem;
+}
+.research-programme-page .rp-article h3,
+.research-programme-page .rp-axis h2,
+.research-programme-page .rp-complement h2 {
+  font: 800 1.1875rem/1.26 "Source Sans 3", system-ui, sans-serif;
+  letter-spacing: normal;
+  margin: 0 0 .625rem;
+  color: var(--navy);
+}
+.research-programme-page .rp-article .rp-axis h2,
+.research-programme-page .rp-article .rp-complement h2 {
+  font: 800 1.1875rem/1.26 "Source Sans 3", system-ui, sans-serif;
+  letter-spacing: normal;
+  margin: 0 0 .625rem;
+}
+.research-programme-page .rp-primary {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--rust);
+  border-radius: 0 13px 13px 0;
+  padding: 1.56rem 1.81rem;
+  box-shadow: 0 8px 24px var(--rp-shadow);
+  margin: 0 0 1.06rem;
+}
+.research-programme-page .rp-kicker {
+  color: var(--rust);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .135em;
+  text-transform: uppercase;
+  margin: 0 0 .625rem;
+}
+.research-programme-page .rp-primary h2 { margin-bottom: .81rem; }
+.research-programme-page .rp-primary p + p { margin-top: .75rem; }
+.research-programme-page .rp-secondary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.06rem;
+  margin-bottom: 1.06rem;
+}
+.research-programme-page .rp-axis {
+  min-width: 0;
+  padding: 1.44rem 1.56rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  box-shadow: 0 6px 18px var(--rp-shadow);
+}
+.research-programme-page .rp-axis .rp-icon {
+  display: block;
+  color: var(--rust);
+  font-size: 1.25rem;
+  line-height: 1;
+  margin-bottom: .81rem;
+}
+.research-programme-page .rp-article .rp-axis p,
+.research-programme-page .rp-article .rp-complement p { font-size: .969rem; }
+.research-programme-page .rp-complement {
+  padding: 1.25rem 1.56rem;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  margin: 0 0 2.5rem;
+  display: grid;
+  grid-template-columns: 32% minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.research-programme-page .rp-complement .rp-kicker {
+  font-size: .675rem;
+  letter-spacing: .105em;
+}
+.research-programme-page .rp-article .rp-complement h2 { margin: 0; }
+.research-programme-page .rp-approach { margin: 0 0 2.25rem; }
+.research-programme-page .rp-approach h2 { margin-bottom: 1.125rem; }
+.research-programme-page .rp-dimensions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.research-programme-page .rp-dimension {
+  border-top: 2px solid var(--rust);
+  padding: .875rem 0 0;
+  min-width: 0;
+}
+.research-programme-page .rp-dimension h3 { font-size: 1.125rem; margin: 0 0 .4375rem; }
+.research-programme-page .rp-dimension p { font-size: .969rem; }
+.research-programme-page .rp-vision {
+  border-top: 1px solid var(--border);
+  padding: 1.69rem 0 0;
+  margin: 0 0 1.94rem;
+}
+.research-programme-page .rp-vision h2 { margin: 0 0 .75rem; }
+.research-programme-page .rp-links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.research-programme-page .rp-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: .625rem 1.125rem;
+  border: 1px solid var(--rust);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--rust);
+  font-size: .9375rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+.research-programme-page .rp-links a:first-child { background: var(--rust); color: var(--cream); }
+.research-programme-page .rp-links a:first-child:hover { background: var(--rust-dark); border-color: var(--rust-dark); }
+.research-programme-page .rp-links a:last-child:hover { background: var(--card); text-decoration: underline; }
+@media (max-width: 750px) {
+  body.research-programme-page.top-level-page main.content { padding: 1.75rem 1.75rem 3rem; }
+  .research-programme-page .rp-primary { padding: 1.44rem; }
+  .research-programme-page .rp-axis { padding: 1.25rem; }
+  .research-programme-page .rp-complement { padding: 1.19rem 1.25rem; grid-template-columns: 1fr; gap: .625rem; }
+}
+@media (max-width: 540px) {
+  body.research-programme-page.top-level-page main.content { padding: 1.56rem 1.1rem 2.5rem; }
+  .research-programme-page .rp-article h1 { font-size: 1.94rem; margin-bottom: 1.44rem; }
+  .research-programme-page .rp-article .rp-opening { font-size: 1.19rem; line-height: 1.55; padding-left: .94rem; }
+  .research-programme-page .rp-article .rp-lead { margin-bottom: 1.69rem; }
+  .research-programme-page .rp-secondary,
+  .research-programme-page .rp-dimensions { grid-template-columns: 1fr; gap: .81rem; }
+  .research-programme-page .rp-axis { padding: 1.19rem; }
+  .research-programme-page .rp-primary { padding: 1.31rem; }
+  .research-programme-page .rp-complement { margin-bottom: 2rem; }
+  .research-programme-page .rp-dimension { padding-top: .69rem; padding-bottom: .31rem; }
+}

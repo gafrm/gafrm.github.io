@@ -2,19 +2,59 @@
 title: "Programme de recherche"
 subtitle: "Néologie, diffusion lexicale et étude du changement linguistique"
 description: "Présentation de mon programme de recherche en néologie, en linguistique de corpus, en diffusion lexicale et en innovation méthodologique."
-page-layout: article
-body-classes: "top-level-page projects-page"
+description-meta: "Présentation de mon programme de recherche en néologie, en linguistique de corpus, en diffusion lexicale et en innovation méthodologique."
+page-layout: full
+body-classes: "top-level-page research-programme-page"
+format:
+  html:
+    css: ../research-programme.css
 ---
 
-::: {.page-heading}
-# Programme de recherche
-:::
-
-Mon programme de recherche s’articule actuellement autour de quatre axes :
-
-1. **Concurrence terminologique et diffusion lexicale**, notamment les facteurs qui influencent l’implantation ou la marginalité des termes émergents.
-2. **Phénomènes linguistiques rares et émergents**, dont les constructions peu fréquentes, difficiles à repérer et à étudier à l’aide des méthodes classiques.
-3. **Intelligence artificielle en recherche linguistique**, notamment l’évaluation et l’utilisation responsable des grands modèles de langue pour l’analyse de corpus, l’extraction de données probantes et les processus de recherche.
-4. **Écriture scientifique et communication savante**, avec une attention particulière à l’explicitation des attentes disciplinaires et des conventions de genre pour les étudiants et les chercheurs.
-
-Pour en savoir plus sur les études et les collaborations en cours, consultez mes [projets de recherche](research-projects.qmd). Les travaux publiés et à paraître sont répertoriés dans la section [publications](research-publications.qmd).
+```{=html}
+<div class="rp-article">
+    <h1 id="research-programme-statement">Programme de recherche</h1>
+    <p class="rp-opening">Pourquoi certaines innovations lexicales s’implantent-elles dans l’usage, tandis que d’autres restent marginales ? Lorsque plusieurs dénominations sont en concurrence pour désigner un même concept, quels facteurs favorisent la diffusion de l’une plutôt que d’une autre ?</p>
+    <p class="rp-lead">Ces questions sont au cœur de mes recherches doctorales sur la diffusion néologique au Québec et en France. Plus largement, mon programme de recherche s’inscrit à la croisée de la lexicologie, de la linguistique de corpus et de la linguistique computationnelle. Il vise à étudier les phénomènes linguistiques émergents et à élaborer des méthodes adaptées à leur étude.</p>
+    <section class="rp-primary" id="lexical-innovation-and-diffusion">
+      <div class="rp-kicker">Axe de recherche principal</div>
+      <h2>Innovation et diffusion lexicales</h2>
+      <p>Je m’intéresse aux facteurs linguistiques et extralinguistiques associés à la diffusion des innovations lexicales, en accordant une attention particulière à la concurrence entre formes lexicales, à l’aménagement linguistique et à la variation entre communautés linguistiques.</p>
+      <p>Mes recherches doctorales combinent une synthèse systématique des travaux scientifiques en anglais et en français avec des études sur corpus du français en usage au Québec et en France.</p>
+    </section>
+    <div class="rp-secondary">
+      <section class="rp-axis" id="rare-and-emerging-phenomena">
+        <span class="rp-icon"><i aria-hidden="true" class="bi bi-search"></i></span>
+        <h2>Phénomènes linguistiques rares et émergents</h2>
+        <p>Je m’intéresse aux phénomènes difficiles à repérer et à analyser à l’aide des méthodes classiques de la linguistique de corpus. Mes travaux sur les adverbes de degré et les noms propres illustrent cet intérêt pour les usages linguistiques inhabituels.</p>
+      </section>
+      <section class="rp-axis" id="computational-methods">
+        <span class="rp-icon"><i aria-hidden="true" class="bi bi-cpu"></i></span>
+        <h2>Méthodes computationnelles et méthodologie de la recherche</h2>
+        <p>Je développe des méthodes reproductibles de constitution et d’annotation de corpus, d’analyse statistique et de synthèse des connaissances. Je m’intéresse notamment à l’évaluation de l’utilisation des grands modèles de langue pour l’annotation linguistique et l’extraction de données probantes.</p>
+      </section>
+    </div>
+    <section class="rp-complement" id="academic-discourse">
+      <div>
+        <div class="rp-kicker">Axe de recherche complémentaire</div>
+        <h2>Discours scientifique et communication savante</h2>
+      </div>
+      <p>Mes travaux dans ce domaine portent sur l’écriture scientifique, notamment sur la structuration rhétorique des résumés de communication et sur les moyens d’expliciter les attentes disciplinaires et les conventions de genre pour les étudiants et les chercheurs.</p>
+    </section>
+    <section class="rp-approach" id="research-approach">
+      <h2>Démarche de recherche</h2>
+      <div class="rp-dimensions">
+        <div class="rp-dimension"><h3>Comparative</h3><p>Variation linguistique entre communautés et contextes de communication.</p></div>
+        <div class="rp-dimension"><h3>Empirique</h3><p>Constitution de corpus de grande taille, annotation et analyse statistique.</p></div>
+        <div class="rp-dimension"><h3>Méthodologique</h3><p>Synthèse systématique des connaissances, reproductibilité et évaluation d’outils computationnels émergents.</p></div>
+      </div>
+    </section>
+    <section class="rp-vision" id="research-perspective">
+      <h2>Perspectives de recherche</h2>
+      <p>À plus long terme, mon objectif est de contribuer à une meilleure compréhension de l’innovation lexicale et de sa conventionnalisation en développant des méthodes d’étude du changement lexical qui soient reproductibles et fondées sur des données empiriques, dans différentes communautés linguistiques et divers contextes de communication.</p>
+    </section>
+    <div class="rp-links">
+      <a href="./research-projects.html">Projets de recherche →</a>
+      <a href="./research-publications.html">Publications →</a>
+    </div>
+  </div>
+```

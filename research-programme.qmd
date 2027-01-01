@@ -1,20 +1,60 @@
 ---
-title: "Research projects"
+title: "Research programme"
 subtitle: "Neology, lexical diffusion, and the study of language change"
 description: "An overview of my research programme in neology, corpus linguistics, lexical diffusion, and methodological innovation."
-page-layout: article
-body-classes: "top-level-page projects-page"
+description-meta: "An overview of my research programme in neology, corpus linguistics, lexical diffusion, and methodological innovation."
+page-layout: full
+body-classes: "top-level-page research-programme-page"
+format:
+  html:
+    css: research-programme.css
 ---
 
-::: {.page-heading}
-# Research programme statement
-:::
-
-My research programme currently comprises four main areas:
-
-1. **Term competition and lexical diffusion**, particularly the factors that influence whether emerging terms become established or remain marginal.
-2. **Rare and emerging linguistic phenomena**, including low-frequency constructions that are difficult to identify and study using conventional methods.
-3. **Artificial intelligence in linguistic research**, especially the evaluation and responsible use of large language models for corpus analysis, evidence extraction, and research workflows.
-4. **Academic writing and scholarly communication**, with particular attention to how disciplinary expectations and genre conventions can be made more explicit for students and researchers.
-
-For individual studies and collaborations, see my [research projects](research-projects.qmd). Published and forthcoming work is listed under [publications](research-publications.qmd).
+```{=html}
+<div class="rp-article">
+    <h1 id="research-programme-statement">Research programme</h1>
+    <p class="rp-opening">Why do certain lexical innovations become established in language use while others remain marginal? When several denominations compete to designate the same concept, what factors favour the diffusion of one over another?</p>
+    <p class="rp-lead">These questions lie at the heart of my doctoral research, which examines lexical diffusion in Québec and France. More broadly, my research programme combines lexicology, corpus linguistics and computational methods to investigate emerging linguistic phenomena and develop methodological tools for their study.</p>
+    <section class="rp-primary" id="lexical-innovation-and-diffusion">
+      <div class="rp-kicker">Primary research focus</div>
+      <h2>Lexical innovation and diffusion</h2>
+      <p>I investigate the linguistic and extralinguistic factors associated with the diffusion of lexical innovations, with particular attention to competition between lexical forms, language planning and variation across linguistic communities.</p>
+      <p>My doctoral research combines a systematic synthesis of English- and French-language scholarship with corpus-based studies of French in Québec and France.</p>
+    </section>
+    <div class="rp-secondary">
+      <section class="rp-axis" id="rare-and-emerging-phenomena">
+        <span class="rp-icon"><i aria-hidden="true" class="bi bi-search"></i></span>
+        <h2>Rare and emerging linguistic phenomena</h2>
+        <p>I am interested in phenomena that are difficult to identify and analyse using conventional corpus methods. My work on degree adverbs and proper names illustrates this interest in unusual patterns of language use.</p>
+      </section>
+      <section class="rp-axis" id="computational-methods">
+        <span class="rp-icon"><i aria-hidden="true" class="bi bi-cpu"></i></span>
+        <h2>Computational methods and research methodology</h2>
+        <p>I develop reproducible approaches to corpus construction, annotation, statistical analysis and evidence synthesis. I am particularly interested in evaluating the use of large language models for linguistic annotation and evidence extraction.</p>
+      </section>
+    </div>
+    <section class="rp-complement" id="academic-discourse">
+      <div>
+        <div class="rp-kicker">Complementary research interest</div>
+        <h2>Academic discourse and scholarly communication</h2>
+      </div>
+      <p>My research in this area focuses on scientific writing, including the rhetorical organisation of conference abstracts and the ways in which disciplinary expectations and genre conventions can be made more explicit for students and researchers.</p>
+    </section>
+    <section class="rp-approach" id="research-approach">
+      <h2>Research approach</h2>
+      <div class="rp-dimensions">
+        <div class="rp-dimension"><h3>Comparative</h3><p>Linguistic variation across geographical communities and communicative contexts.</p></div>
+        <div class="rp-dimension"><h3>Empirical</h3><p>Large-scale corpus construction, annotation and statistical analysis.</p></div>
+        <div class="rp-dimension"><h3>Methodological</h3><p>Systematic evidence synthesis, reproducibility and the evaluation of emerging computational tools.</p></div>
+      </div>
+    </section>
+    <section class="rp-vision" id="research-perspective">
+      <h2>Research perspective</h2>
+      <p>My longer-term objective is to contribute to a better understanding of lexical innovation and conventionalization by developing empirically grounded, reproducible approaches to the study of lexical change across linguistic communities and communicative contexts.</p>
+    </section>
+    <div class="rp-links">
+      <a href="./research-projects.html">Research projects →</a>
+      <a href="./research-publications.html">Publications →</a>
+    </div>
+  </div>
+```
