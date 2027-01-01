@@ -1,0 +1,66 @@
+---
+title: "I bought access to Twitter data. I wish I hadn't had to."
+subtitle: "The cost of completing a doctoral project when research data becomes a commercial product"
+description: "On the commercialization of research data, inequalities between researchers, and the pragmatic decision to pay for access."
+author: "Gabriel Frazer-McKee"
+date: "2026-09-20"
+categories: [Twitter, research data, research ethics, PhD]
+image: "featured.png"
+image-alt: "Editorial illustration of one researcher passing a coin-operated gate while another is unable to pay for access to an archive of blue birds"
+---
+
+*I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
+
+When I began my PhD in September 2022, Twitter offered free academic research access to its historical archive. A substantial part of my doctoral project was designed around that access.
+
+Four years later, I have found myself paying for access to Twitter (now X) data.
+
+This is not a decision I am particularly happy about.
+
+## A considerably smaller study
+
+The withdrawal of academic research access in 2023 fundamentally altered the scope of my doctoral project. The study I am now preparing is considerably smaller than the one I originally envisioned in 2022.
+
+I have had to make difficult decisions about which lexical innovations to investigate, how much data to collect, and which analyses remain feasible. These decisions are no longer dictated solely by theoretical or methodological considerations. They are also dictated by the cost of obtaining the data.
+
+That is a problem.
+
+Twitter remains an exceptionally rich source of linguistic data. For someone interested in the emergence and diffusion of lexical innovations, having access to naturally occurring language use over an extended period is particularly valuable. It is not a resource that can easily be replaced without fundamentally changing the study itself.
+
+## The inequalities created by commercial access
+
+I am fortunate to be in a financial position that allows me to purchase access to these data. Many doctoral students and researchers are not.
+
+Two researchers investigating the same phenomenon, with equally sound research designs and comparable methodological expertise, may now find themselves conducting studies of very different scope simply because one has access to greater financial resources.
+
+Of course, inequalities in research funding are nothing new. But the commercialization of access to large collections of publicly available discourse introduces another barrier, including in disciplines where research has traditionally required relatively little financial investment.
+
+It risks making certain research questions accessible only to researchers with sufficient funding. It also makes replicating and extending existing studies more difficult.
+
+The consequences extend well beyond individual doctoral projects.
+
+## The pragmatic decision
+
+So why did I pay?
+
+The answer is largely pragmatic.
+
+Developing an entirely new empirical study, identifying suitable alternative data sources, securing access to those data, and adapting my methodology could easily cost me another year.
+
+There is a financial cost to extending a PhD by a year, too, not to mention the personal and professional costs.
+
+At this stage of my doctorate, purchasing access to the data is considerably less costly than starting over. I have a research question, a methodological framework, and several years of preparatory work behind me. I also have a thesis to finish.
+
+I would prefer to devote the time I have remaining to conducting the research rather than continuing to look for ways to access the material necessary to conduct it.
+
+## A solution to my problem, not to the problem
+
+What I would like to see is a model of access that recognizes the distinction between commercial exploitation of social media data and its use for scientific research.
+
+There are legitimate costs associated with maintaining data infrastructure. But surely there is room for arrangements that accommodate the needs and financial realities of academic researchers.
+
+If I successfully complete my study, it will not be evidence that the current system works. It will simply mean that I was able to overcome one of its barriers.
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
