@@ -6,8 +6,14 @@ author: "Gabriel Frazer-McKee"
 date: "2027-01-01"
 categories: [Twitter, research data, research ethics, public policy, open science]
 image: "featured.png"
-image-alt: "A blue-ink illustration of a researcher amid many speech bubbles, with a narrow golden spotlight illuminating only bubbles marked with warning symbols"
+image-alt: "A blue-ink illustration of a researcher amid speech bubbles, with a golden spotlight labelled LEGISLATION illuminating only bubbles marked with warning symbols"
 ---
+
+<style>
+body.blog-post main.content img.post-featured-banner {
+  object-position: center 42%;
+}
+</style>
 
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
 
