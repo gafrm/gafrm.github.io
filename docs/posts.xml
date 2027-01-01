@@ -130,6 +130,75 @@ https://quarto.org/docs/authoring/includes.html
   <media:content url="https://www.gabriel-frazer-mckee.com/posts/2026-12-31A-Year-On-Parental-Leave/featured.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
+  <title>Bringing SAFE directly into ASReview</title>
+  <dc:creator>Gabriel Frazer-McKee</dc:creator>
+  <link>https://www.gabriel-frazer-mckee.com/posts/2026-11-30-SAFE-in-ASReview/</link>
+  <description><![CDATA[ 
+
+<p><em>I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.</em></p>
+<p>As part of our <a href="https://f1000research.com/articles/15-984">scoping review on neological diffusion</a>, we are using <a href="https://asreview.ai/">ASReview</a> to prioritize the screening of bibliographic records through active learning.</p>
+<p>One of the challenges associated with active learning, however, is determining when to stop screening.</p>
+<p>Our protocol adopts the <a href="https://doi.org/10.1186/s13643-024-02502-7">SAFE procedure proposed by Boetje and van de Schoot (2024)</a>, which combines several stopping criteria to reduce the risk of prematurely terminating the screening process.</p>
+<p>Rather than monitoring these criteria manually, I decided to incorporate them directly into ASReview.</p>
+<section id="how-does-the-safe-procedure-work" class="level2">
+<h2 class="anchored" data-anchor-id="how-does-the-safe-procedure-work">How does the SAFE procedure work?</h2>
+<p>The SAFE procedure involves four phases:</p>
+<ol type="1">
+<li>Screening an initial random sample of records.</li>
+<li>Screening records prioritized by an active learning model.</li>
+<li>Switching to a different model to identify potentially overlooked relevant records.</li>
+<li>Evaluating the quality of the screening decisions.</li>
+</ol>
+<p>For our primary active learning phase, four conditions must be satisfied before screening can stop:</p>
+<ul>
+<li>All predefined key studies have been identified as relevant.</li>
+<li>The number of screened records is at least twice the preliminary estimate of relevant records in the dataset.</li>
+<li>At least 10% of the dataset has been screened.</li>
+<li>The last 100 screening decisions have resulted in exclusions.</li>
+</ul>
+<p>The value of this approach lies in combining several criteria rather than relying on any one of them in isolation.</p>
+</section>
+<section id="integrating-safe-into-asreview" class="level2">
+<h2 class="anchored" data-anchor-id="integrating-safe-into-asreview">Integrating SAFE into ASReview</h2>
+<p>I have developed a modified version of ASReview LAB that incorporates the first three phases of this procedure directly into the screening interface.</p>
+<p>The implementation includes:</p>
+<ul>
+<li>Automated random sampling and estimation of the number of relevant records.</li>
+<li>Importing and highlighting predefined key studies, without automatically assigning them relevance labels.</li>
+<li>Real-time monitoring of the four primary stopping criteria.</li>
+<li>Automatic suspension of screening once all four conditions are satisfied.</li>
+<li>Transition to a second active learning model, with a new counter for consecutive exclusions.</li>
+<li>Configurable thresholds and model selection.</li>
+<li>Persistent storage of methodological parameters and screening events.</li>
+</ul>
+<p>The final quality-control phase remains a separate procedure.</p>
+</section>
+<section id="why-automate-the-stopping-procedure" class="level2">
+<h2 class="anchored" data-anchor-id="why-automate-the-stopping-procedure">Why automate the stopping procedure?</h2>
+<p>The most obvious advantage is practical. Researchers no longer need to maintain an external spreadsheet, manually count consecutive exclusions or repeatedly check whether predefined key studies have been identified.</p>
+<p>But there is also a methodological advantage.</p>
+<p>By configuring the stopping criteria before screening begins and having the software enforce them, we reduce the opportunity for discretionary decisions about when enough screening has been undertaken.</p>
+<p>The implementation also preserves the configuration, phase transitions and relevant events within the exported ASReview project, making it easier to document how the procedure was applied.</p>
+<p>Of course, automating SAFE does not guarantee that every relevant study will be identified. SAFE remains a stopping heuristic, not a statistical guarantee of recall. Nor does it remove the need for human screening decisions or independent quality control.</p>
+<p>What it does provide is a more consistent and auditable way of implementing a predefined screening methodology.</p>
+</section>
+<section id="making-the-implementation-available" class="level2">
+<h2 class="anchored" data-anchor-id="making-the-implementation-available">Making the implementation available</h2>
+<p>The modified version of ASReview is available on <a href="https://github.com/gafrm/asreview/tree/safe-stopping">GitHub</a>, alongside <a href="https://github.com/gafrm/asreview/blob/safe-stopping/SAFE_STOPPING.md">documentation and installation instructions</a>.</p>
+<p>It is an independent fork of ASReview, rather than an official integration into the upstream software.</p>
+<p>Although developed primarily to meet the needs of our own scoping review, I hope that it will also be useful to other researchers conducting evidence syntheses.</p>
+</section>
+
+ ]]></description>
+  <category>ASReview</category>
+  <category>systematic reviews</category>
+  <category>open science</category>
+  <category>research tools</category>
+  <guid>https://www.gabriel-frazer-mckee.com/posts/2026-11-30-SAFE-in-ASReview/</guid>
+  <pubDate>Mon, 30 Nov 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://www.gabriel-frazer-mckee.com/posts/2026-11-30-SAFE-in-ASReview/featured.png" medium="image" type="image/png" height="480" width="1440"/>
+</item>
+<item>
   <title>I bought tweets. I'm not proud of it.</title>
   <dc:creator>Gabriel Frazer-McKee</dc:creator>
   <link>https://www.gabriel-frazer-mckee.com/posts/2026-09-20-Paying-for-Twitter-data/</link>

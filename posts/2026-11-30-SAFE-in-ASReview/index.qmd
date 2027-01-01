@@ -1,0 +1,80 @@
+---
+title: "Bringing SAFE directly into ASReview"
+subtitle: "From a methodological protocol to an automated screening workflow"
+description: "Integrating the SAFE stopping procedure into ASReview to make active learning-based screening more transparent, consistent and reproducible."
+author: "Gabriel Frazer-McKee"
+date: "2026-11-30"
+categories: [ASReview, systematic reviews, open science, research tools]
+image: "featured.png"
+image-alt: "A blue-ink steam train carrying stacks of academic papers approaches four railway signals: three green and one muted red."
+---
+
+*I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
+
+As part of our [scoping review on neological diffusion](https://f1000research.com/articles/15-984), we are using [ASReview](https://asreview.ai/) to prioritize the screening of bibliographic records through active learning.
+
+One of the challenges associated with active learning, however, is determining when to stop screening.
+
+Our protocol adopts the [SAFE procedure proposed by Boetje and van de Schoot (2024)](https://doi.org/10.1186/s13643-024-02502-7), which combines several stopping criteria to reduce the risk of prematurely terminating the screening process.
+
+Rather than monitoring these criteria manually, I decided to incorporate them directly into ASReview.
+
+## How does the SAFE procedure work?
+
+The SAFE procedure involves four phases:
+
+1. Screening an initial random sample of records.
+2. Screening records prioritized by an active learning model.
+3. Switching to a different model to identify potentially overlooked relevant records.
+4. Evaluating the quality of the screening decisions.
+
+For our primary active learning phase, four conditions must be satisfied before screening can stop:
+
+- All predefined key studies have been identified as relevant.
+- The number of screened records is at least twice the preliminary estimate of relevant records in the dataset.
+- At least 10% of the dataset has been screened.
+- The last 100 screening decisions have resulted in exclusions.
+
+The value of this approach lies in combining several criteria rather than relying on any one of them in isolation.
+
+## Integrating SAFE into ASReview
+
+I have developed a modified version of ASReview LAB that incorporates the first three phases of this procedure directly into the screening interface.
+
+The implementation includes:
+
+- Automated random sampling and estimation of the number of relevant records.
+- Importing and highlighting predefined key studies, without automatically assigning them relevance labels.
+- Real-time monitoring of the four primary stopping criteria.
+- Automatic suspension of screening once all four conditions are satisfied.
+- Transition to a second active learning model, with a new counter for consecutive exclusions.
+- Configurable thresholds and model selection.
+- Persistent storage of methodological parameters and screening events.
+
+The final quality-control phase remains a separate procedure.
+
+## Why automate the stopping procedure?
+
+The most obvious advantage is practical. Researchers no longer need to maintain an external spreadsheet, manually count consecutive exclusions or repeatedly check whether predefined key studies have been identified.
+
+But there is also a methodological advantage.
+
+By configuring the stopping criteria before screening begins and having the software enforce them, we reduce the opportunity for discretionary decisions about when enough screening has been undertaken.
+
+The implementation also preserves the configuration, phase transitions and relevant events within the exported ASReview project, making it easier to document how the procedure was applied.
+
+Of course, automating SAFE does not guarantee that every relevant study will be identified. SAFE remains a stopping heuristic, not a statistical guarantee of recall. Nor does it remove the need for human screening decisions or independent quality control.
+
+What it does provide is a more consistent and auditable way of implementing a predefined screening methodology.
+
+## Making the implementation available
+
+The modified version of ASReview is available on [GitHub](https://github.com/gafrm/asreview/tree/safe-stopping), alongside [documentation and installation instructions](https://github.com/gafrm/asreview/blob/safe-stopping/SAFE_STOPPING.md).
+
+It is an independent fork of ASReview, rather than an official integration into the upstream software.
+
+Although developed primarily to meet the needs of our own scoping review, I hope that it will also be useful to other researchers conducting evidence syntheses.
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
