@@ -187,7 +187,7 @@ body.home-page .research-home h2 {
 body.home-page.quarto-dark .research-home-card { box-shadow: 0 8px 24px rgba(0,0,0,.28); }
 body.home-page .news-bottom { margin-top: 1.7rem; }
 @media (max-width: 850px) {
-  body.home-page .hero-grid { margin: 2rem auto 0; gap: .65rem; }
+  body.home-page .hero-grid { margin: 2rem auto 0; gap: 2.5rem; }
   body.home-page .hero-graphic > p { max-width: 350px; margin: 0 auto; }
   body.home-page .research-home { padding-top: 2rem; }
 }
