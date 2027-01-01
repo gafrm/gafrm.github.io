@@ -34,7 +34,7 @@ body.home-page {
 body.home-page .hero-graphic {
   position: relative;
   isolation: isolate;
-  --hero-outline: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20430%20640%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M%204%20125%20L%2066%20161%20Q%2074%20166%2080%20154%20L%20145%2012%20L%20210%20154%20Q%20216%20166%20225%20161%20L%20292%20125%20L%20248%20307%20Q%20245%20319%20255%20312%20L%20345%20233%20L%20350%20269%20Q%20354%20280%20366%20277%20L%20412%20265%20L%20394%20337%20Q%20391%20345%20399%20349%20L%20414%20359%20L%20288%20466%20Q%20280%20473%20284%20484%20L%20306%20543%20L%20119%20512%20L%20119%20627%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+  --hero-outline: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20430%20640%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M%204%20125%20L%2066%20161%20Q%2074%20166%2080%20154%20L%20145%2012%20L%20210%20154%20Q%20216%20166%20225%20161%20L%20292%20125%20L%20248%20307%20Q%20245%20319%20255%20312%20L%20345%20233%20L%20350%20269%20Q%20354%20280%20366%20277%20L%20412%20265%20L%20394%20337%20Q%20391%20345%20399%20349%20L%20414%20359%20L%20288%20466%20Q%20280%20473%20284%20484%20L%20306%20543%20L%20132%20514%20L%20145%20624%20Q%20145%20628%20141%20628%20L%2098%20628%20Q%2094%20628%2094%20624%20L%20107%20514%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E");
   --hero-outline-width: min(110%, max(155px, calc(50vw - 300px)));
   --hero-outline-opacity: 0.22;
 }
@@ -56,7 +56,7 @@ body.home-page .hero-graphic::before {
   left: 43%;
   width: var(--hero-outline-width);
   height: min(104%, calc(var(--hero-outline-width) * 1.72), 720px);
-  transform: translateY(-50%);
+  transform: translateY(-50%) scale(1.1);
   background: linear-gradient(90deg, transparent 0%, var(--rust) 24%, var(--rust) 36%, transparent 100%);
   opacity: var(--hero-outline-opacity);
   -webkit-mask-image: var(--hero-outline);
@@ -67,6 +67,12 @@ body.home-page .hero-graphic::before {
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
   mask-position: center;
+}
+
+/* Keep the fleur-de-lys proportional, but tuck it slightly closer to the collar. */
+html:lang(fr) body.home-page .hero-graphic::before {
+  top: 47.8%;
+  left: 38.7%;
 }
 
 body.home-page .hero-graphic > p,
