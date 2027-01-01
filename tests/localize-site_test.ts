@@ -87,3 +87,58 @@ Deno.test("output directory and sitemap stay consistent across repeated and incr
     await Deno.remove(root, { recursive: true });
   }
 });
+
+function readSchema(html) {
+  const matches = [...html.matchAll(/<script type="application\/ld\+json" id="site-structured-data">\n([\s\S]*?)\n<\/script>/g)];
+  assert(matches.length === 1, "Expected exactly one site schema graph");
+  return JSON.parse(matches[0][1])["@graph"];
+}
+
+Deno.test("localized profiles and homepages describe the same researcher", () => {
+  for (const path of ["index.html", "fr/index.html", "about.html", "fr/about.html"]) {
+    const html = localizePage(fixture('<meta name="description" content="Researcher profile">'), path);
+    const graph = readSchema(html);
+    const [person] = graph.filter(node => node["@type"] === "Person");
+    const page = graph.at(-1);
+    assert(person["@id"] === host + "/#person", "Inconsistent researcher identity");
+    assert(person.url === host + "/about.html", "Inconsistent profile URL");
+    assert(person.affiliation.name === "Université Laval", "Wrong affiliation");
+    assert(person.sameAs.length === 3, "Missing profile identifiers");
+    assert(person.jobTitle === (path.startsWith("fr/") ? "Candidat au doctorat en linguistique" : "PhD candidate in linguistics"), "Wrong localized title");
+    assert(page.mainEntity["@id"] === person["@id"], "Profile does not point to person");
+    assert(page.url === canonicalUrl(path), "Wrong canonical URL in schema");
+    if (path.endsWith("about.html")) assert(page["@type"] === "ProfilePage", "Wrong profile type");
+    else assert(graph.some(node => node["@type"] === "WebSite" && node["@id"] === host + "/#website"), "Website identity missing");
+    assert(localizePage(html, path) === html, "Schema is not idempotent");
+  }
+});
+
+Deno.test("article schema uses Quarto metadata and does not invent dates", () => {
+  const original = fixture([
+    '<meta name="author" content="Gabriel Frazer-McKee">',
+    '<meta name="dcterms.date" content="2027-01-01">',
+    '<meta name="description" content="A &amp; B &lt;/script&gt;">',
+    '<meta property="og:title" content="My post – Gabriel Frazer-McKee">',
+    '<meta property="og:image" content="'+host+'/posts/example/featured.png">',
+    '<script type="application/ld+json" id="other-schema">{"@type":"Thing"}</script>',
+  ].join("\n"));
+  const html = localizePage(original, "posts/example/index.html");
+  const post = readSchema(html).at(-1);
+  assert(post["@type"] === "BlogPosting", "Incorrect type");
+  assert(post.headline === "My post", "Unexpected headline");
+  assert(post.description === "A & B </script>", "Entities were not decoded");
+  assert(post.datePublished === "2027-01-01" && !post.dateModified, "Inaccurate publication dates");
+  assert(post.author["@id"] === host+"/#person" && post.author.url === host+"/about.html", "Wrong author");
+  assert(post.image === host+"/posts/example/featured.png", "Wrong article image");
+  assert(html.includes('id="other-schema"'), "Unrelated user schema was removed");
+  assert(localizePage(html, "posts/example/index.html") === html, "Repeated processing changes schema");
+});
+
+Deno.test("non-indexable documents receive no site schema", () => {
+  for (const page of ["people.html", "404.html", "fr/404.html"]) {
+    const original = fixture('<meta name="robots" content="noindex">');
+    assert(!localizePage(original, page).includes('id="site-structured-data"'), "Excluded page marked up");
+  }
+  const published = localizePage(fixture(), "about.html").replace("<head>", '<head><meta name="robots" content="noindex">');
+  assert(!localizePage(published, "about.html").includes('id="site-structured-data"'), "Stale schema retained after noindex");
+});

@@ -56,6 +56,8 @@ export function localizePage(html, path) {
     });
     head = head.replace(/^[ \t]*<meta\b[^>]*>\r?\n?/gmi, tag =>
       ["og:url", "og:type", "og:locale", "og:locale:alternate"].includes(attribute(tag, "property")) ? "" : tag);
+    // Replace only data owned by this build step; preserve unrelated JSON-LD.
+    head = head.replace(/^[ \t]*<script\b[^>]*\bid="site-structured-data"[^>]*>[\s\S]*?<\/script>\r?\n?/gmi, "");
     const tags = [];
     if (indexable) tags.push('<link rel="canonical" href="'+canonical+'">');
     tags.push('<meta property="og:url" content="'+canonical+'">');
@@ -68,6 +70,7 @@ export function localizePage(html, path) {
       tags.push('<link rel="alternate" hreflang="x-default" href="'+en+'">');
       tags.push('<meta property="og:locale:alternate" content="'+(french ? "en_CA" : "fr_CA")+'">');
     }
+    if (indexable) tags.push(structuredDataScript(head, path));
     return head.replace("</head>", tags.join("\n")+"\n</head>");
   });
   return html;
@@ -98,6 +101,116 @@ export function sitemapXml(urls) {
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     [...new Set(urls)].sort().map(url => '  <url><loc>'+escape(url)+'</loc></url>').join("\n") +
     '\n</urlset>\n';
+}
+
+// One canonical identity across translations and articles. Keep these public
+// identifiers aligned with the academic profile links displayed on the site.
+const researcherId = host + "/#person";
+const websiteId = host + "/#website";
+const researcherName = "Gabriel Frazer-McKee";
+const profileLinks = [
+  "https://orcid.org/0000-0002-0860-6192",
+  "https://scholar.google.com/citations?hl=en&user=MWAQth4AAAAJ",
+  "https://www.linkedin.com/in/gabriel-frazer-mckee-401586220/",
+];
+
+// Quarto serializes some punctuation as HTML character references. Decode them
+// once before creating JSON-LD, and escape '<' when embedding JSON in HTML.
+function decodeMetadata(value) {
+  const entities = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " ",
+    ndash: "–", mdash: "—", lsquo: "‘", rsquo: "’", ldquo: "“", rdquo: "”", hellip: "…" };
+  return value.replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi, (match, token) => {
+    if (token[0] !== "#") return entities[token.toLowerCase()] ?? match;
+    const code = token[1].toLowerCase() === "x" ? parseInt(token.slice(2), 16) : Number(token.slice(1));
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : match;
+  });
+}
+
+function metadata(head, key) {
+  return (head.match(/<meta\b[^>]*>/gi) || [])
+    .filter(tag => attribute(tag, "name") === key || attribute(tag, "property") === key)
+    .map(tag => decodeMetadata(attribute(tag, "content")).trim())
+    .filter(Boolean);
+}
+
+function profilePerson(french, description) {
+  const person = {
+    "@type": "Person",
+    "@id": researcherId,
+    name: researcherName,
+    url: host + "/about.html",
+    image: host + "/files/images/Hero.png",
+    jobTitle: french ? "Candidat au doctorat en linguistique" : "PhD candidate in linguistics",
+    affiliation: { "@type": "CollegeOrUniversity", name: "Université Laval" },
+    knowsAbout: french
+      ? ["Néologie", "Diffusion lexicale", "Lexicologie", "Linguistique de corpus", "Méthodes computationnelles"]
+      : ["Neology", "Lexical diffusion", "Lexicology", "Corpus linguistics", "Computational methods"],
+    sameAs: profileLinks,
+  };
+  if (description) person.description = description;
+  return person;
+}
+
+export function structuredData(head, path) {
+  const french = path.startsWith("fr/");
+  const lang = french ? "fr-CA" : "en";
+  const canonical = canonicalUrl(path);
+  const name = path.replace(/^fr\//, "");
+  const home = name === "index.html";
+  const about = name === "about.html";
+  const title = metadata(head, "og:title")[0] ||
+    decodeMetadata(head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "").trim();
+  const description = metadata(head, "description")[0];
+  const personRef = { "@id": researcherId };
+  const siteRef = { "@id": websiteId };
+  const graph = [];
+  if (home) {
+    graph.push({
+      "@type": "WebSite", "@id": websiteId, url: host + "/",
+      name: researcherName, inLanguage: ["en", "fr-CA"], publisher: personRef,
+    });
+  }
+  if (home || about) graph.push(profilePerson(french, description));
+
+  if (path.startsWith("posts/")) {
+    const headline = title.replace(/ – Gabriel Frazer-McKee$/, "");
+    const post = {
+      "@type": "BlogPosting", "@id": canonical + "#blogposting",
+      url: canonical, mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+      isPartOf: siteRef, inLanguage: lang,
+    };
+    if (headline) post.headline = headline;
+    if (description) post.description = description;
+    const authors = metadata(head, "author").map(author =>
+      author === researcherName
+        ? { "@type": "Person", "@id": researcherId, name: author, url: host + "/about.html" }
+        : { "@type": "Person", name: author });
+    if (authors.length) post.author = authors.length === 1 ? authors[0] : authors;
+    const published = metadata(head, "dcterms.date")[0];
+    const modified = metadata(head, "dcterms.modified")[0];
+    if (published && /^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(published)) post.datePublished = published;
+    if (modified && /^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(modified) &&
+        (!published || modified >= published)) post.dateModified = modified;
+    const image = metadata(head, "og:image")[0];
+    // Only mark up an actual post image, never the site's generic portrait.
+    if (image && image.startsWith(host + "/posts/")) post.image = image;
+    graph.push(post);
+  } else {
+    const page = {
+      "@type": about ? "ProfilePage" : name === "posts.html" ? "CollectionPage" : "WebPage",
+      "@id": canonical, url: canonical, inLanguage: lang, isPartOf: siteRef,
+    };
+    if (title) page.name = title;
+    if (description) page.description = description;
+    if (home || about) page.mainEntity = personRef;
+    graph.push(page);
+  }
+  return { "@context": "https://schema.org", "@graph": graph };
+}
+
+function structuredDataScript(head, path) {
+  const json = JSON.stringify(structuredData(head, path), null, 2).replaceAll("<", "\\u003c");
+  return '<script type="application/ld+json" id="site-structured-data">\n' + json + '\n</script>';
 }
 
 // Quarto runs project scripts from the project root. Walk generated pages only.
