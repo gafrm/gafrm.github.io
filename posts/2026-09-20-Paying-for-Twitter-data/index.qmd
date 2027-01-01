@@ -31,15 +31,11 @@ Twitter remains an exceptionally rich source of linguistic data. For someone int
 
 I am fortunate to be in a financial position that allows me to purchase access to these data. Many doctoral students and researchers are not.
 
-Two researchers investigating the same phenomenon, with equally sound research designs and comparable methodological expertise, may now find themselves conducting studies of very different scope simply because one has access to greater financial resources.
+Of course, inequalities in research funding are nothing new. But the commercialization of access to large collections of publicly available discourse introduces a new barrier in disciplines where research has traditionally required relatively little financial investment.
 
 This is likely to have a disproportionate impact on early-career researchers, who often have limited access to research funding and little flexibility to absorb unexpected costs or delays.
 
-Of course, inequalities in research funding are nothing new. But the commercialization of access to large collections of publicly available discourse introduces another barrier, including in disciplines where research has traditionally required relatively little financial investment.
-
-It risks making certain research questions accessible only to researchers with sufficient funding. It also makes replicating and extending existing studies more difficult.
-
-The consequences extend well beyond individual doctoral projects.
+The consequences extend well beyond individual doctoral projects. This model risks making certain research questions accessible only to researchers with sufficient funding. It also makes replicating and extending existing studies more difficult.
 
 ## The pragmatic decision
 
