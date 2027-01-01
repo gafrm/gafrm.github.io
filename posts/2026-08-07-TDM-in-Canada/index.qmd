@@ -62,7 +62,7 @@ A corpus is not useful only once. It must often be cleaned, searched, corrected,
 
 A licence that gives a researcher temporary access while preventing meaningful retention or repeated analysis does not merely make research inconvenient. It can undermine the reproducibility and integrity of the project itself.
 
-Some of the contractual proposals I encountered struck me as abusive. They sought to preserve extremely broad control over material being requested for legitimate, non-commercial, publicly funded research while imposing prices and conditions that placed meaningful access beyond the reach of most individual researchers.
+Some of the contractual proposals I encountered imposed restrictions that seemed disproportionate to the nature and purpose of the proposed research. They sought to preserve extremely broad control over material being requested for legitimate, non-commercial, publicly funded research while imposing prices and conditions that placed meaningful access beyond the reach of most individual researchers.
 
 I am deliberately not identifying the companies or contracts involved. The point is not that one provider behaved unusually badly. The point is that, in the absence of a clear legal and institutional framework for text and data mining, restrictive private contracts can become the only obvious route to legal certainty.
 

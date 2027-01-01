@@ -60,39 +60,37 @@ Still, this half of the application is the part that can be approximated reasona
 
 The five profiles below illustrate the range I found among successful language-oriented or language-adjacent applicants.
 
-| Profile                                      | PhD status in 2024    | Research and publication record                                                                      | Funding and other signals                                                                   | What stood out                                                                            |
-| -------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| **A — Applied linguistics**                  | PhD completed in 2023 | Several peer-reviewed publications, including clear lead-authored work                               | Major dissertation-completion fellowship plus a selective year-long dissertation fellowship | A mature and very coherent research specialization                                        |
-| **B — Psycholinguistics / child language**   | PhD still underway    | Two first-authored journal articles plus a first-authored conference proceedings paper               | SSHRC graduate funding and two Ontario Graduate Scholarships                                | Good publications and funding, but hardly an enormous CV                                  |
-| **C — Language education / translanguaging** | PhD completed in 2022 | Much more modest conventional journal record, supplemented by chapters and other scholarly work      | Roughly 25 years of directly relevant professional language-teaching experience             | Deep expertise and exceptional coherence between professional experience, PhD and postdoc |
-| **D — Education / academic literacy**        | PhD still underway    | Multiple empirical publications, including substantial first-author work                             | Won both SSHRC and FRQSC doctoral competitions and received research prizes                 | The conventionally formidable profile of the group                                        |
-| **E — Psychology / language and cognition**  | PhD still underway    | Two first-authored journal articles plus two additional co-authored journal articles by the deadline | No major doctoral fellowship identified in the public record examined                       | Strong evidence of research productivity without a conspicuous major-funding record       |
+| Profile | Research and funding record |
+| --- | --- |
+| A | Several lead-authored publications and competitive doctoral fellowships. |
+| B | Two lead-authored journal articles, a conference proceedings paper and competitive graduate funding. |
+| C | Extensive relevant professional experience, scholarly publications and strong coherence between successive research projects. |
+| D | Multiple empirical publications, major doctoral funding and research prizes. |
+| E | Several journal articles, including clear lead-authored contributions. No major doctoral fellowship identified in the sources consulted. |
 
 The details behind those summaries are quite different.
 
-Profile A completed a PhD in Applied Linguistics at Penn State in 2023. Penn State records both a selective Gil Watz dissertation fellowship—a year-long teaching release awarded for exceptional achievement in teaching, research and service—and a Mellon/ACLS Dissertation Completion Fellowship. The research undertaken during the doctorate and the eventual postdoctoral project also form an unusually clear intellectual progression.
+Profile A had completed a PhD before applying and had received competitive dissertation fellowships. The research undertaken during the doctorate and the eventual postdoctoral project also form an unusually clear intellectual progression.
 
 It is worth distinguishing that from simply being funded at a well-supported doctoral program. Strong institutional funding is valuable, but it is not the same signal as winning an external or selective fellowship. What interested me here was not merely that the researcher had financial support, but that other competitive processes had already recognized the research.
 
-Profile B was still completing a Psychology PhD at Toronto. By the application deadline, the public record shows two first-authored journal articles and a first-authored CogSci proceedings paper, along with a SSHRC graduate scholarship and Ontario Graduate Scholarships in two successive years.
+Profile B was still completing a PhD when applying. By the application deadline, the public record shows two first-authored journal articles and a first-authored conference proceedings paper, along with competitive graduate funding.
 
 This was perhaps the most reassuring case. It is a strong doctoral record. It is not, however, the CV of someone who had somehow published eight first-author papers in Q1 journals before finishing a PhD.
 
-Profile C looked different again. This researcher completed a PhD in Educational Studies in 2022 after approximately 25 years of work teaching English to adult newcomers. The conventional journal-publication record was comparatively modest, but the postdoctoral project emerged directly from both that professional experience and the doctoral research on newcomer belonging, multilingualism and translanguaging.
+Profile C looked different again. This researcher had completed a PhD after many years of directly relevant professional experience. The postdoctoral project emerged directly from both that professional experience and the doctoral research.
 
 And then there was Profile D.
 
-This researcher was still completing a doctorate in Education when applying, but had already accumulated multiple empirical publications, major doctoral funding and research prizes. In 2021, UQAM recorded the researcher as successful in **both the SSHRC and FRQSC doctoral competitions**; only weeks before the 2024 postdoctoral deadline, the Fonds de recherche du Québec awarded a *Relève étoile Paul-Gérin-Lajoie* prize for a doctoral publication.
+This researcher was still completing a doctorate when applying, but had already accumulated multiple empirical publications, major doctoral funding and research prizes.
 
-That profile was intimidating.
+That profile was particularly competitive by conventional academic criteria.
 
 But it was also clearly not the only kind of profile SSHRC funded.
 
-Profile E adds another useful point of comparison. This researcher was still completing a Psychology PhD when applying. By the Fall 2024 deadline, the publication record included **two first-authored journal articles**—one in *Cognition and Emotion* in 2023 and another in *Frontiers in Sociology* in 2024—as well as two additional co-authored journal articles published in 2023.
+Profile E adds another useful point of comparison. This researcher was still completing a PhD when applying. By the Fall 2024 deadline, the publication record included **two first-authored journal articles** as well as two additional co-authored journal articles.
 
-Unlike several of the other researchers in this small sample, I could not identify a major national or provincial doctoral fellowship in the public record I examined. That absence should be interpreted cautiously: public profiles are incomplete, and failing to find an award is not proof that none existed. Still, there was no conspicuous funding record comparable to the SSHRC, FRQSC or selective dissertation fellowships visible for some of the other profiles.
-
-The researcher subsequently moved into a MIND postdoctoral fellowship, but that later success is not part of the research profile I am reconstructing here. It is relevant only as an indication of where the trajectory led after the 2024 application.
+Unlike several of the other researchers in this small sample, I could not identify a major national or provincial doctoral fellowship in the public record I examined. That absence should be interpreted cautiously: public profiles are incomplete, and failing to find an award is not proof that none existed.
 
 This is a particularly useful case because the pre-application record is neither unusually sparse nor unusually prolific. Four journal articles, two of them clearly led by the applicant, is a strong doctoral publication record. It is also a plausible one.
 
@@ -156,7 +154,7 @@ All received the same fellowship.
 
 There is a danger in exercises like this.
 
-It is easy to look at the weakest publication record among successful applicants and conclude that this is the bar. It is equally easy to find the strongest researcher and conclude that everyone below that level has no chance.
+It is easy to look at the smallest publication record among successful applicants and conclude that this is the bar. It is equally easy to find the strongest researcher and conclude that everyone below that level has no chance.
 
 Neither inference is justified.
 

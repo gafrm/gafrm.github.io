@@ -12,7 +12,7 @@ image: "featured.png"
 
 # My first peer review
 
-I recently completed my first peer review for an academic journal (Lingua, to be precise).
+I recently completed my first peer review for an academic journal.
 
 When the invitation arrived, my first reaction was hesitation. The manuscript dealt with a subject adjacent to my own research, but not one in which I would describe myself as a specialist. I knew some of the relevant literature and was comfortable with the broader theoretical questions, yet I worried that this was not enough. Was I really the right person to evaluate the work of another researcher?
 
@@ -20,35 +20,19 @@ Eventually, I realized that I had misunderstood why I had been invited. The edit
 
 Seen in those terms, I did have something useful to offer.
 
-As I read the manuscript closely, three main problems emerged.
+The experience led me to reflect on three broader questions that reviewers can usefully ask when evaluating a manuscript.
 
-## The argument was buried
+## Is the central argument sufficiently clear?
 
-The paper appeared to contain an interesting central idea, but the reader had to work too hard to find it. Important claims were dispersed across the manuscript, while substantial space was devoted to material that did not clearly advance the argument.
+An interesting argument can easily become obscured by the organization of a manuscript. A reviewer can help authors identify where the central claim needs to be made more explicit and where the structure of the paper could better support its development.
 
-This was not merely a stylistic problem. When the structure of a paper obscures its central claim, it becomes difficult to determine exactly what the evidence is intended to demonstrate. A reader should not have to reconstruct the paper’s purpose from scattered observations.
+## Does the paper establish its broader relevance?
 
-The review therefore became partly an exercise in identifying the argument that the manuscript seemed to be trying to make—and explaining how its organization prevented that argument from becoming fully visible.
+A specialized study does not necessarily have a specialized contribution. One important task for a reviewer is to consider whether the manuscript makes sufficiently clear what its findings contribute to a broader scholarly conversation.
 
-## The paper did not establish its broader relevance
+## Do the conclusions follow from the evidence?
 
-The manuscript addressed a relatively specific phenomenon. There is nothing wrong with specificity; much valuable research begins with a narrow object of study. However, a specialized case still needs to be connected to a more general problem.
-
-The paper did not sufficiently explain why readers outside its immediate area should care about the analysis. What larger theoretical question did the case help resolve? What did it reveal that could not already be seen in the existing literature? Could the analysis change how researchers understood a broader category of phenomena?
-
-Without that bridge, the paper risked presenting an observation that might be locally interesting but whose wider significance remained uncertain.
-
-This was perhaps where my distance from the precise subject was most useful. A specialist might already understand why the topic matters. A less specialized but informed reader needs the manuscript to demonstrate that relevance explicitly.
-
-## Some of the main claims were not empirically established
-
-The most serious difficulties concerned the relationship between the evidence and several of the paper’s central conclusions.
-
-Some claims were presented more strongly than the empirical material appeared to permit. In other places, the proposed diagnostic did not consistently distinguish the phenomenon under examination from plausible alternatives. The paper sometimes moved from an interesting interpretation to a general conclusion without providing enough evidence for the intermediate steps.
-
-This did not necessarily mean that the authors’ interpretation was wrong. It meant that the manuscript, in its current form, had not yet demonstrated that it was right.
-
-That distinction became important while writing the review. A reviewer is not asked to replace the authors’ analysis with their own preferred account. The task is to examine whether the conclusions follow from the method, examples, and reasoning that the manuscript actually presents.
+A reviewer must distinguish between interpretations that are plausible and conclusions that have been adequately established. The question is not whether the reviewer would have conducted the study differently, but whether the evidence presented supports the claims being made.
 
 ## What I learned
 

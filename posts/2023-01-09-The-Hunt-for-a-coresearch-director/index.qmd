@@ -18,12 +18,6 @@ So the search is really about finding the right overlap: someone computationally
 
 We have been looking at a few possibilities, and one candidate seems especially promising.
 
-There was also, I should admit, one slightly less scientific moment in the discussion. When Bruno first saw this person’s picture, he said, “Well he looks the nicest out of all of them.”
-
-That may not have been a fully neutral assessment.
-
-I later learned that Bruno had in fact already met him during a sabbatical visit, which perhaps explains the confidence behind that first impression.
-
 In any case, I am hopeful. If this works out, I think the project will benefit enormously from having a co-supervisor who can complement Bruno’s guidance and help me develop the computational dimension of the research properly.
 
 <!--Include social share buttons-->
