@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-02-24"
 categories: [phd, milestone]
 image: "featured.png"
+image-alt: "A mountaineer stands on the prospective exam summit, looking toward a distant peak marked Thesis Defence."
 #draft: true
 ---
 

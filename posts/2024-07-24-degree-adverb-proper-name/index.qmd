@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2024-07-24"
 categories: [publication]
 image: "featured.png"
+image-alt: "Two people consider the phrase very New York, evoking brownstone streets for one and bustling city life for the other."
 aliases:
   - "/posts/2024-07-24-Paper-accepted-International-Review-Pragmatics/index.html"
 ---

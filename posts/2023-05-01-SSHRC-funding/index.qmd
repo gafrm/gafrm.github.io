@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2023-05-01
 categories: [Funding, PhD, Research]
 image: "featured.png"
+image-alt: "Editorial illustration of a symbolic $80,000 SSHRC doctoral fellowship cheque made out to Gabriel Frazer-McKee."
 ---
 
 This week, I learned that I have received a doctoral fellowship from the Social Sciences and Humanities Research Council of Canada.

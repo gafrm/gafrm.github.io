@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2023-01-15
 categories: [PhD, Research, Supervision]
 image: "featured.png"
+image-alt: "An anonymous portrait in navy ink with a large cream question mark over the face."
 ---
 
 One of the first decisions I need to make at the beginning of the PhD is the choice of a co-supervisor.
