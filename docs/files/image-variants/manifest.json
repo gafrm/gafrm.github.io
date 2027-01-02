@@ -377,27 +377,27 @@
       ]
     },
     "posts/2025-02-11-Doctoral-Exam-1/featured.png": {
-      "sha256": "14e07c147e9b315cb68f4a64b8c2fd01a0669740cf595899d7ef554534114077",
+      "sha256": "edc2761368385724798d4782fdc0ca7bac6c119566c1d59bbd8f3e207e593841",
       "width": 1672,
       "height": 941,
       "variants": [
         {
-          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/480-14e07c147e9b.webp",
+          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/480-edc276136838.webp",
           "width": 480,
           "height": 270,
-          "bytes": 46028
+          "bytes": 32652
         },
         {
-          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/960-14e07c147e9b.webp",
+          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/960-edc276136838.webp",
           "width": 960,
           "height": 540,
-          "bytes": 208192
+          "bytes": 159302
         },
         {
-          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/1440-14e07c147e9b.webp",
+          "path": "files/image-variants/2025-02-11-Doctoral-Exam-1/1440-edc276136838.webp",
           "width": 1440,
           "height": 810,
-          "bytes": 460516
+          "bytes": 363716
         }
       ]
     },

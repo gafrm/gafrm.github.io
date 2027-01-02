@@ -5,6 +5,7 @@ author: "Gabriel Frazer-McKee"
 date: "2025-01-30"
 categories: [phd, milestone]
 image: "featured.png"
+image-alt: "A mountaineer holding a flag marked Retrospective Exam on a lower cliff ledge looks toward the summit flag marked Prospective Exam"
 #draft: true
 ---
 
