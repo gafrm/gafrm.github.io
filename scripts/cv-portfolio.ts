@@ -1,11 +1,5 @@
 // Render both CVs from the Quarto/ORCID-generated HTML. Keep all content in the
 // document for accessibility, print, search indexing and the no-JavaScript case.
-const cvProfiles = JSON.parse(Deno.readTextFileSync(new URL("../_data/cv-profiles.json", import.meta.url))).profiles;
-
-function profileLinks(french: boolean) {
-  return '<div class="cv-profiles" role="group" aria-label="'+(french?"Profils universitaires":"Academic profiles")+'">'+cvProfiles.map(({name,url,path})=>'<a href="'+url+'" aria-label="'+name+'" title="'+name+'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="'+path+'"/></svg></a>').join("")+'</div>';
-}
-
 const cvStyle = `
 body.cv-page main.cv-portfolio {
   --cv-ink: var(--navy); --cv-accent: var(--rust);
@@ -25,11 +19,8 @@ body.quarto-dark main.cv-portfolio { --cv-button-text: #111; }
 .cv-page .cv-portfolio .page-heading h1 { font-family:"Libre Baskerville",Georgia,serif; font-size:clamp(2.1rem,4.7vw,3.4rem); line-height:1.18; letter-spacing:-.04em; color:var(--cv-ink); margin:0 0 .8rem; }
 .cv-page .cv-portfolio .cv-identity { font-size:1.12rem; line-height:1.45; font-weight:650; margin:0; color:var(--cv-ink); }
 .cv-page .cv-portfolio .cv-affiliation { color:var(--cv-muted); font-size:1rem; margin:.1rem 0 0; }
-.cv-page .cv-portfolio .cv-profiles { display:flex; flex-wrap:wrap; gap:.45rem; margin:.9rem 0 0; }
-.cv-page .cv-portfolio .cv-profiles a { display:inline-flex; width:2.5rem; height:2.5rem; align-items:center; justify-content:center; color:var(--cv-ink); background:var(--cv-surface); border:1px solid var(--cv-line); border-radius:.5rem; transition:color .15s, border-color .15s; }
-.cv-page .cv-portfolio .cv-profiles a:hover, .cv-page .cv-portfolio .cv-profiles a:focus-visible { color:var(--cv-accent); border-color:var(--cv-accent); }
-.cv-page .cv-portfolio .cv-profiles svg { width:1.2rem; height:1.2rem; fill:currentColor; }
 .cv-page .cv-portfolio #major-grants-and-awards ul.cv-award-list { grid-template-columns:1fr; }
+.cv-page .cv-portfolio #funding section.level3 { scroll-margin-top:7rem; }
 .cv-page .cv-portfolio .cv-pdf { flex:none; margin-bottom:.1rem; }
 .cv-page .cv-portfolio .cv-pdf p { margin:0; }
 .cv-page .cv-portfolio .cv-pdf a.btn { display:inline-flex; gap:.55rem; align-items:center; padding:.8rem 1.15rem; min-height:46px; border-radius:.55rem !important; border:1px solid var(--cv-accent); background:var(--cv-accent); color:var(--cv-button-text); font-weight:700; line-height:1.35; white-space:normal; text-decoration:none; }
@@ -164,9 +155,10 @@ const cvScript = `(() => {
 })();`;
 
 const groups = [
-  { ids:["education","major-grants-and-awards"], en:"Education &amp; doctoral funding", fr:"Formation et financement doctoral" },
+  { ids:["education"], en:"Education", fr:"Formation" },
+  { ids:["funding"], en:"Funding", fr:"Financement" },
   { ids:["publications"], en:"Publications", fr:"Publications" },
-  { ids:["competitive-travel-awards","academic-awards-and-honours"], en:"Awards &amp; honours", fr:"Bourses et distinctions" },
+  { ids:["academic-awards-and-honours"], en:"Awards &amp; honours", fr:"Bourses et distinctions" },
   { ids:["teaching-experience"], en:"Teaching experience", fr:"Expérience d’enseignement" },
   { ids:["academic-service","peer-review"], en:"Academic service &amp; peer review", fr:"Services et évaluation par les pairs" },
 ];
@@ -197,7 +189,7 @@ function awardCards(section: string, travel: boolean) {
       '<div class="cv-award-title">'+title+'</div><div class="cv-award-detail">'+funder+'</div>'+
       (grant ? '<span class="cv-grant-number">'+grant+'</span>' : '')+'</li>';
   });
-  return travel ? rendered.replace('class="level2"', 'class="level2 cv-travel"') : rendered;
+  return travel ? rendered.replace(/class="(level[23])"/, 'class="$1 cv-travel"') : rendered;
 }
 
 function teachingRows(section: string) {
@@ -212,7 +204,7 @@ function teachingRows(section: string) {
 function transformSection(id: string, section: string) {
   if (id === "education") return section.replace(/(<br>\s*)((?:Parental leave|Congé parental) ·[^<]+)/g,'$1<span class="cv-leave">$2</span>');
   if (id === "publications") return publicationCards(section);
-  if (id === "major-grants-and-awards" || id === "competitive-travel-awards") return awardCards(section,id==="competitive-travel-awards");
+  if (id === "funding") return section.replace(/<section id="(major-grants-and-awards|competitive-travel-awards)" class="level3">[\s\S]*?<\/section>/g, (subsection, subsectionId) => awardCards(subsection, subsectionId === "competitive-travel-awards"));
   if (id === "teaching-experience") return teachingRows(section);
   if (id === "academic-awards-and-honours" || id === "peer-review" || id === "academic-service") return section.replace(/<ul>/g,'<ul class="cv-service-list">')
     .replace(/<\/strong>\. /g,'</strong>').replace(/<\/em> — /g,'</em>');
@@ -262,7 +254,7 @@ export function renderCvPortfolio(html: string, path: string) {
   for (const [id,section] of sectionMap) {
     if (!consumed.has(id)) addGroup([id],section.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/)?.[1] || id);
   }
-  const title = heading[0].replace('</section>', '<p class="cv-identity">'+(french?'Candidat au doctorat en linguistique':'Doctoral candidate in Linguistics')+'</p><p class="cv-affiliation">Université Laval</p>'+profileLinks(french)+'</section>');
+  const title = heading[0].replace('</section>', '<p class="cv-identity">'+(french?'Candidat au doctorat en linguistique':'Doctoral candidate in Linguistics')+'</p><p class="cv-affiliation">Université Laval</p></section>');
   const pdf = download[0].replace(/(<a\b[^>]*>)/,'$1<i class="bi bi-download" aria-hidden="true"></i>');
   const lead = body.slice(0,body.indexOf(heading[0]));
   const content = lead+'\n<div class="cv-masthead">'+title+'<div class="cv-pdf">'+pdf+'</div></div>\n'+

@@ -87,11 +87,13 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 **Gabriel Frazer-McKee**, Nicolas Gignac, & Linda Wong. (2024). [Vol. 1: Actes des JDL 2024](https://doi.org/10.70637/5p9znc31). *Actes des Journées de linguistique*, 1, [doi:10.70637/5p9znc31](https://doi.org/10.70637/5p9znc31).
 :::
 
-## Financement doctoral principal {#major-grants-and-awards}
+## Financement {#funding}
+
+### Financement doctoral principal {#major-grants-and-awards}
 
 - **Bourse de doctorat du CRSH**. Conseil de recherches en sciences humaines · 2023–2028 · 120 000 $ CA · No de subvention 752-2023-1374.
 
-## Bourses de mobilité obtenues sur concours {#competitive-travel-awards}
+### Bourses de mobilité obtenues sur concours {#competitive-travel-awards}
 
 - **Bourses de formation en recherche au Canada – Suppléments pour séjour de recherche**. Organisme subventionnaire : Conseil de recherches en sciences humaines du Canada · 2027 · 9 000 $ CA · No de subvention 701-2026-033.
 - **Bourse du Fonds général d’études supérieures du CRSH (2027)**. Organisme subventionnaire : Conseil de recherches en sciences humaines du Canada · 2027 · 1 500 $ CA.

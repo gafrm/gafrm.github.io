@@ -9,6 +9,7 @@ const headings = {
   "Working Papers": "Documents de travail",
   "Theses": "Mémoires et thèses",
   "Editorial Work": "Direction éditoriale",
+  "Funding": "Financement",
   "Major Doctoral Research Funding": "Financement doctoral principal",
   "Academic Awards and Honours": "Bourses et distinctions universitaires",
   "Competitive Travel Awards": "Bourses de mobilité obtenues sur concours",

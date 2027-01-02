@@ -87,11 +87,13 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 **Gabriel Frazer-McKee**, Nicolas Gignac, & Linda Wong. (2024). [Vol. 1: Actes des JDL 2024](https://doi.org/10.70637/5p9znc31). *Actes des Journées de linguistique*, 1, [doi:10.70637/5p9znc31](https://doi.org/10.70637/5p9znc31).
 :::
 
-## Major Doctoral Research Funding {#major-grants-and-awards}
+## Funding {#funding}
+
+### Major Doctoral Research Funding {#major-grants-and-awards}
 
 - **SSHRC Doctoral Fellowship**. Social Sciences and Humanities Research Council · 2023–2028 · CAD 120,000 · Grant no. 752-2023-1374.
 
-## Competitive Travel Awards
+### Competitive Travel Awards {#competitive-travel-awards}
 
 - **Canada Research Training Awards – Research Stay Supplements (CRTA-RSS)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 9,000 · Grant no. 701-2026-033.
 - **SSHRC General Fund for Graduate Studies Scholarship (2027)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 1,500.

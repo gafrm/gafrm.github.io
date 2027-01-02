@@ -1136,11 +1136,11 @@ function isTravelAward(funding) {
 function renderFundingSection(
   titleText,
   fundings,
-  { labelFunder = false, preserveYearOrder = false } = {}
+  { labelFunder = false, preserveYearOrder = false, headingLevel = 2 } = {}
 ) {
   if (fundings.length === 0) return "";
 
-  const output = [`## ${titleText}`, ""];
+  const output = [`${"#".repeat(headingLevel)} ${titleText}`, ""];
   const sorted = [...fundings].sort((a, b) => {
     if (a.year !== b.year) return (b.year || 0) - (a.year || 0);
     return preserveYearOrder ? 0 : a.title.localeCompare(b.title, "en", { sensitivity: "base" });
@@ -1177,9 +1177,12 @@ function renderCvFunding(fundings, honours = []) {
   const admissionAwards = fundings.filter(isAdmissionAward);
   const majorFunding = fundings.filter(funding => !isTravelAward(funding) && !isAdmissionAward(funding));
 
+  const funding = [
+    renderFundingSection("Major Doctoral Research Funding {#major-grants-and-awards}", majorFunding, { headingLevel: 3 }),
+    renderFundingSection("Competitive Travel Awards {#competitive-travel-awards}", travelAwards, { labelFunder: true, headingLevel: 3 }),
+  ].filter(Boolean).join("\n");
   return [
-    renderFundingSection("Major Doctoral Research Funding {#major-grants-and-awards}", majorFunding),
-    renderFundingSection("Competitive Travel Awards", travelAwards, { labelFunder: true }),
+    funding ? "## Funding {#funding}\n\n" + funding : "",
     renderFundingSection("Academic Awards and Honours {#academic-awards-and-honours}", [
       ...admissionAwards,
       ...honours.map(({title, institution, year}) => ({title, funder: institution, year})),

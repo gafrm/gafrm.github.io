@@ -8,7 +8,6 @@ from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import escape
 import os
-import json
 import re
 import tempfile
 
@@ -21,15 +20,11 @@ try:
     from reportlab.platypus import Paragraph
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    from reportlab.graphics.shapes import Drawing
-    from reportlab.graphics.svgpath import SvgPath
-    from reportlab.graphics import renderPDF
 except ImportError as exc:
     raise SystemExit("CV PDF dependencies missing. Run: python -m pip install -r scripts/cv-pdf-requirements.txt") from exc
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "scripts" / "cv-fonts"
-PROFILES = json.loads((ROOT / "_data" / "cv-profiles.json").read_text(encoding="utf-8"))["profiles"]
 for family, folder, stem in [("Lora", "lora", "Lora"), ("Plex", "ibm-plex-sans", "IBMPlexSans")]:
     for suffix, filename in [("", "400Regular"), ("-Bold", "700Bold"),
                              ("-Italic", "400Regular_Italic"), ("-BoldItalic", "700Bold_Italic")]:
@@ -54,9 +49,9 @@ LABELS = {
         "focus": "Research focus",
         "interests": ["Neology & lexical innovation", "Lexical diffusion", "Corpus linguistics",
                       "Lexicology & terminology", "Computational methods", "Evidence synthesis"],
-        "affiliation": "Affiliation", "contact": "Contact & profiles",
+        "affiliation": "Affiliation", "contact": "Contact",
         "website": "Academic website", "email": "Email",
-        "education": "Education", "major": "Major doctoral research funding", "honours": "Academic awards and honours",
+        "education": "Education", "funding": "Funding", "major": "Doctoral research funding", "honours": "Academic awards and honours",
         "articles": "Peer-reviewed journal articles", "teaching": "Teaching experience",
         "other": "Other publications & editorial work", "travel": "Competitive travel awards",
         "service": "Academic service & peer review", "continued": " (continued)",
@@ -66,9 +61,9 @@ LABELS = {
         "focus": "Axes de recherche",
         "interests": ["Néologie et innovation lexicale", "Diffusion lexicale", "Linguistique de corpus",
                       "Lexicologie et terminologie", "Méthodes computationnelles", "Synthèse des connaissances"],
-        "affiliation": "Affiliation", "contact": "Coordonnées et profils",
+        "affiliation": "Affiliation", "contact": "Coordonnées",
         "website": "Site Web universitaire", "email": "Courriel",
-        "education": "Formation", "major": "Financement doctoral principal", "honours": "Bourses et distinctions universitaires",
+        "education": "Formation", "funding": "Financement", "major": "Financement doctoral", "honours": "Bourses et distinctions universitaires",
         "articles": "Articles dans des revues avec comité de lecture", "teaching": "Expérience d’enseignement",
         "other": "Autres publications et direction éditoriale", "travel": "Bourses de mobilité obtenues sur concours",
         "service": "Services à la communauté et évaluation par les pairs", "continued": " (suite)",
@@ -173,32 +168,18 @@ class CV:
         mail = "mailto:gabriel.frazer.mckee@gmail.com"
         side("<b>" + link(l["email"], mail) + "</b>", 9.1, gap=2)
         side('<link href="' + mail + '" color="#07304A">gabriel.frazer.mckee<br/>@gmail.com</link>', 8.1, gap=7)
+        orcid = "https://orcid.org/0000-0002-0860-6192"
+        side("<b>" + link("ORCID", orcid) + "</b>", 9.1, gap=2)
+        side(link("0000-0002-0860-6192", orcid), 8.2, gap=0)
         def layout(draw):
             y = 646
             for t,font,size,lead,color,space in items:
                 if t is not None:
                     y = self.paragraph(t, xx, y, ww, font, size, lead, color, draw)
                 y -= space
-            # Five compact, clickable profile marks in one row.
-            width, spacing, icon = 19.2, 3, 13.2
-            if draw:
-                for i, profile in enumerate(PROFILES):
-                    bx = xx + i * (width + spacing)
-                    by = y - width
-                    c.setFillColor(HexColor("#FFFFFF"))
-                    c.setStrokeColor(LINE)
-                    c.setLineWidth(.65)
-                    c.roundRect(bx, by, width, width, 3.5, stroke=1, fill=1)
-                    drawing = Drawing(24, 24)
-                    drawing.add(SvgPath(profile["path"], fillColor=NAVY, strokeColor=None))
-                    c.saveState()
-                    c.translate(bx+(width-icon)/2, by+(width+icon)/2)
-                    c.scale(icon/24, -icon/24)
-                    renderPDF.draw(drawing, c, 0, 0)
-                    c.restoreState()
-                    c.linkURL(profile["url"], (bx, by, bx+width, by+width), relative=0, thickness=0)
-            return y - width - 5
-        bottom = min(200, layout(False)-20)
+            return y
+        bottom = layout(False)-17
+        self.sidebar_bottom = bottom
         if bottom < 55:
             raise ValueError("CV sidebar exceeds page")
         c.setFillColor(TINT)
@@ -329,24 +310,29 @@ class CV:
                 self.row(year,"<br/>".join(markup(p).replace("\n","") for p in ps),size=9.35,lead=11.8,gap=7)
             self.y -= 2
         major = self.sec("major-grants-and-awards")
-        if major is not None:
-            self.heading(l["major"])
-            for e in cls(major,"cv-award-structured"):
-                self.award(e)
-            self.y -= 3
+        travel = self.sec("competitive-travel-awards")
+        if major is not None or travel is not None:
+            self.heading(l["funding"])
+            if major is not None:
+                self.subheading(l["major"])
+                for e in cls(major,"cv-award-structured"):
+                    self.award(e)
+                self.y -= 3
+            if travel is not None:
+                self.subheading(l["travel"])
+                for e in cls(travel,"cv-award-structured"):
+                    self.award(e)
+                self.y -= 4
+        # Reclaim the full width below the fitted contact panel for subsequent sections.
+        if self.page == 1:
+            self.y = min(self.y, self.sidebar_bottom - 14)
+            self.x, self.w = 39, 534
         articles = self.sec("peer-reviewed-journal-articles")
         if articles is not None:
             self.heading(l["articles"])
             for e in cls(articles,"cv-pub-structured"):
                 self.publication(e)
             self.y -= 1
-        teaching = self.sec("teaching-experience")
-        if teaching is not None:
-            self.heading(l["teaching"])
-            for p in teaching.xpath("./p"):
-                self.y = self.paragraph(markup(p),self.x,self.y,self.w,"Plex",9.2,11.3,MUTED)-5
-            for e in cls(teaching,"cv-course-structured"):
-                self.row(txt(one(e,"cv-course-code")),"<b>"+escape(txt(one(e,"cv-course-title")))+"</b> · "+escape(txt(one(e,"cv-course-meta"))),size=9.3,lead=11.4,gap=4)
         print(self.lang, "first-page sections end:", self.page, round(self.y,1))
         groups = []
         publications = self.sec("publications")
@@ -354,11 +340,10 @@ class CV:
             groups = [g for g in publications.xpath("./section") if g.get("id")!="peer-reviewed-journal-articles"]
             # Least important publications always come last, including when new types are added.
             groups.sort(key=lambda g:g.get("id")=="editorials-in-student-journals")
-        travel = self.sec("competitive-travel-awards")
         honours = self.sec("academic-awards-and-honours")
         service = self.sec("academic-service")
         review = self.sec("peer-review")
-        if groups or travel is not None or honours is not None or service is not None or review is not None:
+        if groups or honours is not None or service is not None or review is not None or self.sec("teaching-experience") is not None:
             self.section = self.subsection = None
             self.new_page()
         if groups:
@@ -368,11 +353,15 @@ class CV:
                 for e in cls(g,"cv-pub-structured"):
                     self.publication(e)
                 self.y -= 2
-        if travel is not None:
-            self.heading(l["travel"])
-            for e in cls(travel,"cv-award-structured"):
-                self.award(e)
-            self.y -= 3
+        teaching = self.sec("teaching-experience")
+        if teaching is not None:
+            self.y -= 4
+            self.heading(l["teaching"])
+            for p in teaching.xpath("./p"):
+                self.y = self.paragraph(markup(p),self.x,self.y,self.w,"Plex",9.2,11.3,MUTED)-5
+            for e in cls(teaching,"cv-course-structured"):
+                self.row(txt(one(e,"cv-course-code")),"<b>"+escape(txt(one(e,"cv-course-title")))+"</b> · "+escape(txt(one(e,"cv-course-meta"))),size=9.3,lead=11.4,gap=4)
+            self.y -= 5
         if honours is not None:
             self.heading(l["honours"])
             for e in honours.xpath(".//li"):
