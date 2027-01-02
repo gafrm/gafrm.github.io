@@ -25,8 +25,10 @@ body.quarto-dark main.cv-portfolio { --cv-button-text: #111; }
 .cv-page .cv-portfolio .cv-pdf p { margin:0; }
 .cv-page .cv-portfolio .cv-pdf a.btn { display:inline-flex; gap:.55rem; align-items:center; padding:.8rem 1.15rem; min-height:46px; border-radius:.55rem !important; border:1px solid var(--cv-accent); background:var(--cv-accent); color:var(--cv-button-text); font-weight:700; line-height:1.35; white-space:normal; text-decoration:none; }
 .cv-page .cv-portfolio .cv-pdf a.btn:hover { opacity:.88; text-decoration:none; }
-.cv-page .cv-portfolio .cv-sync-note { color:var(--cv-muted); font-size:.94rem; line-height:1.65; max-width:52rem; margin:1.15rem 0 2.25rem; }
-.cv-page .cv-portfolio .cv-sync-note p { margin:0; }
+.cv-page .cv-portfolio .cv-sync-note { display:grid; grid-template-columns:max-content minmax(0,1fr); align-items:baseline; gap:.35rem 1.15rem; color:var(--cv-muted); font-size:.92rem; line-height:1.6; padding:.85rem 1.1rem; margin:1.2rem 0 2.25rem; background:var(--cv-tint); border:1px solid var(--cv-line); border-left:3px solid var(--cv-accent); border-radius:.35rem; }
+.cv-page .cv-portfolio .cv-sync-label { color:var(--cv-ink); font-size:.76rem; font-weight:700; letter-spacing:.11em; text-transform:uppercase; white-space:nowrap; }
+.cv-page .cv-portfolio .cv-sync-note p { margin:0; min-width:0; }
+.cv-page .cv-portfolio .cv-sync-note a { font-weight:700; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.18em; }
 .cv-page .cv-portfolio .cv-layout { display:grid; grid-template-columns:minmax(185px,.78fr) minmax(0,2.65fr); align-items:start; gap:clamp(1.75rem,4.5vw,3.25rem); }
 .cv-page .cv-portfolio .cv-contents { position:sticky; top:6.5rem; border-top:2px solid var(--cv-accent); padding-top:1rem; display:flex; flex-direction:column; gap:.25rem; }
 .cv-page .cv-portfolio .cv-contents-label { color:var(--cv-muted); text-transform:uppercase; font-size:.78rem; font-weight:700; letter-spacing:.13em; padding:0 .85rem .5rem; }
@@ -83,7 +85,7 @@ body.quarto-dark main.cv-portfolio { --cv-button-text: #111; }
 @media (max-width: 740px) {
   body.cv-page main.cv-portfolio { padding:2.65rem max(1.4rem,env(safe-area-inset-right)) 3.5rem max(1.4rem,env(safe-area-inset-left)); }
   .cv-page .cv-portfolio .cv-masthead { align-items:flex-start; flex-direction:column; gap:1.2rem; }
-  .cv-page .cv-portfolio .cv-sync-note { margin-bottom:1.65rem; }
+  .cv-page .cv-portfolio .cv-sync-note { grid-template-columns:minmax(0,1fr); gap:.35rem; margin-bottom:1.65rem; padding:.8rem .95rem; }
   .cv-page .cv-portfolio .cv-layout { grid-template-columns:minmax(0,1fr); gap:1.9rem; }
   .cv-page .cv-portfolio .cv-contents { position:static; flex-direction:row; flex-wrap:wrap; border-top:1px solid var(--cv-line); padding-top:1rem; gap:.45rem; }
   .cv-page .cv-portfolio .cv-contents-label { width:100%; padding:0 0 .4rem; }
@@ -223,7 +225,7 @@ export function renderCvPortfolio(html: string, path: string) {
   if (!heading || !intro) return html;
   const download = intro[1].match(/<p>\s*<a\b[^>]*href="[^"]*files\/cv(?:-fr)?\.pdf"[^>]*>[\s\S]*?<\/a>\s*<\/p>/);
   if (!download) return html;
-  const sync = intro[1].replace(download[0],"").trim().replace(/\bORCID\b/,'<strong>ORCID</strong>');
+  const sync = intro[1].replace(download[0],"").trim().replace(/\bORCID\b/,'<a href="https://orcid.org/0000-0002-0860-6192">ORCID</a>');
   const start = body.indexOf(intro[0])+intro[0].length;
   const rawSections = body.slice(start).trim();
   const sections = rawSections.split(/(?=<section id="[^"]+" class="level2">)/).filter(Boolean);
@@ -258,7 +260,7 @@ export function renderCvPortfolio(html: string, path: string) {
   const pdf = download[0].replace(/(<a\b[^>]*>)/,'$1<i class="bi bi-download" aria-hidden="true"></i>');
   const lead = body.slice(0,body.indexOf(heading[0]));
   const content = lead+'\n<div class="cv-masthead">'+title+'<div class="cv-pdf">'+pdf+'</div></div>\n'+
-    '<div class="cv-sync-note">'+sync+'</div>\n<div class="cv-layout"><nav class="cv-contents" aria-label="'+(french?'Rubriques du CV':'CV sections')+'"><div class="cv-contents-label">'+(french?'Sommaire':'Contents')+'</div>'+nav.join("\n")+'</nav>\n'+
+    '<aside class="cv-sync-note" aria-labelledby="cv-sync-label"><span class="cv-sync-label" id="cv-sync-label">'+(french?'Sources du CV':'CV sources')+'</span>'+sync+'</aside>\n<div class="cv-layout"><nav class="cv-contents" aria-label="'+(french?'Rubriques du CV':'CV sections')+'"><div class="cv-contents-label">'+(french?'Sommaire':'Contents')+'</div>'+nav.join("\n")+'</nav>\n'+
     '<div class="cv-panels">'+panels.join("\n")+'</div></div>\n';
   const opening = main[0].match(/^<main\b[^>]*>/)?.[0] || "";
   if (!opening.includes('class="')) return html;
