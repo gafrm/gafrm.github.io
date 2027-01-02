@@ -777,27 +777,27 @@
       ]
     },
     "posts/2026-06-19-Attending-GTallarico-talk/featured.png": {
-      "sha256": "2233797e3bd896ed9146dc816d87beb62c8770c4ae965937280750f6a0e98846",
+      "sha256": "535a4bd74e42933f251df26dbf757dff9f6200691b6e10be4b02878dd3542f26",
       "width": 1536,
       "height": 1024,
       "variants": [
         {
-          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/480-2233797e3bd8.webp",
+          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/480-535a4bd74e42.webp",
           "width": 480,
           "height": 320,
-          "bytes": 82342
+          "bytes": 59228
         },
         {
-          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/960-2233797e3bd8.webp",
+          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/960-535a4bd74e42.webp",
           "width": 960,
           "height": 640,
-          "bytes": 339676
+          "bytes": 235112
         },
         {
-          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/1440-2233797e3bd8.webp",
+          "path": "files/image-variants/2026-06-19-Attending-GTallarico-talk/1440-535a4bd74e42.webp",
           "width": 1440,
           "height": 960,
-          "bytes": 715192
+          "bytes": 486122
         }
       ]
     },
