@@ -19,7 +19,7 @@ twitter-card:
 :::
 
 ::: {.cv-intro}
-This web CV is synchronized with my ORCID record and supplemented with manually maintained teaching and service information.
+This web CV is synchronized with my ORCID record and supplemented with manually maintained teaching, service and honours information.
 
 [Download the PDF](files/cv.pdf){.btn .btn-primary .rounded}
 :::

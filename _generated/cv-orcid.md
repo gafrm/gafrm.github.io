@@ -87,10 +87,9 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 **Gabriel Frazer-McKee**, Nicolas Gignac, & Linda Wong. (2024). [Vol. 1: Actes des JDL 2024](https://doi.org/10.70637/5p9znc31). *Actes des Journées de linguistique*, 1, [doi:10.70637/5p9znc31](https://doi.org/10.70637/5p9znc31).
 :::
 
-## Major Grants and Awards
+## Major Doctoral Research Funding {#major-grants-and-awards}
 
 - **SSHRC Doctoral Fellowship**. Social Sciences and Humanities Research Council · 2023–2028 · CAD 120,000 · Grant no. 752-2023-1374.
-- **Pierre J. Durand Doctoral Admission Award**. Université Laval · 2020 · CAD 10,000.
 
 ## Competitive Travel Awards
 
@@ -98,6 +97,12 @@ Bruno Courbon & **Gabriel Frazer-McKee**. (2026). Représentations associées à
 - **SSHRC General Fund for Graduate Studies Scholarship (2027)**. Funder: Social Sciences and Humanities Research Council of Canada · 2027 · CAD 1,500.
 - **Research or Training Abroad Scholarship**. Funder: Université Laval · 2025 · CAD 1,000.
 - **SSHRC General Fund for Graduate Studies Scholarship (2025)**. Funder: Social Sciences and Humanities Research Council of Canada · 2025 · CAD 1,500.
+
+## Academic Awards and Honours {#academic-awards-and-honours}
+
+- **Certificate of Merit — Computer Science Internship**. Université Laval · 2022.
+- **Pierre J. Durand Doctoral Admission Award**. Université Laval · 2020 · CAD 10,000.
+- **Honour Roll — Master's Thesis**. Université Laval · 2020.
 
 ## Peer Review
 

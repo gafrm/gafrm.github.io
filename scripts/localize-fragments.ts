@@ -9,7 +9,8 @@ const headings = {
   "Working Papers": "Documents de travail",
   "Theses": "Mémoires et thèses",
   "Editorial Work": "Direction éditoriale",
-  "Major Grants and Awards": "Principales bourses et distinctions",
+  "Major Doctoral Research Funding": "Financement doctoral principal",
+  "Academic Awards and Honours": "Bourses et distinctions universitaires",
   "Competitive Travel Awards": "Bourses de mobilité obtenues sur concours",
   "Peer Review": "Évaluation par les pairs",
   "Academic Service": "Services à la communauté universitaire",
@@ -63,6 +64,14 @@ const labels = [
   [
     "Social Sciences and Humanities Research Council",
     "Conseil de recherches en sciences humaines"
+  ],
+  [
+    "Certificate of Merit — Computer Science Internship",
+    "Certificat de mérite — stage en informatique"
+  ],
+  [
+    "Honour Roll — Master's Thesis",
+    "Tableau d’honneur — mémoire de maîtrise"
   ],
   [
     "Pierre J. Durand Doctoral Admission Award",
@@ -144,7 +153,12 @@ function localizeCv(value) {
       return line.replace("*Unpublished*", "*Non publié*");
     }
     const heading = line.match(/^(#{2,3} )(.+)$/);
-    if (heading) return heading[1] + (headings[heading[2]] || heading[2]);
+    if (heading) {
+      const [, label, anchor = ""] = heading[2].match(/^(.*?)( \{#[^}]+\})?$/);
+      // Keep CV section IDs aligned between languages for portfolio navigation and PDF generation.
+      const stableAnchor = anchor || (headings[label] ? " {#" + label.toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-|-$/g, "") + "}" : "");
+      return heading[1] + (headings[label] || label) + stableAnchor;
+    }
     // Preserve URLs even if a future record has an English label in its link path.
     const urls = [];
     line = line.replace(/https?:\/\/[^\s)]+/g, url => "@@URL" + (urls.push(url)-1) + "@@");

@@ -113,5 +113,17 @@
         "A2017"
       ]
     }
+  ],
+  "honours": [
+    {
+      "title": "Certificate of Merit — Computer Science Internship",
+      "institution": "Université Laval",
+      "year": 2022
+    },
+    {
+      "title": "Honour Roll — Master's Thesis",
+      "institution": "Université Laval",
+      "year": 2020
+    }
   ]
 }

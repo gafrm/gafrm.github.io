@@ -8,6 +8,7 @@ from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import escape
 import os
+import json
 import re
 import tempfile
 
@@ -20,11 +21,15 @@ try:
     from reportlab.platypus import Paragraph
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.graphics.shapes import Drawing
+    from reportlab.graphics.svgpath import SvgPath
+    from reportlab.graphics import renderPDF
 except ImportError as exc:
     raise SystemExit("CV PDF dependencies missing. Run: python -m pip install -r scripts/cv-pdf-requirements.txt") from exc
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "scripts" / "cv-fonts"
+PROFILES = json.loads((ROOT / "_data" / "cv-profiles.json").read_text(encoding="utf-8"))["profiles"]
 for family, folder, stem in [("Lora", "lora", "Lora"), ("Plex", "ibm-plex-sans", "IBMPlexSans")]:
     for suffix, filename in [("", "400Regular"), ("-Bold", "700Bold"),
                              ("-Italic", "400Regular_Italic"), ("-BoldItalic", "700Bold_Italic")]:
@@ -51,7 +56,7 @@ LABELS = {
                       "Lexicology & terminology", "Computational methods", "Evidence synthesis"],
         "affiliation": "Affiliation", "contact": "Contact & profiles",
         "website": "Academic website", "email": "Email",
-        "education": "Education", "major": "Major grants & awards",
+        "education": "Education", "major": "Major doctoral research funding", "honours": "Academic awards and honours",
         "articles": "Peer-reviewed journal articles", "teaching": "Teaching experience",
         "other": "Other publications & editorial work", "travel": "Competitive travel awards",
         "service": "Academic service & peer review", "continued": " (continued)",
@@ -63,7 +68,7 @@ LABELS = {
                       "Lexicologie et terminologie", "Méthodes computationnelles", "Synthèse des connaissances"],
         "affiliation": "Affiliation", "contact": "Coordonnées et profils",
         "website": "Site Web universitaire", "email": "Courriel",
-        "education": "Formation", "major": "Principales bourses et distinctions",
+        "education": "Formation", "major": "Financement doctoral principal", "honours": "Bourses et distinctions universitaires",
         "articles": "Articles dans des revues avec comité de lecture", "teaching": "Expérience d’enseignement",
         "other": "Autres publications et direction éditoriale", "travel": "Bourses de mobilité obtenues sur concours",
         "service": "Services à la communauté et évaluation par les pairs", "continued": " (suite)",
@@ -168,23 +173,31 @@ class CV:
         mail = "mailto:gabriel.frazer.mckee@gmail.com"
         side("<b>" + link(l["email"], mail) + "</b>", 9.1, gap=2)
         side('<link href="' + mail + '" color="#07304A">gabriel.frazer.mckee<br/>@gmail.com</link>', 8.1, gap=7)
-        orcid = "https://orcid.org/0000-0002-0860-6192"
-        side("<b>" + link("ORCID", orcid) + "</b>", 9.1, gap=2)
-        side(link("0000-0002-0860-6192", orcid), 8.2, gap=7)
-        for name,url in [
-            ("Google Scholar","https://scholar.google.com/citations?user=MWAQth4AAAAJ"),
-            ("GitHub","https://github.com/gafrm"),
-            ("LinkedIn","https://www.linkedin.com/in/gabriel-frazer-mckee-401586220"),
-            ("ResearchGate","https://www.researchgate.net/profile/Gabriel-Frazer-McKee"),
-        ]:
-            side("<b>" + link(name,url) + "</b>",9.1,gap=5)
         def layout(draw):
             y = 646
             for t,font,size,lead,color,space in items:
                 if t is not None:
                     y = self.paragraph(t, xx, y, ww, font, size, lead, color, draw)
                 y -= space
-            return y
+            # Five compact, clickable profile marks in one row.
+            width, spacing, icon = 19.2, 3, 13.2
+            if draw:
+                for i, profile in enumerate(PROFILES):
+                    bx = xx + i * (width + spacing)
+                    by = y - width
+                    c.setFillColor(HexColor("#FFFFFF"))
+                    c.setStrokeColor(LINE)
+                    c.setLineWidth(.65)
+                    c.roundRect(bx, by, width, width, 3.5, stroke=1, fill=1)
+                    drawing = Drawing(24, 24)
+                    drawing.add(SvgPath(profile["path"], fillColor=NAVY, strokeColor=None))
+                    c.saveState()
+                    c.translate(bx+(width-icon)/2, by+(width+icon)/2)
+                    c.scale(icon/24, -icon/24)
+                    renderPDF.draw(drawing, c, 0, 0)
+                    c.restoreState()
+                    c.linkURL(profile["url"], (bx, by, bx+width, by+width), relative=0, thickness=0)
+            return y - width - 5
         bottom = min(200, layout(False)-20)
         if bottom < 55:
             raise ValueError("CV sidebar exceeds page")
@@ -236,7 +249,7 @@ class CV:
         self.y = end-12.6
 
     def draw_subheading(self, label):
-        self.y = self.paragraph(escape(label),self.x,self.y,self.w,"Plex-Bold",9.4,11.6,NAVY)-4
+        self.y = self.paragraph(escape(label),self.x,self.y,self.w,"Plex-Bold",9.4,11.6,NAVY)-(2 if self.page>1 else 4)
 
     def heading(self, label):
         self.section, self.subsection = label, None
@@ -272,6 +285,7 @@ class CV:
         detail = txt(one(e,"cv-award-detail"))
         amount = txt(one(e,"cv-award-amount"))
         funder,year = detail.rsplit(" · ",1)
+        funder = re.sub(r"^(?:Funder:|Organisme subventionnaire :)\s*", "", funder)
         grant = cls(e,"cv-grant-number")
         right = "<b>" + escape(txt(one(e,"cv-award-title"))) + "</b><br/>" + escape(funder)
         if grant:
@@ -285,7 +299,7 @@ class CV:
                 self.c.setFont("Plex-Bold",9.15)
                 self.c.setFillColor(RUST)
                 self.c.drawRightString(x+w,y-9.0,amount)
-            return min(a,b)-6
+            return min(a,b)-(4 if self.page>1 else 6)
         self.fit(layout)
 
     def publication(self, e):
@@ -300,7 +314,7 @@ class CV:
             x,y,w = self.x,self.y,self.w
             a = self.paragraph(escape(year),x,y,57,"Plex-Bold",8.3,10.8,RUST,draw)
             b = self.paragraph(right,x+61,y,w-61,"Lora",8.85 if w==385 else 9.0,11.45,INK,draw)
-            return min(a,b)-6
+            return min(a,b)-(4 if self.page>1 else 6)
         self.fit(layout)
 
     def generate(self):
@@ -341,9 +355,10 @@ class CV:
             # Least important publications always come last, including when new types are added.
             groups.sort(key=lambda g:g.get("id")=="editorials-in-student-journals")
         travel = self.sec("competitive-travel-awards")
+        honours = self.sec("academic-awards-and-honours")
         service = self.sec("academic-service")
         review = self.sec("peer-review")
-        if groups or travel is not None or service is not None or review is not None:
+        if groups or travel is not None or honours is not None or service is not None or review is not None:
             self.section = self.subsection = None
             self.new_page()
         if groups:
@@ -352,12 +367,23 @@ class CV:
                 self.subheading(txt(g.xpath("./h3")[0]))
                 for e in cls(g,"cv-pub-structured"):
                     self.publication(e)
-                self.y -= 5
+                self.y -= 2
         if travel is not None:
             self.heading(l["travel"])
             for e in cls(travel,"cv-award-structured"):
                 self.award(e)
-            self.y -= 5
+            self.y -= 3
+        if honours is not None:
+            self.heading(l["honours"])
+            for e in honours.xpath(".//li"):
+                strong = e.xpath("./strong")[0]
+                details = (strong.tail or "").strip().rstrip(".").split(" · ")
+                institution, year, *amount = details
+                right = "<b>" + escape(txt(strong)) + "</b> · " + escape(institution)
+                if amount:
+                    right += " · " + escape(" · ".join(amount))
+                self.row(year, right, size=9.3, lead=11.2, gap=4)
+            self.y -= 4
         if service is not None or review is not None:
             self.heading(l["service"])
         if service is not None:

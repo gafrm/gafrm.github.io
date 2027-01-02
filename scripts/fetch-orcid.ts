@@ -483,7 +483,7 @@ async function loadOverrides() {
 
 async function loadCvManualData() {
   if (!await fileExists(CV_MANUAL_FILE)) {
-    return { education: [], courses: [], courseTerms: {}, publicationVersions: [] };
+    return { education: [], courses: [], courseTerms: {}, publicationVersions: [], honours: [] };
   }
 
   const raw = await Deno.readTextFile(CV_MANUAL_FILE);
@@ -494,6 +494,7 @@ async function loadCvManualData() {
     courses: Array.isArray(parsed?.courses) ? parsed.courses : [],
     courseTerms: parsed?.courseTerms ?? {},
     publicationVersions: Array.isArray(parsed?.publicationVersions) ? parsed.publicationVersions : [],
+    honours: Array.isArray(parsed?.honours) ? parsed.honours : [],
   };
 }
 
@@ -1135,14 +1136,14 @@ function isTravelAward(funding) {
 function renderFundingSection(
   titleText,
   fundings,
-  { labelFunder = false } = {}
+  { labelFunder = false, preserveYearOrder = false } = {}
 ) {
   if (fundings.length === 0) return "";
 
   const output = [`## ${titleText}`, ""];
   const sorted = [...fundings].sort((a, b) => {
     if (a.year !== b.year) return (b.year || 0) - (a.year || 0);
-    return a.title.localeCompare(b.title, "en", { sensitivity: "base" });
+    return preserveYearOrder ? 0 : a.title.localeCompare(b.title, "en", { sensitivity: "base" });
   });
 
   for (const funding of sorted) {
@@ -1155,7 +1156,7 @@ function renderFundingSection(
 
     const details = [
       funderText,
-      formatYearRange(funding.startDate, funding.endDate),
+      formatYearRange(funding.startDate, funding.endDate) || String(funding.year || ""),
       funding.amount,
       ...(funding.grantNumbers ?? []).map((number) => `Grant no. ${markdownEscape(number)}`),
     ].filter(Boolean);
@@ -1167,19 +1168,22 @@ function renderFundingSection(
   return output.join("\n");
 }
 
-function renderCvFunding(fundings) {
-  if (fundings.length === 0) return "";
+function isAdmissionAward(funding) {
+  return normalizeName(funding?.title).includes("doctoral admission award");
+}
 
+function renderCvFunding(fundings, honours = []) {
   const travelAwards = fundings.filter(isTravelAward);
-  const majorFunding = fundings.filter((funding) => !isTravelAward(funding));
+  const admissionAwards = fundings.filter(isAdmissionAward);
+  const majorFunding = fundings.filter(funding => !isTravelAward(funding) && !isAdmissionAward(funding));
 
   return [
-    renderFundingSection("Major Grants and Awards", majorFunding),
-    renderFundingSection(
-      "Competitive Travel Awards",
-      travelAwards,
-      { labelFunder: true }
-    ),
+    renderFundingSection("Major Doctoral Research Funding {#major-grants-and-awards}", majorFunding),
+    renderFundingSection("Competitive Travel Awards", travelAwards, { labelFunder: true }),
+    renderFundingSection("Academic Awards and Honours {#academic-awards-and-honours}", [
+      ...admissionAwards,
+      ...honours.map(({title, institution, year}) => ({title, funder: institution, year})),
+    ], { preserveYearOrder: true }),
   ].filter(Boolean).join("\n");
 }
 
@@ -1444,7 +1448,7 @@ function renderCvFragment(manualCv, works, fundings, peerReviews, services, empl
   const sections = [
     renderCvEducation(manualCv.education),
     renderCvPublications(works, manualCv.publicationVersions),
-    renderCvFunding(fundings),
+    renderCvFunding(fundings, manualCv.honours),
     renderCvPeerReviews(peerReviews),
     renderCvServices(services),
     // Teaching is intentionally last because it is less central than
