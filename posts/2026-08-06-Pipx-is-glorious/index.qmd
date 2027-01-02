@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-08-06"
 categories: [python, research-tools, reproducibility, technical]
 image: "featured.png"
+image-alt: "Python tools hang neatly above a desk with a pipx notebook and a coffee mug marked with a terminal prompt."
 ##draft: true
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

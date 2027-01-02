@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-08-07"
 categories: [corpus-linguistics, copyright, text-and-data-mining, research, open-science]
 image: "featured.png"
+image-alt: "A researcher navigates a maze of archive shelves and barriers marked copyright, licence and permission."
 ##draft: true
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

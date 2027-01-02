@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2025-08-25
 categories: [Journées de linguistique, Conference proceedings, Editorial work, Academic service]
 image: "featured.png"
+image-alt: "An illustrated volume of the 2024 Journées de linguistique proceedings lies beside a pen and glasses."
 ---
 
 The publication of the 2024 *Journées de linguistique* conference proceedings is now complete.

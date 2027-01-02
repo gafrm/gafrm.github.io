@@ -1,84 +1,68 @@
-# Quarto Academic Website Template
+# Gabriel Frazer-McKee — academic website
 
-Welcome! This is a simple and customizable template for building your own academic website using [Quarto](https://quarto.org/). You can easily fork, edit, and publish your site with just a few steps.
+The source code for [Gabriel Frazer-McKee's bilingual academic website](https://www.gabriel-frazer-mckee.com/). The site presents research on neology and lexical diffusion, research projects, publications, teaching, an academic CV, and an English-language blog.
 
-## 🚀 Quick Start
+- [English homepage](https://www.gabriel-frazer-mckee.com/)
+- [Accueil en français](https://www.gabriel-frazer-mckee.com/fr/)
+- [Blog](https://www.gabriel-frazer-mckee.com/posts.html)
+- [ORCID](https://orcid.org/0000-0002-0860-6192)
 
-1. **Star** this repository to bookmark it for future reference.  
-1. **Fork** this repository and rename it to `YourGitHubUserName.github.io`.  
-1. **Test to publish** your site using [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-from-a-branch) (make sure [configuring](https://quarto.org/docs/publishing/images/gh-pages-docs-dir.png) your GitHub repository to publish from the `docs` directory, not the `root` folder). 
-1. **Check** if your website works or not. If successful, you should see exactly the same website as [this one](https://drganghe.github.io/quarto-academic-website-template/) using your own Github Pages url:
-   - `https://YourGitHubUserName.github.io` if your repository name is `YourGitHubUserName.github.io`
-   - `https://YourGitHubUserName.github.io/RepositoryName` for other `RepositoryName`
-   - Errors:
-      - If [404](/files/images/Error1.png), it is likely you haven't set up GitHub Pages
-      - If it shows the [README](/files/images/Error2.png) file, it is likely you've published from the `root` folder, not the `docs` directory
+## Repository structure
 
-If you achieve this milestone, congratulations! You are now ready to start updating your website:
+| Path | Purpose |
+| --- | --- |
+| Root `.qmd` files | English academic pages |
+| `fr/` | French counterparts of the academic pages |
+| `posts/` | English-language blog posts and their source illustrations |
+| `_quarto.yml`, stylesheets and `files/includes/` | Site configuration, visual theme and shared components |
+| `_data/` | Publication metadata overrides and manually maintained CV information |
+| `_generated/` | Generated publication and CV fragments |
+| `scripts/` | ORCID synchronization, localization, image optimization and PDF generation |
+| `files/image-variants/` | Responsive WebP derivatives and their manifest |
+| `docs/` | Rendered website served by GitHub Pages |
 
-1. **Update** the `_quarto.yml` file to configure your site’s basic settings.  
-1. **Add or edit content** in the following files and folders:
-   - `/posts/` – posts about publications, news, events  
-   - `teaching.qmd` – teaching information  
-   - `projects.yml` – research or other projects  
-   - `people.qmd` and `/people/` – team or collaborators  
-   - `/files/` - profiles, images, pdfs, and includes 
-1. [**Render and preview**](https://quarto.org/docs/websites/#website-preview) your site locally.  
-1. **`Commit` to publish** your updates.
-1. **Refine and polish** your content and design as needed.  
-1. ✅ Enjoy your new website!
-1. **Link** your website on your official pages to let Google and AI bots include in their search results.
+## Local development and publication
 
-
-## Automatically Generate a Neat Publication List
-
-1. **Prepare your publication source file**:
-   - Recommended: maintain `publications.xlsx` (already supported by this template, you can convert a bib file to Excel using online tools).
-2. **Fill `publications.xlsx` using the expected column names**:
-   - `Section`, `Authors`, `Year`, `Date`, `Title`, `Paper Link`, `Journal`, `Volume`, `Issue`, `Pages`, `DOI`
-   - Optional links/metadata: `PDF`, `Preprint`, `ShareIt`, `Supplemental Information`, `GitHub`, `Code`, `Data`
-   - Optional flags/info: `Highly Cited`, `Hot Paper`, `Awards`, `Media Coverage`, `Invited Presentation`, `Categories`
-3. **Install Python dependency** (one-time):
-   - `pip install openpyxl`
-   - Optional validation support: `pip install pyyaml`
-4. **Convert Excel to YAML**:
-   - `python xlsx_to_yml.py`
-   - Or with custom files: `python xlsx_to_yml.py input.xlsx output.yml`
-   - Force conversion: `python xlsx_to_yml.py --force`
-5. **Render your site**:
-   - `quarto render`
-   - The project is already configured with `pre-render: python xlsx_to_yml.py` in `_quarto.yml`, so conversion will run automatically before rendering if there is any update in `publications.xlsx`.
-6. **Check publication page output**:
-   - Main auto-generated page: `pub-listing.qmd`
-   - Listing template: `pub-listing.ejs`
-   - Styling: `pub-listing.css`
-   - Filter: The `remove-stray-divfence.lua` filter is added to remove excessive ::: in html after rendering.
-7. **Categorize records correctly**:
-   - Use `Section` as either `Selected Work` or `Peer-reviewed Journal Paper` to place entries into corresponding sections. You can add other Section as needed.
-   - Use `Categories` with separators like `,`, `;`, or `|` for listing filters.
-8. **Publish changes**:
-   - Enjoy your neat automatically generated publication list. You can customize style and template if you need to add new links and flags.
-
-
-## 🛠 Requirements
-
-- Install [Quarto](https://quarto.org/docs/get-started/)
-- Learn the basics from the [official Quarto documentation](https://quarto.org/docs/websites/)
-
-## 📚 More Examples & Tips
-
-- [Quarto Academic Site Examples and Tips](https://drganghe.github.io/quarto-academic-site-examples.html)
-## English and French pages
-
-The existing English pages remain at the site root; their French counterparts are in `fr/`, using the same filenames and shared styles. Edit both source files when updating an academic page. The blog remains in English, and both homepages list the same latest posts. The `scripts/localize-fragments.ts` pre-render script generates French publication and CV fragments from the English ORCID cache (bibliographic and official course titles are kept in their original language; extend the label dictionary for new awards/roles as needed). `scripts/localize-site.ts` runs after Quarto renders and supplies localized navigation, page-specific EN/FR links and reciprocal hreflang metadata. Run `quarto render` at the root before publishing; the output remains in `docs/`.
- 
-### Downloadable CVs
-
-Both language versions of the PDF CV share the typesetting template in `scripts/generate-cv-pdfs.py` and use the rendered English and French CV pages as their source. Publication titles and course names retain their original language. Student-journal editorials appear last among publications. Install the Python dependencies once:
+Install [Quarto](https://quarto.org/docs/get-started/) and Python, then install the PDF-generation dependencies:
 
 ```sh
 python -m pip install -r scripts/cv-pdf-requirements.txt
+quarto preview
+```
+
+ImageMagick 7 (`magick`) is optional but recommended for generating responsive WebP copies. The original PNGs remain available as fallbacks.
+
+Before publishing, render the full site from the repository root:
+
+```sh
 quarto render
 ```
 
-The post-render hook generates `files/cv.pdf` and `files/cv-fr.pdf`, copies them to `docs/files/`, and updates both from the same content used on the website. The bundled Lora and IBM Plex Sans fonts are distributed under the included SIL Open Font License. The old standalone LaTeX CV source has been retired; do not edit the PDFs by hand. To rebuild only the PDFs from existing rendered pages, run `python scripts/generate-cv-pdfs.py` from the project root.
+Commit the source changes and the corresponding rendered files in `docs/`. GitHub Pages serves the `docs/` directory from the `main` branch using the configured custom domain.
+
+## Content and bilingual pages
+
+Edit the English and French source files together when updating an academic page. The blog remains in English, and both homepages link to the same recent posts. Each illustrated post has a `featured.png` and a descriptive `image-alt` field in its YAML front matter.
+
+The post-render hook supplies localized navigation, reciprocal language links, canonical URLs, structured data and the sitemap.
+
+## Publications and curriculum vitae
+
+The publication list and web CV are generated from the public ORCID record, supplemented by DOI metadata and manual information. For corrections or missing metadata, use `_data/publication-overrides.json`; for manually maintained CV entries, use `_data/cv-manual.json`. Do not hand-edit generated fragments.
+
+- `scripts/fetch-orcid.ts` refreshes the English fragments. An optional `ORCID_ACCESS_TOKEN` environment variable can provide fuller contributor records; never commit access tokens.
+- `scripts/localize-fragments.ts` produces French fragments from the same source data.
+- `scripts/optimize-images.ts` generates responsive image derivatives and their manifest.
+- `scripts/localize-site.ts` finalizes the rendered site and its bilingual metadata.
+
+The English and French PDF CVs share the same font-bundled template in `scripts/generate-cv-pdfs.py`. The post-render hook generates `files/cv.pdf` and `files/cv-fr.pdf`, copies them into `docs/files/`, and keeps publication and course titles in their original language. Student-journal editorials appear last among publications in the PDFs. To rebuild only the PDFs from existing rendered CV pages, run:
+
+```sh
+python scripts/generate-cv-pdfs.py
+```
+
+Do not edit the generated PDFs by hand. The bundled Lora and IBM Plex Sans fonts are distributed under the included SIL Open Font License.
+
+## Credits
+
+This site uses [Quarto](https://quarto.org/) and was originally adapted from the [Quarto Academic Website Template](https://github.com/drganghe/quarto-academic-website-template).

@@ -5,6 +5,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-08-05"
 categories: [phd, postdoc, fellowships, academic-careers]
 image: "featured.png"
+image-alt: "A researcher studies an airport departure board listing academic tasks and a postdoctoral fellowship."
 ##draft: true
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

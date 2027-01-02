@@ -5,6 +5,7 @@ author: "Gabriel Frazer-McKee"
 date: 2025-06-15
 categories: [Neology, training, ENEOLI]
 image: "featured.png"
+image-alt: "An engraved map of Lisbon and its surrounding area."
 #draft: true
 ---
 

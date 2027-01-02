@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2025-02-11"
 categories: [PhD, Teaching]
 image: "featured.png"
+image-alt: "A university corridor with signs pointing toward classrooms, the library and faculty offices."
 #draft: true
 ---
 

@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-12-31"
 categories: [phd, parental-leave, fatherhood, academic-life]
 image: "featured.png"
+image-alt: "A small child stands on tiptoe on a wooden chair, reaching toward a wall clock."
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
 

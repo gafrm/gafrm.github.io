@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2026-06-16
 categories: [Conferences, PhD, Scoping review]
 image: "featured.png"
+image-alt: "Two people shake hands at an academic conference, with other presenters and attendees in the background."
 ---
 
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research. This particular activity was formally cleared by Université Laval's BBAF*

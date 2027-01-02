@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2025-05-20
 categories: [Journées de linguistique, Academic service, Video production]
 image: "featured.png"
+image-alt: "Video cameras record a speaker presenting research to a conference audience."
 ---
 
 Organizing a conference involves considerably more than selecting abstracts and preparing a schedule. For the 2025 *Journées de linguistique*, I also took responsibility for filming six of the presentations and producing the finished videos. This year, I approached the task with something closer to a small professional production set-up than the usual camera-at-the-back-of-the-room arrangement.

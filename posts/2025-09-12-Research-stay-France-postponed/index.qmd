@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2025-09-12
 categories: [Personal, Family, France, PhD]
 image: "featured.png"
+image-alt: "A sleeping infant holds an adult finger."
 ---
 
 I had planned to return to France in January 2026 to continue my doctoral work at the Université Grenoble Alpes with Olivier Kraif, my co-research supervisor. Instead, that return will have to wait.

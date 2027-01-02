@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-06-11"
 categories: [peer review]
 image: "featured.png"
+image-alt: "A manuscript covered with handwritten review comments, corrections and a prominent red No."
 #draft: true
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

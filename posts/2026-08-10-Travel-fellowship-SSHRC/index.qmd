@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-08-10"
 categories: [phd, funding, research-stay, sshrc]
 image: "featured.png"
+image-alt: "An illustrated Canadian $9,000 banknote and a ticket to Grenoble, France, held above travel documents."
 ##draft: true
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

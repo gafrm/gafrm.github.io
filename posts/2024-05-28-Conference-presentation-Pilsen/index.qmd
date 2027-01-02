@@ -6,6 +6,7 @@ author: "Event"
 date: "2024-05-26"
 categories: [event, presentation]
 image: "featured.png"
+image-alt: "An engraved map of western Czechia showing Plzeň and Prague."
 format:
   html:
     css: newspaper.css

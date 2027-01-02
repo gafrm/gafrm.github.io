@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2023-05-05
 categories: [PhD, Supervision, Collaboration]
 image: "featured.png"
+image-alt: "A researcher waits in a university corridor outside an office labelled O. Kraif, beside a numbered queue display."
 ---
 
 The search for a co-supervisor has reached a promising conclusion: **Olivier Kraif has agreed to co-supervise my PhD**.

@@ -7,6 +7,7 @@ author: "Gabriel Frazer-McKee"
 date: "2024-05-14"
 categories: [teaching, lexicology, academic life]
 image: "featured.png"
+image-alt: "An instructor explains linguistic tree diagrams on a whiteboard to a classroom of students."
 ---
 
 This semester, I taught **FRN-1110 – Lexicologie** for the first time.

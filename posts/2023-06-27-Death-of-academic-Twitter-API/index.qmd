@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2023-06-23
 categories: [Research, PhD, Corpus linguistics]
 image: "featured.png"
+image-alt: "A laptop displays a blue Twitter bird with a crossed-out eye."
 ---
 
 A few weeks ago, I learned that I had received a doctoral fellowship from the Social Sciences and Humanities Research Council of Canada. It is an extraordinary opportunity: four years of funding to pursue my research on the diffusion of officially recommended French terminology.

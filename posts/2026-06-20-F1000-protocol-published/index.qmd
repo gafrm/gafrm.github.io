@@ -5,6 +5,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-06-20"
 categories: [phd, publication, scoping-review, neology]
 image: "featured.png"
+image-alt: "A trail of stepping stones begins with a large stone engraved Protocol #1 and F1000Research."
 ##draft: true
 ---
 

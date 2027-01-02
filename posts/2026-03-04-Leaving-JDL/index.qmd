@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-03-05"
 categories: [JDL, Actes JDL, academic service, graduate studies, collective work, academic life]
 image: "featured.png"
+image-alt: "A researcher with a notebook sits in the back seat of a car while another person drives."
 ##draft: true
 ---
 

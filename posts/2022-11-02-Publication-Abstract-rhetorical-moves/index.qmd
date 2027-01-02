@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2022-11-02"
 categories: [Publications, Academic writing, Corpus linguistics]
 image: "featured.png"
+image-alt: "An annotated conference abstract template and a checklist illustrate the components of a research abstract."
 #css: /custom.css
 #draft: true
 ---

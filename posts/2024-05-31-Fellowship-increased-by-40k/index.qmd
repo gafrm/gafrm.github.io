@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2024-05-31
 categories: [Funding, PhD, SSHRC]
 image: "featured.png"
+image-alt: "A calculator displays 80,000 + 40,000 = 120,000 beside a doctoral fellowship letter."
 ---
 When I received a SSHRC doctoral fellowship last year, the award was already transformative. It gave me several years of stable funding and made it possible to concentrate much more fully on my doctoral research.
 

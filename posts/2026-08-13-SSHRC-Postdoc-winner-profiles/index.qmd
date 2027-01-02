@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-08-13"
 categories: [postdoc, sshrc, funding, academic-career]
 image: "featured.png"
+image-alt: "A faceless academic statue wearing a laurel wreath and a sash marked POSTDOC stands above a stack of books."
 ##draft: true
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

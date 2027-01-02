@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-05-17"
 categories: [academic life, funding, editorial work, unsuccesful application]
 image: "featured.png"
+image-alt: "A researcher stands on a railway platform as a train marked Shortlist moves away."
 ---
 
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*

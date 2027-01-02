@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2023-05-12"
 categories: [research, funding, neology]
 image: "featured.png"
+image-alt: "Several hands connect locations on a map of Europe, representing a collaborative research network."
 ---
 
 The European Network on Lexical Innovation (ENEOLI) has been approved as **COST Action CA22126**. I am very pleased to be part of this new international network devoted to the study of neology: how new words and meanings emerge, circulate, and become established across languages and communities.

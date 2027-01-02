@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2025-08-12"
 categories: [news, research, funding]
 image: "featured.png"
+image-alt: "Wildflowers in the foreground overlook rooftops and distant snow-capped mountains."
 ---
 *Originally written as a letter of thanks to the anonymous donor whose support made this short research stay possible.*
 

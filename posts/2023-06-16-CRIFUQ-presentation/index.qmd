@@ -7,6 +7,7 @@ author: "Gabriel Frazer-McKee"
 date: "2023-06-15"
 categories: [conference, PhD, neology]
 image: "featured.png"
+image-alt: "A researcher presents a graph comparing the diffusion of égoportrait and selfie to an academic audience."
 ---
 
 Today, I presented a preliminary version of my doctoral project at the [fifth edition of the CRIFUQ Student Day](https://www.usherbrooke.ca/crifuq/recherche/activites/journees-etudiantes), held at Université Laval.

@@ -6,6 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: 2026-06-17
 categories: [Journées de linguistique, Publications, Editorial work, Conferences]
 image: "featured.png"
+image-alt: "An illustrated volume of the 2025 Journées de linguistique proceedings lies on a desk."
 ---
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
 

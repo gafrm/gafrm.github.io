@@ -44,7 +44,7 @@ twitter-card:
 [{{< fa brands researchgate >}}](https://www.researchgate.net/profile/Gabriel-Frazer-Mckee)
 [{{< fa brands linkedin-in >}}](https://www.linkedin.com/in/gabriel-frazer-mckee-401586220/)
 [{{< fa solid graduation-cap >}}](https://scholar.google.com/citations?hl=en&user=MWAQth4AAAAJ)
-[{{< fa solid envelope >}}](mailto:gabriel.frazer.mckee@gmail.com)
+[{{< fa solid envelope >}}](mailto:gabriel-frazer-mckee.1@ulaval.ca)
 :::
 
 <p class="hero-intro">Je m’intéresse à la diffusion des innovations lexicales et aux facteurs qui favorisent ou freinent leur implantation dans l’usage. Mes recherches doctorales combinent l’analyse de corpus de grande taille, des méthodes computationnelles et la synthèse systématique des connaissances, en portant une attention particulière au Québec et à la France.</p>

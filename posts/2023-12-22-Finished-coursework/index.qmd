@@ -7,6 +7,7 @@ author: "Gabriel Frazer-McKee"
 date: "2023-12-22"
 categories: [PhD, milestone, methods, natural language processing]
 image: "featured.png"
+image-alt: "A student carrying a backpack walks up a broad staircase inside a university building."
 ---
 
 With the end of this semester, I have completed the coursework required for my doctorate.

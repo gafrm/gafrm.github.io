@@ -1,8 +1,8 @@
 project:
   type: website
   output-dir: docs
-  pre-render:  # This can be deleted if you are using the manually curated list of publications in publications.qmd
-    - scripts/fetch-orcid.ts  # Automatically generate publications.yml from ORCID publications
+  pre-render:
+    - scripts/fetch-orcid.ts  # Refresh publication and CV fragments from ORCID
     - scripts/localize-fragments.ts  # Build French CV/publications from the same ORCID cache
     - scripts/optimize-images.ts  # Refresh responsive WebP copies when ImageMagick is available
   post-render:
