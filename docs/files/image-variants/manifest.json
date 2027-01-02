@@ -952,27 +952,27 @@
       ]
     },
     "posts/2026-09-20-Paying-for-Twitter-data/featured.png": {
-      "sha256": "381a02a2e0fb602983825e5bbeea6161ce1add1ef536ee1c8c89696a73ed0cbe",
+      "sha256": "46f846e3043e2240b898a3480d9e504a36cb9bbe5697d19925405eac79a4be20",
       "width": 1440,
       "height": 810,
       "variants": [
         {
-          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/480-381a02a2e0fb.webp",
+          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/480-46f846e3043e.webp",
           "width": 480,
           "height": 270,
-          "bytes": 53520
+          "bytes": 54092
         },
         {
-          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/960-381a02a2e0fb.webp",
+          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/960-46f846e3043e.webp",
           "width": 960,
           "height": 540,
-          "bytes": 221448
+          "bytes": 214724
         },
         {
-          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/1440-381a02a2e0fb.webp",
+          "path": "files/image-variants/2026-09-20-Paying-for-Twitter-data/1440-46f846e3043e.webp",
           "width": 1440,
           "height": 810,
-          "bytes": 518974
+          "bytes": 472568
         }
       ]
     },

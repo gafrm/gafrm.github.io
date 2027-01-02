@@ -6,7 +6,7 @@ author: "Gabriel Frazer-McKee"
 date: "2026-09-20"
 categories: [Twitter, research data, research ethics, PhD]
 image: "featured.png"
-image-alt: "Editorial illustration of one researcher passing a coin-operated gate while another is unable to pay for access to an archive of blue birds"
+image-alt: "Editorial illustration of one researcher inserting a coin at a gated archive of blue birds while another researcher holds an empty purse"
 ---
 
 *I remain on parental leave. This post documents an ongoing project, a completed milestone, or occasional preparation for the next stage of my research.*
